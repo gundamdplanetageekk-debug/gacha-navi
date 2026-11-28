@@ -9,6 +9,10 @@ gacha-navi/
 ├── data/
 │   ├── seed.json                 … メーカー発表ベースの注目アイテム（ここに足すと自動で反映）
 │   └── gacha.json                … 公開用データ（Actions が毎週上書き）
+├── items/                        … 商品ごとの個別ページ（毎日自動生成・SEO用）
+├── sitemap.xml / robots.txt      … 検索エンジン向け（自動生成）
+├── og.png                        … SNSシェア時のサムネイル画像
+├── scripts/build_pages.py        … 商品ページ・サイトマップを生成
 ├── scripts/fetch_gacha.py        … 楽天APIからコンプセット情報を取得（標準ライブラリのみ）
 └── .github/workflows/update.yml  … 毎日 cron（06:17 JST）＋手動実行
 ```
