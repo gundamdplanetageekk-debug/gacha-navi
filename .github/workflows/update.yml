@@ -1,0 +1,56 @@
+name: Update gacha data (weekly)
+
+on:
+  schedule:
+    # 毎週月曜 06:17 JST（= 日曜 21:17 UTC）
+    - cron: "17 21 * * 0"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-gacha-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      DEPLOY_HOOK_URL: ${{ secrets.DEPLOY_HOOK_URL }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch latest gacha comp-set data
+        env:
+          RAKUTEN_APP_ID: ${{ secrets.RAKUTEN_APP_ID }}
+          RAKUTEN_AFFILIATE_ID: ${{ secrets.RAKUTEN_AFFILIATE_ID }}
+          RAKUTEN_ACCESS_KEY: ${{ secrets.RAKUTEN_ACCESS_KEY }}
+          RAKUTEN_REFERER: ${{ secrets.RAKUTEN_REFERER }}
+        run: python scripts/fetch_gacha.py
+
+      - name: Validate JSON
+        run: python -c "import json;d=json.load(open('data/gacha.json',encoding='utf-8'));assert len(d['items'])>0;print('items:',len(d['items']))"
+
+      - name: Commit & push if changed
+        run: |
+          git config user.name  "gacha-navi-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/gacha.json
+          if git diff --cached --quiet; then
+            echo "変更なし"
+          else
+            git commit -m "chore(data): 週次自動更新 $(TZ=Asia/Tokyo date +'%Y-%m-%d')"
+            git push
+          fi
+
+      - name: Trigger deploy hook (optional)
+        if: ${{ env.DEPLOY_HOOK_URL != '' }}
+        run: curl -fsS -X POST "$DEPLOY_HOOK_URL"
