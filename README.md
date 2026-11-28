@@ -1,7 +1,7 @@
 # ガチャ新作カレンダー＆コンプ予約ナビ
 
 ガチャ（カプセルトイ）新作を発売月・メーカー・ジャンルで絞り込み、楽天・Amazon・Yahoo!ショッピングの「全種コンプセット」へ送客するWebアプリです。
-楽天市場の公開APIを使い、**GitHub Actions が毎週自動でデータを更新**します。サーバー不要の静的サイトです。
+楽天市場の公開APIを使い、**GitHub Actions が毎日自動でデータを更新**します。サーバー不要の静的サイトです。
 
 ```
 gacha-navi/
@@ -10,7 +10,7 @@ gacha-navi/
 │   ├── seed.json                 … メーカー発表ベースの注目アイテム（ここに足すと自動で反映）
 │   └── gacha.json                … 公開用データ（Actions が毎週上書き）
 ├── scripts/fetch_gacha.py        … 楽天APIからコンプセット情報を取得（標準ライブラリのみ）
-└── .github/workflows/update.yml  … 週次 cron（月曜 06:17 JST）＋手動実行
+└── .github/workflows/update.yml  … 毎日 cron（06:17 JST）＋手動実行
 ```
 
 ---
@@ -72,9 +72,9 @@ gacha-navi/
 
 ### 6. 動作確認
 1. GitHub の **Actions タブ → 「Update gacha data (weekly)」→ Run workflow** で手動実行
-2. 緑のチェックになり、`data/gacha.json` に「週次自動更新」のコミットが入れば成功
+2. 緑のチェックになり、`data/gacha.json` に「自動更新」のコミットが入れば成功
 3. 公開URLを開き、カードの「楽天市場」ボタンのURLに自分のアフィリエイトIDが入っているか確認
-4. 以後は毎週月曜の朝に自動更新されます（失敗時は GitHub からメールが届きます）
+4. 以後は毎朝自動更新されます（失敗時は GitHub からメールが届きます）
 
 ---
 

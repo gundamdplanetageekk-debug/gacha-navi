@@ -40,6 +40,20 @@
     display:flex;align-items:center;justify-content:center;min-height:100px;background:#fffdfb}
   .ad-slot.in-feed{grid-column:1/-1}
   .ad-slot.in-feed .ad-placeholder{min-height:120px}
+  /* AdSense 未設定時の自社アフィリエイト枠 */
+  .house-ad{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;border-radius:14px;padding:14px 16px;text-align:left;
+    box-shadow:var(--shadow);transition:transform .08s;min-height:84px}
+  .house-ad:active{transform:scale(.99)}
+  .house-ad .ha-icon{flex:0 0 46px;height:46px;border-radius:12px;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;font-size:1.5rem}
+  .house-ad .ha-body{flex:1;min-width:0}
+  .house-ad .ha-shop{font-size:.68rem;opacity:.9;letter-spacing:.05em}
+  .house-ad .ha-title{font-size:.95rem;font-weight:bold;line-height:1.35}
+  .house-ad .ha-sub{font-size:.75rem;opacity:.92;margin-top:2px}
+  .house-ad .ha-go{flex:0 0 auto;background:#fff;color:var(--ink);font-size:.75rem;font-weight:bold;border-radius:999px;padding:6px 12px}
+  .house-ad.rakuten{background:linear-gradient(135deg,#bf0000,#e8382f)}
+  .house-ad.amazon{background:linear-gradient(135deg,#232f3e,#37475a)}
+  .house-ad.amazon .ha-go{background:#ff9900;color:#111}
+  .house-ad.yahoo{background:linear-gradient(135deg,#ff0033,#ff4d6d)}
 
   /* フィルター */
   .controls{position:sticky;top:0;z-index:20;background:rgba(255,248,243,.96);backdrop-filter:blur(6px);
@@ -109,7 +123,17 @@
   .shop.amazon{background:var(--amazon)}
   .shop.amazon small{color:var(--amazon-a);opacity:1}
   .shop.yahoo{background:var(--yahoo)}
+  .card-foot{display:flex;justify-content:space-between;align-items:center;gap:8px}
   .src{font-size:.68rem;color:var(--sub);text-align:right}
+  .share-btn{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:4px 12px;font-size:.75rem;cursor:pointer;color:var(--sub)}
+  .share-menu{display:none;gap:6px;flex-wrap:wrap}
+  .share-menu.open{display:flex}
+  .sns{display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:5px 12px;font-size:.75rem;font-weight:bold;text-decoration:none;color:#fff;border:none;cursor:pointer}
+  .sns.x{background:#000}.sns.line{background:#06c755}.sns.copy{background:#7a6d65}
+  .site-share{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+  .site-share .sns{background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.5)}
+  .single-note{grid-column:1/-1;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:.82rem;display:flex;justify-content:space-between;align-items:center}
+  .single-note button{background:none;border:none;color:var(--brand);font-weight:bold;cursor:pointer}
   .src a{color:var(--sub)}
   .empty{grid-column:1/-1;text-align:center;padding:40px 10px;color:var(--sub)}
 
@@ -132,6 +156,10 @@
     <div class="brand">
       <svg viewBox="0 0 64 64" width="40" height="40" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="#fff" opacity=".25"/><circle cx="32" cy="32" r="22" fill="#fff"/><path d="M10 32h44a22 22 0 0 0-44 0z" fill="#ffb400"/><circle cx="32" cy="32" r="5" fill="#2b2420"/></svg>
       <h1>ガチャ新作カレンダー＆コンプ予約ナビ<small>今月・来月のカプセルトイ新作を、ダブる前にチェック</small></h1>
+    </div>
+    <div class="site-share" aria-label="このサイトをシェア">
+      <a class="sns x" id="siteShareX" target="_blank" rel="noopener">𝕏 でシェア</a>
+      <a class="sns line" id="siteShareLine" target="_blank" rel="noopener">LINEで送る</a>
     </div>
     <div class="meta-line">
       <span id="updatedAt">データ読み込み中…</span>
@@ -228,11 +256,31 @@ const CONFIG = {
   },
   adEvery: 5,                 // リストの何件おきに広告を入れるか
 
+  // AdSense 未設定のあいだ広告枠に出す自社アフィリエイト枠（上から順に ヘッダー下 → リスト内 → フッター上 で使い回し）
+  // url は楽天=search/event の通常URL、Amazon/Yahoo!=検索語。上のIDが自動で付きます
+  houseAds: [
+    { shop: "rakuten", icon: "🛍️", title: "楽天スーパーSALE・お買い物マラソンをチェック", sub: "ポイント倍率が上がる日にコンプセットをまとめ買い",
+      url: "https://event.rakuten.co.jp/campaign/supersale/" },
+    { shop: "rakuten", icon: "🆕", title: "楽天で「全種コンプ」新着をまとめて見る", sub: "予約受付が始まったばかりのセットを新着順で",
+      url: "https://search.rakuten.co.jp/search/mall/%E3%82%AC%E3%83%81%E3%83%A3+%E5%85%A8%E7%A8%AE+%E3%82%B3%E3%83%B3%E3%83%97/?s=4" },
+    { shop: "amazon", icon: "📦", title: "Amazonでカプセルトイのコンプリートセットを探す", sub: "プライム対象ならすぐ届く",
+      keyword: "カプセルトイ コンプリートセット" },
+    { shop: "rakuten", icon: "🎰", title: "おうちでガチャ！バンダイ公式ガシャポンマシン", sub: "集めたカプセルで本物のガチャ体験。プレゼントにも",
+      url: "https://item.rakuten.co.jp/es-toys/10982420/" },
+    { shop: "yahoo", icon: "🔎", title: "Yahoo!ショッピングでガチャのコンプセットを比較", sub: "PayPayポイントで実質価格をチェック",
+      keyword: "ガチャ 全種 コンプ" },
+    { shop: "amazon", icon: "🗂️", title: "集めたガチャの飾り棚・コレクションケース", sub: "ミニチュアをホコリから守ってきれいに飾る",
+      keyword: "ガチャ コレクションケース ディスプレイ" },
+  ],
+
   // （任意）Google アナリティクス4 の測定ID（例: "G-XXXXXXXXXX"）。CTAクリックを計測します
   ga4Id: "",
 
   // 検索キーワードの末尾に付ける語（コンプセットを狙い撃ち）
   compSuffix: "コンプ",
+
+  // SNSシェア文に付けるハッシュタグ（# は不要）
+  shareHashtags: ["ガチャガチャ", "カプセルトイ", "ガチャ新作"],
 
   ctaCopies: [
     "回してダブる前に全種コンプを予約する →",
@@ -246,7 +294,7 @@ const CONFIG = {
   "use strict";
 
   const FAV_KEY = "gachaNavi.favorites.v1";
-  const state = { items: [], q: "", month: "", maker: "", genre: "", favOnly: false, sort: "release_desc" };
+  const state = { items: [], q: "", month: "", maker: "", genre: "", id: "", favOnly: false, sort: "release_desc" };
   const $ = (s) => document.querySelector(s);
   const grid = $("#grid");
 
@@ -318,8 +366,37 @@ const CONFIG = {
              data-ad-slot="${esc(slot)}" data-ad-format="auto" data-full-width-responsive="true"></ins>`;
       try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch { /* noop */ }
     } else {
-      el.innerHTML = `<div class="ad-label">スポンサーリンク</div><div class="ad-placeholder">広告枠（${esc(position)}）<br>CONFIG.adsense を設定すると表示されます</div>`;
+      el.innerHTML = houseAdHtml(position);
     }
+  }
+  // ---------- 自社アフィリエイト枠（AdSense 未設定時） ----------
+  let houseCursor = 0;
+  function houseAdUrl(ad) {
+    if (ad.shop === "rakuten") {
+      if (!CONFIG.rakutenAffiliateId) return ad.url;
+      const t = encodeURIComponent(ad.url);
+      return `https://hb.afl.rakuten.co.jp/hgc/${CONFIG.rakutenAffiliateId}/?pc=${t}&m=${t}`;
+    }
+    const pseudo = { search_keyword: ad.keyword, name: ad.keyword };
+    const saved = CONFIG.compSuffix; CONFIG.compSuffix = "";
+    const url = ad.shop === "amazon" ? amazonUrl(pseudo) : yahooUrl(pseudo);
+    CONFIG.compSuffix = saved;
+    return url;
+  }
+  function houseAdHtml(position) {
+    const list = CONFIG.houseAds || [];
+    if (!list.length) {
+      return `<div class="ad-label">スポンサーリンク</div><div class="ad-placeholder">広告枠（${esc(position)}）</div>`;
+    }
+    const ad = position === "header" ? list[0] : list[(houseCursor++ % (list.length - 1)) + 1];
+    const shopName = { rakuten: "楽天市場", amazon: "Amazon", yahoo: "Yahoo!ショッピング" }[ad.shop] || "";
+    return `<div class="ad-label">PR</div>
+      <a class="house-ad ${esc(ad.shop)}" href="${esc(houseAdUrl(ad))}" target="_blank" rel="sponsored noopener" data-shop="${esc(ad.shop)}" data-house="1">
+        <span class="ha-icon" aria-hidden="true">${ad.icon || "🛒"}</span>
+        <span class="ha-body"><span class="ha-shop">${esc(shopName)}</span><br><span class="ha-title">${esc(ad.title)}</span>
+          ${ad.sub ? `<br><span class="ha-sub">${esc(ad.sub)}</span>` : ""}</span>
+        <span class="ha-go">見る</span>
+      </a>`;
   }
   const adSlotHtml = (pos) => `<div class="ad-slot ${pos === "infeed" ? "in-feed" : ""}" data-ad-position="${pos}"></div>`;
   const fillAllAds = () => document.querySelectorAll(".ad-slot[data-ad-position]").forEach((el) => fillAd(el, el.dataset.adPosition));
@@ -397,7 +474,11 @@ const CONFIG = {
             <a class="shop yahoo" ${rel} href="${esc(yahooUrl(item))}" data-shop="yahoo">Yahoo!<small>ショッピング</small></a>
           </div>
         </div>
-        ${src}
+        <div class="card-foot">
+          <button class="share-btn" data-share="${esc(item.id)}" aria-expanded="false">↗ シェア</button>
+          ${src}
+        </div>
+        <div class="share-menu" data-share-menu="${esc(item.id)}"></div>
       </div>
     </article>`;
   }
@@ -407,6 +488,7 @@ const CONFIG = {
     const q = state.q.trim().toLowerCase().normalize("NFKC");
     const words = q.split(/\s+/).filter(Boolean);
     let list = state.items.filter((it) => {
+      if (state.id) return it.id === state.id;
       if (state.month && it.release !== state.month) return false;
       if (state.maker && it.maker !== state.maker) return false;
       if (state.genre && it.genre !== state.genre) return false;
@@ -427,6 +509,7 @@ const CONFIG = {
   }
 
   function render() {
+    houseCursor = 0;
     const list = filtered();
     const groupByMonth = state.sort.startsWith("release");
     let html = "", lastMonth = null;
@@ -442,11 +525,14 @@ const CONFIG = {
     if (!list.length) {
       html = `<div class="empty">${state.favOnly ? "お気に入りはまだありません。<br>カードの ♡ をタップすると保存できます。" : "条件に合うガチャが見つかりませんでした。"}</div>`;
     }
+    if (state.id && list.length) {
+      html = `<div class="single-note"><span>シェアされたガチャを表示中</span><button id="showAll">すべての新作を見る →</button></div>` + html;
+    }
     grid.innerHTML = html;
     fillAllAds();
 
     $("#resultCount").textContent = `${list.length}件 / 全${state.items.length}件`;
-    const active = state.q || state.month || state.maker || state.genre || state.favOnly;
+    const active = state.q || state.month || state.maker || state.genre || state.id || state.favOnly;
     $("#resetBtn").hidden = !active;
   }
 
@@ -464,14 +550,14 @@ const CONFIG = {
   // ---------- URL に絞り込み状態を保存（SNSシェア・SEO向け） ----------
   function writeUrl() {
     const p = new URLSearchParams();
-    ["q", "month", "maker", "genre"].forEach((k) => state[k] && p.set(k, state[k]));
+    ["q", "month", "maker", "genre", "id"].forEach((k) => state[k] && p.set(k, state[k]));
     if (state.sort !== "release_desc") p.set("sort", state.sort);
     const qs = p.toString();
     try { history.replaceState(null, "", qs ? `?${qs}` : location.pathname); } catch { /* sandbox */ }
   }
   function readUrl() {
     const p = new URLSearchParams(location.search);
-    ["q", "month", "maker", "genre", "sort"].forEach((k) => p.get(k) && (state[k] = p.get(k)));
+    ["q", "month", "maker", "genre", "sort", "id"].forEach((k) => p.get(k) && (state[k] = p.get(k)));
   }
 
   // ---------- イベント ----------
@@ -493,7 +579,7 @@ const CONFIG = {
   $("#favOnly").addEventListener("click", () => { state.favOnly = !state.favOnly; syncChips(); render(); });
   $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; writeUrl(); render(); });
   $("#resetBtn").addEventListener("click", () => {
-    Object.assign(state, { q: "", month: "", maker: "", genre: "", favOnly: false, sort: "release_desc" });
+    Object.assign(state, { q: "", month: "", maker: "", genre: "", id: "", favOnly: false, sort: "release_desc" });
     $("#q").value = ""; syncChips(); writeUrl(); render();
   });
   grid.addEventListener("click", (e) => {
@@ -510,10 +596,65 @@ const CONFIG = {
       return;
     }
     const a = e.target.closest("a[data-shop]");
-    if (a) {
+    if (a && !a.dataset.house) {
       const id = a.closest(".card")?.dataset.id;
       track("affiliate_click", { shop: a.dataset.shop, item_id: id });
     }
+  });
+
+  document.addEventListener("click", (e) => {
+    const h = e.target.closest("a[data-house]");
+    if (h) track("house_ad_click", { shop: h.dataset.shop, title: h.querySelector(".ha-title")?.textContent });
+  });
+
+  // ---------- SNSシェア ----------
+  const baseUrl = () => location.origin + location.pathname;
+  function itemShare(item) {
+    const url = `${baseUrl()}?id=${encodeURIComponent(item.id)}`;
+    const kinds = item.kinds ? `全${item.kinds}種` : "";
+    const price = item.price ? `・1回${item.price}円` : "";
+    const text = `【${item.release_label || monthLabel(item.release)}発売】${item.name}（${item.maker}）${kinds}${price}\nダブる前に全種コンプをチェック👇`;
+    return { url, text };
+  }
+  const xUrl = ({ url, text }) => {
+    const u = new URL("https://x.com/intent/post");
+    u.searchParams.set("text", text); u.searchParams.set("url", url);
+    if (CONFIG.shareHashtags?.length) u.searchParams.set("hashtags", CONFIG.shareHashtags.join(","));
+    return u.toString();
+  };
+  const lineUrl = ({ url, text }) => `https://social-plugins.line.me/lineit/share?url=${encodeURIComponent(url)}&text=${encodeURIComponent(text)}`;
+  async function copyText(t) {
+    try { await navigator.clipboard.writeText(t); toast("リンクをコピーしました"); }
+    catch { prompt("このリンクをコピーしてください", t); }
+  }
+  function setupSiteShare() {
+    const data = { url: baseUrl(), text: `今月・来月のガチャ新作をまとめてチェックできる「${CONFIG.siteName}」🎰` };
+    $("#siteShareX").href = xUrl(data);
+    $("#siteShareLine").href = lineUrl(data);
+  }
+  grid.addEventListener("click", async (e) => {
+    if (e.target.closest("#showAll")) { state.id = ""; writeUrl(); render(); window.scrollTo({ top: 0 }); return; }
+    const btn = e.target.closest("[data-share]");
+    if (btn) {
+      const item = state.items.find((i) => i.id === btn.dataset.share);
+      if (!item) return;
+      const data = itemShare(item);
+      track("share_click", { item_id: item.id });
+      if (navigator.share && matchMedia("(pointer:coarse)").matches) {   // スマホは共有シートを開く
+        try { await navigator.share({ title: item.name, text: data.text, url: data.url }); } catch { /* キャンセル */ }
+        return;
+      }
+      const menu = grid.querySelector(`[data-share-menu="${CSS.escape(item.id)}"]`);
+      const open = !menu.classList.contains("open");
+      menu.innerHTML = open ? `<a class="sns x" href="${esc(xUrl(data))}" target="_blank" rel="noopener">𝕏 ポスト</a>
+        <a class="sns line" href="${esc(lineUrl(data))}" target="_blank" rel="noopener">LINE</a>
+        <button class="sns copy" data-copy="${esc(data.url)}">リンクをコピー</button>` : "";
+      menu.classList.toggle("open", open);
+      btn.setAttribute("aria-expanded", String(open));
+      return;
+    }
+    const c = e.target.closest("[data-copy]");
+    if (c) copyText(c.dataset.copy);
   });
 
   // ---------- データ読み込み ----------
@@ -551,6 +692,7 @@ const CONFIG = {
   }
 
   $("#year").textContent = new Date().getFullYear();
+  setupSiteShare();
   load();
 })();
 </script>

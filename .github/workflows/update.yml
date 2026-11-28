@@ -2,9 +2,9 @@ name: Update gacha data (daily)
 
 on:
   schedule:
-    # 毎週月曜 06:17 JST（= 日曜 21:17 UTC）
+    # 毎日 06:17 JST（= 前日 21:17 UTC）。毎時0分は混むので少しずらしています
     - cron: "17 21 * * *"
-  workflow_dispatch: {}
+  workflow_dispatch: {}   # Actions 画面から手動実行も可能
 
 permissions:
   contents: write
@@ -47,10 +47,11 @@ jobs:
           if git diff --cached --quiet; then
             echo "変更なし"
           else
-            git commit -m "chore(data): 週次自動更新 $(TZ=Asia/Tokyo date +'%Y-%m-%d')"
+            git commit -m "chore(data): 自動更新 $(TZ=Asia/Tokyo date +'%Y-%m-%d')"
             git push
           fi
 
+      # （任意）Cloudflare Pages / Vercel の Deploy Hook を使う場合だけ Secrets に DEPLOY_HOOK_URL を登録
       - name: Trigger deploy hook (optional)
         if: ${{ env.DEPLOY_HOOK_URL != '' }}
         run: curl -fsS -X POST "$DEPLOY_HOOK_URL"
