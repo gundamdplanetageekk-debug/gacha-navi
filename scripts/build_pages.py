@@ -75,6 +75,38 @@ def yahoo_url(item, cfg):
             + "&vc_url=" + urllib.parse.quote(target, safe=""))
 
 
+MAPS = "https://www.google.com/maps/search/?api=1&query="
+STORE_CHAINS = [  # Googleマップで検索する専門店チェーン（index.html の #stores と揃える）
+    ("ガシャポンバンダイオフィシャルショップ", "ガシャポンバンダイオフィシャルショップ"),
+    ("ガシャポンのデパート", "ガシャポンのデパート"),
+    ("ガチャガチャの森", "ガチャガチャの森"),
+    ("#C-pla", "C-pla カプセルトイ"),
+]
+
+
+def where_section(item: dict, cfg: dict) -> str:
+    name = item["name"]
+    base = re.sub(r"全\s*\d+\s*種", "", item.get("search_keyword") or name).strip()
+    btns = [f'<a class="main" target="_blank" rel="noopener" href="{MAPS}{urllib.parse.quote("ガチャガチャ専門店")}">🗺 近くのガチャ専門店を地図で見る</a>']
+    official = ""
+    if item["maker"] == "バンダイ":
+        # 公式検索は複数語だと0件になるため、いちばん長い語（作品名やシリーズ名）1語で検索。seed.json に gashapon_keyword を書けば優先
+        kw = item.get("gashapon_keyword") or max(base.split(), key=len)
+        q = urllib.parse.quote(kw)
+        official = (f'<p>バンダイの商品は、公式サイトの「ガシャポンどこ？」で取扱店を調べられます。'
+                    f'公式専門店の「ガシャポンバンダイオフィシャルショップ」はバンダイの新商品をすべて扱っています。</p>')
+        btns.insert(0, f'<a class="main" target="_blank" rel="noopener" href="https://gashapon.jp/products/result.php?free={q}">ガシャポン公式で取扱店を調べる</a>')
+    btns += [f'<a target="_blank" rel="noopener" href="{MAPS}{urllib.parse.quote(q)}">{esc(label)}</a>' for label, q in STORE_CHAINS]
+    return f"""<section class="where" id="where">
+    <h2>{esc(name)}はどこで売ってる？</h2>
+    {official}
+    <p>カプセルトイの設置状況はお店ごとに違い、発売直後は売り切れも多いです。お店で回したい人は、近くのガチャガチャ専門店をGoogleマップでチェックしてみてください（スマホなら現在地のまわりが表示されます）。</p>
+    <div class="store-btns">{''.join(btns)}</div>
+    <p class="note">見つからない・何度回してもダブる…という場合は、全種コンプセットが確実です。</p>
+    <a class="shop rakuten wide" rel="sponsored noopener" target="_blank" href="{esc(rakuten_url(item, cfg))}">楽天で全種コンプセットを探す →</a>
+  </section>"""
+
+
 def expected_pulls(n: int) -> float:
     return n * sum(1 / i for i in range(1, n + 1))
 
@@ -114,6 +146,12 @@ h2{font-size:1.05rem;margin:28px 0 10px}
 .rel{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .rel a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px;text-decoration:none;font-size:.85rem;line-height:1.4}
 .rel a span{display:block;color:var(--sub);font-size:.72rem;margin-top:4px}
+.where{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:18px}
+.where h2{margin:0 0 8px}.where p{font-size:.85rem;margin:0 0 10px}.where .note{color:var(--sub);font-size:.8rem;margin-top:12px}
+.store-btns{display:flex;flex-wrap:wrap;gap:8px}
+.store-btns a{border:1.5px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.8rem;text-decoration:none;background:#fffdfb}
+.store-btns a.main{background:var(--ink);color:#fff;border-color:var(--ink);font-weight:bold}
+.shop.wide{display:block;margin-top:6px;padding:12px}
 .back{display:block;text-align:center;margin:24px 0;background:var(--ink);color:#fff;text-decoration:none;border-radius:999px;padding:12px;font-weight:bold}
 footer{background:#2b2420;color:#d9cdc5;font-size:.72rem;padding:20px 0 34px;margin-top:20px}footer p{margin:0 0 8px}
 """
@@ -128,7 +166,7 @@ def item_page(item: dict, items: list[dict], cfg: dict, today: datetime) -> str:
     spec = "・".join(x for x in (kinds, price) if x)
     title = f"{name}｜{spec + '・' if spec else ''}{rel_label}発売｜ガチャ新作カレンダー"
     desc = (f"{item['maker']}のガチャ「{name}」（{rel_label}発売{('・' + spec) if spec else ''}）の情報まとめ。"
-            f"{(item.get('description') or '')[:60]} 全種コンプセットを楽天・Amazon・Yahoo!ショッピングで探せます。")
+            f"{(item.get('description') or '')[:60]} どこで売ってるか（取扱店・近くの専門店）の探し方と、全種コンプセットの通販リンクを掲載。")
     img = item.get("image") or (item.get("market") or {}).get("image")
     og_img = img or f"{site}/og.png"
     now_ym = today.strftime("%Y-%m")
@@ -225,6 +263,7 @@ def item_page(item: dict, items: list[dict], cfg: dict, today: datetime) -> str:
       {source}
     </div>
   </article>
+  {where_section(item, cfg)}
   {f'<h2>{esc(item["maker"])}・同ジャンルのガチャ</h2><div class="rel">{rel_html}</div>' if rel_html else ''}
   <a class="back" href="/">ガチャ新作カレンダーをすべて見る →</a>
 </main>

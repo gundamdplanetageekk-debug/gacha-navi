@@ -149,6 +149,15 @@
   .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%) translateY(80px);background:var(--ink);color:#fff;
     padding:8px 16px;border-radius:999px;font-size:.82rem;transition:transform .25s;z-index:50;pointer-events:none}
   .toast.show{transform:translateX(-50%) translateY(0)}
+  .where{font-size:.78rem;color:var(--sub);margin:8px 0 0;text-align:center}
+  .where a{color:var(--ink);font-weight:bold}
+  .stores{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+  .stores h2{font-size:1rem;margin:0 0 4px}
+  .stores p{font-size:.8rem;color:var(--sub);margin:0 0 10px}
+  .store-btns{display:flex;flex-wrap:wrap;gap:8px}
+  .store-btns a{display:inline-flex;align-items:center;gap:4px;border:1.5px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.8rem;text-decoration:none;background:#fffdfb}
+  .store-btns a.main{background:var(--ink);color:#fff;border-color:var(--ink);font-weight:bold}
+  .site-share a.stores-link{background:#fff;color:var(--brand-d);border-color:#fff}
   .all-items{margin-top:10px;font-size:.82rem}
   .all-items summary{cursor:pointer;color:var(--sub);padding:8px 0}
   .all-items h3{font-size:.9rem;margin:12px 0 4px}
@@ -170,6 +179,7 @@
     <div class="site-share" aria-label="このサイトをシェア">
       <a class="sns x" id="siteShareX" target="_blank" rel="noopener">𝕏 でシェア</a>
       <a class="sns line" id="siteShareLine" target="_blank" rel="noopener">LINEで送る</a>
+      <a class="sns stores-link" href="#stores">📍 近くのガチャ専門店</a>
     </div>
     <div class="meta-line">
       <span id="updatedAt">データ読み込み中…</span>
@@ -221,6 +231,21 @@
 <main class="wrap">
   <div class="grid" id="grid" aria-live="polite"></div>
 </main>
+
+<section class="wrap" id="stores">
+  <div class="stores">
+    <h2>📍 近くのガチャガチャ専門店を探す</h2>
+    <p>お店で回したい人は、Googleマップで近くの専門店をチェック（スマホなら現在地のまわりが表示されます）。見つからなかったら、上の通販リンクで全種コンプセットを。</p>
+    <div class="store-btns">
+      <a class="main" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E3%82%AC%E3%83%81%E3%83%A3%E3%82%AC%E3%83%81%E3%83%A3%E5%B0%82%E9%96%80%E5%BA%97">🗺 近くのガチャ専門店</a>
+      <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E3%82%AC%E3%82%B7%E3%83%A3%E3%83%9D%E3%83%B3%E3%83%90%E3%83%B3%E3%83%80%E3%82%A4%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B7%E3%83%A3%E3%83%AB%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97">ガシャポンバンダイオフィシャルショップ</a>
+      <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E3%82%AC%E3%82%B7%E3%83%A3%E3%83%9D%E3%83%B3%E3%81%AE%E3%83%87%E3%83%91%E3%83%BC%E3%83%88">ガシャポンのデパート</a>
+      <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E3%82%AC%E3%83%81%E3%83%A3%E3%82%AC%E3%83%81%E3%83%A3%E3%81%AE%E6%A3%AE">ガチャガチャの森</a>
+      <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=C-pla+%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB%E3%83%88%E3%82%A4">#C-pla</a>
+      <a target="_blank" rel="noopener" href="https://gashapon.jp/shop/gplus.php">バンダイ公式「ガシャポンどこ？」</a>
+    </div>
+  </div>
+</section>
 
 <section class="wrap all-items">
   <details>
@@ -491,6 +516,7 @@ const CONFIG = {
             <a class="shop amazon" ${rel} href="${esc(amazonUrl(item))}" data-shop="amazon">Amazon<small>コンプを探す</small></a>
             <a class="shop yahoo" ${rel} href="${esc(yahooUrl(item))}" data-shop="yahoo">Yahoo!<small>ショッピング</small></a>
           </div>
+          <p class="where">📍 お店で回したい人は <a href="items/${encodeURIComponent(item.id)}#where">取扱店・近くの専門店を探す →</a></p>
         </div>
         <div class="card-foot">
           <button class="share-btn" data-share="${esc(item.id)}" aria-expanded="false">↗ シェア</button>
