@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ガチャ新作カレンダー＆コンプ予約ナビ｜今月・来月のカプセルトイ新作まとめ</title>
+<meta name="description" content="バンダイ・タカラトミーアーツ・キタンクラブ・ケンエレファント・ブシロードのガチャ（カプセルトイ）新作を発売月・メーカー・ジャンル別にチェック。ダブる前に全種コンプセットを楽天・Amazon・Yahoo!ショッピングで探せます。">
+<meta name="theme-color" content="#ff5a5f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ガチャ新作カレンダー＆コンプ予約ナビ">
+<meta property="og:description" content="毎週自動更新。ガチャ新作を発売月別にチェックして、全種コンプセットをネット予約。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23ff5a5f'/%3E%3Cpath d='M4 32h56a28 28 0 0 1-56 0z' fill='%23fff'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23333'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#fff8f3; --card:#ffffff; --ink:#2b2420; --sub:#7a6d65; --line:#f0e3da;
+    --brand:#ff5a5f; --brand-d:#e0444a; --accent:#ffb400; --mint:#2bb5a0;
+    --rakuten:#bf0000; --amazon:#232f3e; --amazon-a:#ff9900; --yahoo:#ff0033;
+    --radius:16px; --shadow:0 2px 10px rgba(80,40,20,.07);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  a{color:inherit}
+  button,input,select{font:inherit;color:inherit}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 14px}
+
+  /* ヘッダー */
+  header.site{background:linear-gradient(135deg,#ff5a5f 0%,#ff8a5b 100%);color:#fff;padding:18px 0 22px}
+  .brand{display:flex;align-items:center;gap:10px}
+  .brand svg{flex:0 0 40px}
+  .brand h1{font-size:1.15rem;margin:0;line-height:1.3;letter-spacing:.02em}
+  .brand small{display:block;font-size:.72rem;opacity:.9;font-weight:normal}
+  .meta-line{margin-top:10px;font-size:.75rem;opacity:.95;display:flex;flex-wrap:wrap;gap:6px 12px}
+  .pr{display:inline-block;background:rgba(255,255,255,.22);border-radius:4px;padding:0 6px;font-weight:bold}
+
+  /* 広告枠 */
+  .ad-slot{margin:14px auto;max-width:100%;text-align:center;overflow:hidden}
+  .ad-slot .ad-label{font-size:.65rem;color:var(--sub);letter-spacing:.1em;margin-bottom:2px}
+  .ad-slot .ad-placeholder{border:2px dashed #e6d3c6;border-radius:12px;color:#b9a597;font-size:.8rem;
+    display:flex;align-items:center;justify-content:center;min-height:100px;background:#fffdfb}
+  .ad-slot.in-feed{grid-column:1/-1}
+  .ad-slot.in-feed .ad-placeholder{min-height:120px}
+
+  /* フィルター */
+  .controls{position:sticky;top:0;z-index:20;background:rgba(255,248,243,.96);backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line);padding:10px 0}
+  .search{display:flex;gap:8px}
+  .search input{flex:1;min-width:0;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:10px 16px;font-size:16px;outline:none}
+  .search input:focus{border-color:var(--brand)}
+  .toggle-filters{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:0 14px;white-space:nowrap;cursor:pointer}
+  .toggle-filters[aria-expanded="true"]{border-color:var(--brand);color:var(--brand)}
+  .filters{display:none;margin-top:10px;gap:10px;flex-direction:column}
+  .filters.open{display:flex}
+  .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .row .lbl{font-size:.75rem;color:var(--sub);width:100%}
+  .chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none;width:100%}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font-size:.82rem;cursor:pointer;white-space:nowrap}
+  .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+  .chip.fav[aria-pressed="true"]{background:var(--brand);border-color:var(--brand)}
+  select{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:7px 10px;font-size:.85rem}
+  .summary{display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-size:.8rem;color:var(--sub)}
+  .reset{background:none;border:none;color:var(--brand);cursor:pointer;font-size:.8rem;padding:0}
+
+  /* 月見出し */
+  .month-head{grid-column:1/-1;display:flex;align-items:baseline;gap:8px;margin:18px 2px 0}
+  .month-head h2{font-size:1.05rem;margin:0}
+  .month-head span{font-size:.75rem;color:var(--sub)}
+
+  /* カード */
+  .grid{display:grid;grid-template-columns:1fr;gap:14px;padding:6px 0 10px}
+  @media (min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+  @media (min-width:980px){.grid{grid-template-columns:1fr 1fr 1fr}}
+  .card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--line)}
+  .thumb{position:relative;aspect-ratio:2/1;background:#fdeee6;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .thumb img{width:100%;height:100%;object-fit:contain;background:#fff}
+  .capsule{width:84px;height:84px;border-radius:50%;position:relative;box-shadow:inset -6px -8px 0 rgba(0,0,0,.08);overflow:hidden}
+  .capsule::after{content:"";position:absolute;left:0;right:0;bottom:0;height:50%;background:rgba(255,255,255,.92)}
+  .capsule b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:1;color:#fff;font-size:1.4rem;text-shadow:0 1px 2px rgba(0,0,0,.25);padding-bottom:28px}
+  .badges{position:absolute;top:8px;left:8px;display:flex;gap:4px;flex-wrap:wrap}
+  .badge{font-size:.68rem;font-weight:bold;border-radius:6px;padding:2px 7px;background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.1)}
+  .badge.hot{background:var(--brand);color:#fff}
+  .badge.soon{background:var(--accent);color:#3a2a00}
+  .badge.auto{background:var(--mint);color:#fff}
+  .fav-btn{position:absolute;top:6px;right:6px;width:40px;height:40px;border-radius:50%;border:none;background:rgba(255,255,255,.95);
+    display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.12);font-size:1.2rem;line-height:1}
+  .fav-btn[aria-pressed="true"]{color:var(--brand)}
+  .body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .maker{font-size:.72rem;color:var(--sub);display:flex;gap:6px;flex-wrap:wrap}
+  .maker .g{background:#fbefe7;border-radius:4px;padding:0 6px}
+  .name{font-size:1rem;font-weight:bold;margin:0;line-height:1.4}
+  .facts{display:flex;gap:10px;flex-wrap:wrap;font-size:.8rem}
+  .facts div{background:#faf5f1;border-radius:8px;padding:3px 8px}
+  .facts b{font-size:.9rem}
+  .desc{font-size:.82rem;color:#4d443e;margin:0}
+  .lineup{display:flex;gap:4px;flex-wrap:wrap}
+  .lineup span{font-size:.7rem;border:1px solid var(--line);border-radius:999px;padding:0 8px;color:var(--sub)}
+  .dupe{background:#fff4e0;border-left:4px solid var(--accent);border-radius:8px;padding:8px 10px;font-size:.8rem}
+  .dupe strong{color:#b56b00}
+  .market{font-size:.8rem;color:var(--mint);font-weight:bold}
+  .cta{margin-top:auto;padding-top:4px}
+  .cta-copy{font-size:.85rem;font-weight:bold;color:var(--brand-d);margin:0 0 6px}
+  .shops{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+  .shop{display:flex;align-items:center;justify-content:center;flex-direction:column;text-decoration:none;color:#fff;border-radius:10px;
+    padding:8px 4px;font-size:.78rem;font-weight:bold;line-height:1.25;text-align:center;min-height:48px;transition:transform .08s}
+  .shop small{font-weight:normal;font-size:.66rem;opacity:.9}
+  .shop:active{transform:scale(.97)}
+  .shop.rakuten{background:var(--rakuten)}
+  .shop.amazon{background:var(--amazon)}
+  .shop.amazon small{color:var(--amazon-a);opacity:1}
+  .shop.yahoo{background:var(--yahoo)}
+  .src{font-size:.68rem;color:var(--sub);text-align:right}
+  .src a{color:var(--sub)}
+  .empty{grid-column:1/-1;text-align:center;padding:40px 10px;color:var(--sub)}
+
+  /* フッター */
+  footer{background:#2b2420;color:#d9cdc5;font-size:.75rem;padding:24px 0 40px;margin-top:20px}
+  footer h3{color:#fff;font-size:.85rem;margin:0 0 6px}
+  footer p{margin:0 0 10px}
+  .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%) translateY(80px);background:var(--ink);color:#fff;
+    padding:8px 16px;border-radius:999px;font-size:.82rem;transition:transform .25s;z-index:50;pointer-events:none}
+  .toast.show{transform:translateX(-50%) translateY(0)}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+
+<!-- Google AdSense 本体スクリプトは CONFIG.adsense.client を設定すると自動で読み込まれます -->
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="brand">
+      <svg viewBox="0 0 64 64" width="40" height="40" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="#fff" opacity=".25"/><circle cx="32" cy="32" r="22" fill="#fff"/><path d="M10 32h44a22 22 0 0 0-44 0z" fill="#ffb400"/><circle cx="32" cy="32" r="5" fill="#2b2420"/></svg>
+      <h1>ガチャ新作カレンダー＆コンプ予約ナビ<small>今月・来月のカプセルトイ新作を、ダブる前にチェック</small></h1>
+    </div>
+    <div class="meta-line">
+      <span id="updatedAt">データ読み込み中…</span>
+      <span><span class="pr">PR</span> 当サイトはアフィリエイト広告を利用しています</span>
+    </div>
+  </div>
+</header>
+
+<!-- 広告枠①：ヘッダー下 -->
+<div class="wrap"><div class="ad-slot" data-ad-position="header"></div></div>
+
+<section class="controls" aria-label="絞り込み">
+  <div class="wrap">
+    <div class="search">
+      <label class="sr-only" for="q">キーワード検索</label>
+      <input id="q" type="search" placeholder="キャラ名・作品名・メーカーで検索" autocomplete="off" enterkeyhint="search">
+      <button class="toggle-filters" id="toggleFilters" aria-expanded="false" aria-controls="filters">絞り込み</button>
+    </div>
+    <div class="filters" id="filters">
+      <div class="row">
+        <span class="lbl">発売月</span>
+        <div class="chips" id="monthChips"></div>
+      </div>
+      <div class="row">
+        <span class="lbl">メーカー</span>
+        <div class="chips" id="makerChips"></div>
+      </div>
+      <div class="row">
+        <span class="lbl">ジャンル</span>
+        <div class="chips" id="genreChips"></div>
+      </div>
+      <div class="row">
+        <select id="sort" aria-label="並び順">
+          <option value="release_desc">発売が新しい順</option>
+          <option value="release_asc">発売が近い順（古い順）</option>
+          <option value="price_asc">1回の価格が安い順</option>
+          <option value="kinds_desc">種類が多い順</option>
+        </select>
+        <button class="chip fav" id="favOnly" aria-pressed="false">♥ お気に入りだけ</button>
+      </div>
+    </div>
+    <div class="summary">
+      <span id="resultCount"></span>
+      <button class="reset" id="resetBtn" hidden>条件をリセット</button>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+  <div class="grid" id="grid" aria-live="polite"></div>
+</main>
+
+<!-- 広告枠③：フッター上 -->
+<div class="wrap"><div class="ad-slot" data-ad-position="footer"></div></div>
+
+<footer>
+  <div class="wrap">
+    <h3>ガチャ新作カレンダー＆コンプ予約ナビについて</h3>
+    <p>各メーカーの公式発表・報道をもとに新作情報をまとめ、楽天市場の公開APIで全種コンプセットの販売状況を毎週自動更新しています。発売時期・価格・ラインナップは変更になる場合があります。最新情報は各メーカー公式サイトでご確認ください。</p>
+    <p>当サイトは楽天アフィリエイト、Amazonアソシエイト・プログラム、バリューコマース等のアフィリエイトプログラムに参加しています。Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。</p>
+    <p>コンプセットは販売店が独自に組んだセット商品です。メーカー公式の商品ではない場合があります。購入前に販売店の説明（カプセル・ミニブックの有無など）をご確認ください。</p>
+    <p>© <span id="year"></span> ガチャ新作カレンダー＆コンプ予約ナビ</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<!-- 初期表示用データ（data/gacha.json が読めない環境向けの予備）。通常は data/gacha.json が優先されます -->
+<script type="application/json" id="fallback-data">{"updated_at": "2026-11-27T21:20:23+09:00", "count": 20, "items": [{"id": "tarts-katazun-dgrayman", "name": "肩ズンFig. D.Gray-man", "maker": "タカラトミーアーツ", "genre": "人気キャラ", "release": "2027-01", "release_label": "2027年1月", "price": 400, "kinds": 3, "lineup": ["アレン・ウォーカー", "神田ユウ", "ラビ"], "description": "仲間の肩にもたれてうたた寝する人気シリーズ。黒の教団の団服姿で、並べると互いにもたれかかる。全高約45mm。", "tags": ["肩ズン", "D.Gray-man", "フィギュア"], "search_keyword": "肩ズンFig. D.Gray-man 全3種", "source_url": "https://www.toy-people.com/jp/?p=114805"}, {"id": "kenele-kougai-kyojin", "name": "公害巨人 フィギュアコレクション", "maker": "ケンエレファント", "genre": "アート・クリエイター", "release": "2026-12", "release_label": "2026年12月", "price": null, "kinds": null, "lineup": [], "description": "インパクト抜群の造形で話題を呼びそうなフィギュアコレクション。", "tags": ["公害巨人", "フィギュア", "怪獣"], "search_keyword": "公害巨人 フィギュアコレクション", "source_url": "https://bestcalendar.jp/press/148674"}, {"id": "bandai-mha-gyuucot", "name": "僕のヒーローアカデミア ぎゅーこっと", "maker": "バンダイ", "genre": "人気キャラ", "release": "2026-12", "release_label": "2026年12月", "price": 500, "kinds": 5, "lineup": ["緑谷出久", "爆豪勝己", "麗日お茶子", "轟焦凍", "ホークス"], "description": "約4.5cmのデフォルメフィギュアが、オールマイト（ホークスはエンデヴァー）の小さなぬいぐるみを抱きしめる“ダブルのかわいさ”。", "tags": ["ヒロアカ", "アニメ", "フィギュア"], "search_keyword": "僕のヒーローアカデミア ぎゅーこっと 全5種", "source_url": "https://www.toy-people.com/jp/?p=113662"}, {"id": "kenele-budweiser-miniature", "name": "バドワイザー ミニチュアマスコット", "maker": "ケンエレファント", "genre": "企業・作品コラボ", "release": "2026-12", "release_label": "2026年12月", "price": null, "kinds": null, "lineup": [], "description": "米国ビールブランド「バドワイザー」の世界観をミニチュアマスコットで再現した企業コラボ。", "tags": ["バドワイザー", "ビール", "企業コラボ"], "search_keyword": "バドワイザー ミニチュアマスコット ガチャ", "source_url": "https://bestcalendar.jp/press/148674"}, {"id": "kenele-youkai-ningen-bem", "name": "タイムトラベルシリーズ 妖怪人間ベム", "maker": "ケンエレファント", "genre": "人気キャラ", "release": "2026-12", "release_label": "2026年12月", "price": null, "kinds": null, "lineup": ["ベム", "ベラ", "ベロ"], "description": "昭和の名作アニメ『妖怪人間ベム』がタイムトラベルシリーズに登場。", "tags": ["妖怪人間ベム", "昭和レトロ", "アニメ"], "search_keyword": "タイムトラベルシリーズ 妖怪人間ベム", "source_url": "https://bestcalendar.jp/press/148674"}, {"id": "kenele-cookiedog", "name": "クッキードッグ マスコットチャーム", "maker": "ケンエレファント", "genre": "アート・クリエイター", "release": "2026-12", "release_label": "2026年12月", "price": null, "kinds": null, "lineup": [], "description": "原作カラーに加え、ラメ・蓄光仕様も展開予定のマスコットチャーム。", "tags": ["クッキードッグ", "チャーム", "蓄光"], "search_keyword": "クッキードッグ マスコットチャーム", "source_url": "https://bestcalendar.jp/press/148674"}, {"id": "bandai-ccsakura-sanrio-charm", "name": "カードキャプターさくら×サンリオキャラクターズ コラボチャーム", "maker": "バンダイ", "genre": "企業・作品コラボ", "release": "2026-12", "release_label": "2026年12月下旬", "price": 400, "kinds": 5, "lineup": [], "description": "『カードキャプターさくら』とサンリオキャラクターズの夢のコラボチャーム。全長約5cm。", "tags": ["CCさくら", "サンリオ", "チャーム"], "search_keyword": "カードキャプターさくら サンリオ コラボチャーム 全5種", "source_url": "https://www.toy-people.com/jp/?p=113767"}, {"id": "kenele-yonayona-ale", "name": "よなよなエール グッズコレクション", "maker": "ケンエレファント", "genre": "企業・作品コラボ", "release": "2026-12", "release_label": "2026年12月", "price": null, "kinds": 5, "lineup": [], "description": "クラフトビール「よなよなエール」の5種のビールがモチーフ。ビール好きへのプレゼントにも。", "tags": ["よなよなエール", "クラフトビール", "企業コラボ"], "search_keyword": "よなよなエール グッズコレクション ガチャ", "source_url": "https://bestcalendar.jp/press/148674"}, {"id": "kenele-berobero-omamori", "name": "べろべろの神様 おまもりマスコット", "maker": "ケンエレファント", "genre": "アート・クリエイター", "release": "2026-12", "release_label": "2026年12月", "price": null, "kinds": null, "lineup": [], "description": "ちょっとシュールな“べろべろの神様”がおまもり型マスコットに。", "tags": ["おまもり", "シュール", "マスコット"], "search_keyword": "べろべろの神様 おまもりマスコット", "source_url": "https://bestcalendar.jp/press/148674"}, {"id": "kenele-hatchpotch", "name": "「ハッチポッチステーション」グッズコレクション", "maker": "ケンエレファント", "genre": "企業・作品コラボ", "release": "2026-12", "release_label": "2026年12月", "price": null, "kinds": null, "lineup": [], "description": "懐かしのNHK教育番組『ハッチポッチステーション』のグッズがカプセルトイに。", "tags": ["ハッチポッチステーション", "レトロ", "NHK"], "search_keyword": "ハッチポッチステーション グッズコレクション", "source_url": "https://bestcalendar.jp/press/148674"}, {"id": "kenele-beco81-2", "name": "beco+81 アートエモーショナル コレクション 第2弾", "maker": "ケンエレファント", "genre": "アート・クリエイター", "release": "2026-12", "release_label": "2026年12月", "price": null, "kinds": null, "lineup": [], "description": "人気作家beco+81の作品を立体化したアートコレクションの第2弾。", "tags": ["beco+81", "アート", "作家コラボ"], "search_keyword": "beco+81 アートエモーショナル コレクション 第2弾", "source_url": "https://bestcalendar.jp/press/148674"}, {"id": "bandai-ms-mechanical-bust-10", "name": "MS MECHANICAL BUST 10 デスティニーガンダム", "maker": "バンダイ", "genre": "メカ・ロボット", "release": "2026-12", "release_label": "2026年12月", "price": null, "kinds": null, "lineup": [], "description": "全高約9.5cmの精密胸像シリーズ第10弾。改修前イメージの高彩度カラーと、VPS装甲未起動状態のグレー装甲パーツを展開。", "tags": ["ガンダム", "ガンダムSEED DESTINY", "メカ"], "search_keyword": "MSメカニカルバスト10 デスティニーガンダム", "source_url": "https://www.toy-people.com/jp/?p=112751"}, {"id": "bandai-chokaguya-machibouke", "name": "超かぐや姫! まちぼうけ", "maker": "バンダイ", "genre": "人気キャラ", "release": "2026-11", "release_label": "2026年11月下旬", "price": null, "kinds": 4, "lineup": [], "description": "人気の“まちぼうけ”シリーズに『超かぐや姫!』が登場。ちょこんと待つ姿を集めて並べたい全4種。", "tags": ["超かぐや姫", "まちぼうけ", "アニメ"], "search_keyword": "超かぐや姫 まちぼうけ 全4種", "source_url": "https://www.toy-people.com/jp/?p=112717"}, {"id": "kenele-victor-historical-2", "name": "ビクター ヒストリカル ミニチュアコレクション 第2弾", "maker": "ケンエレファント", "genre": "ミニチュア家電", "release": "2026-11", "release_label": "2026年11月", "price": null, "kinds": null, "lineup": [], "description": "日本の音響・映像機器の名機をミニチュアで再現する人気シリーズの第2弾。レトロ家電好き必携。", "tags": ["ビクター", "レトロ家電", "ミニチュア"], "search_keyword": "ビクター ヒストリカル ミニチュアコレクション 第2弾", "source_url": "https://prtimes.jp/main/html/rd/p/000000111.000166988.html"}, {"id": "kenele-space-toolpack", "name": "スペース ツールパック", "maker": "ケンエレファント", "genre": "雑貨・実用", "release": "2026-11", "release_label": "2026年11月", "price": null, "kinds": null, "lineup": [], "description": "宇宙モチーフの実用系カプセルトイ。持ち歩きたくなる“使えるガチャ”。", "tags": ["宇宙", "実用", "ポーチ"], "search_keyword": "ケンエレファント スペース ツールパック", "source_url": "https://prtimes.jp/main/html/rd/p/000000111.000166988.html"}, {"id": "kenele-mojojojo-teddy-2nd", "name": "mojojojo テディ ジョージョー フィギュアコレクション 2nd color", "maker": "ケンエレファント", "genre": "アート・クリエイター", "release": "2026-11", "release_label": "2026年11月", "price": null, "kinds": null, "lineup": [], "description": "人気作家mojojojoのテディベア「ジョージョー」が新色で再登場。", "tags": ["mojojojo", "テディベア", "新色"], "search_keyword": "mojojojo テディ ジョージョー 2nd color", "source_url": "https://prtimes.jp/main/html/rd/p/000000111.000166988.html"}, {"id": "bushicap-jojo-sdc-rich", "name": "ジョジョの奇妙な冒険 スターダストクルセイダース コレクションフィギュアRICH", "maker": "ブシロードクリエイティブ", "genre": "人気キャラ", "release": "2026-10", "release_label": "2026年10月", "price": 500, "kinds": null, "lineup": [], "description": "全高約5cmのリッチ仕様コレクションフィギュア。ボックス版（660円）も11月27日発売。", "tags": ["ジョジョ", "第3部", "フィギュア"], "search_keyword": "ジョジョ スターダストクルセイダース コレクションフィギュアRICH", "source_url": "https://www.toy-people.com/jp/?p=111807"}, {"id": "bushicap-kisekoi-marin", "name": "その着せ替え人形は恋をする Season 2 海夢がいっぱい みあげてすたぁマスコット", "maker": "ブシロードクリエイティブ", "genre": "人気キャラ", "release": "2026-10", "release_label": "2026年10月下旬", "price": 500, "kinds": null, "lineup": [], "description": "見上げるポーズがかわいい海夢のマスコット。全高約5cm。ボックス版（660円）も11月27日発売。", "tags": ["着せ恋", "喜多川海夢", "マスコット"], "search_keyword": "着せ恋 海夢がいっぱい みあげてすたぁマスコット", "source_url": "https://www.toy-people.com/jp/?p=111045"}, {"id": "kenele-casio-keyboard", "name": "CASIO キーボード名機 ミニチュアマスコット", "maker": "ケンエレファント", "genre": "ミニチュア家電", "release": "2026-10", "release_label": "2026年10月", "price": null, "kinds": null, "lineup": [], "description": "カシオの歴代キーボード名機を手のひらサイズに。デスクに並べたくなる楽器ミニチュア。", "tags": ["CASIO", "楽器", "ミニチュア"], "search_keyword": "CASIO キーボード名機 ミニチュアマスコット", "source_url": "https://www.inside-games.jp/release/prtimes/20260624/293080.html"}, {"id": "kitan-fukura-fukuro-flocky", "name": "ふっくら福福フクロウ フロッキー", "maker": "キタンクラブ", "genre": "動物", "release": "2026-09", "release_label": "2026年9月4日〜", "price": 300, "kinds": 6, "lineup": ["フクロウ", "メンフクロウ", "シロフクロウ", "ワシミミズク", "ウサギフクロウ", "アフリカオオコノハズク"], "description": "人気シリーズの“フクロウ”がもふもふフロッキー仕様に。首の可動ギミックつきで、ゆらゆら揺れる。", "tags": ["フクロウ", "フロッキー", "動物"], "search_keyword": "ふっくら福福フクロウ フロッキー 全6種", "source_url": "https://www.toy-people.com/jp/?p=113882"}]}</script>
+
+<script>
+/* =====================================================================
+ *  CONFIG ― ここだけ書き換えれば全商品のリンクにIDが付与されます
+ * ===================================================================== */
+const CONFIG = {
+  siteName: "ガチャ新作カレンダー＆コンプ予約ナビ",
+  dataUrl: "data/gacha.json",
+
+  // 楽天アフィリエイトID（例: "1a2b3c4d.5e6f7a8b.1a2b3c4d.5e6f7a8b"）
+  rakutenAffiliateId: "",
+
+  // AmazonアソシエイトのトラッキングID（例: "yourname-22"）
+  amazonTag: "",
+
+  // バリューコマース（Yahoo!ショッピング）の sid / pid
+  valuecommerce: { sid: "", pid: "" },
+
+  // Google AdSense（例: client "ca-pub-1234567890123456"、各スロットIDは管理画面で作成）
+  adsense: {
+    client: "",
+    slots: { header: "", infeed: "", footer: "" },
+  },
+  adEvery: 5,                 // リストの何件おきに広告を入れるか
+
+  // （任意）Google アナリティクス4 の測定ID（例: "G-XXXXXXXXXX"）。CTAクリックを計測します
+  ga4Id: "",
+
+  // 検索キーワードの末尾に付ける語（コンプセットを狙い撃ち）
+  compSuffix: "コンプ",
+
+  ctaCopies: [
+    "回してダブる前に全種コンプを予約する →",
+    "ダブり0円！全種セットで一気にそろえる →",
+    "売り切れ前に全種コンプを確保する →",
+  ],
+};
+/* ===================================================================== */
+
+(() => {
+  "use strict";
+
+  const FAV_KEY = "gachaNavi.favorites.v1";
+  const state = { items: [], q: "", month: "", maker: "", genre: "", favOnly: false, sort: "release_desc" };
+  const $ = (s) => document.querySelector(s);
+  const grid = $("#grid");
+
+  // ---------- お気に入り（localStorage） ----------
+  const favStore = {
+    read() { try { return new Set(JSON.parse(localStorage.getItem(FAV_KEY) || "[]")); } catch { return new Set(); } },
+    write(set) { try { localStorage.setItem(FAV_KEY, JSON.stringify([...set])); } catch { /* プライベートモード等 */ } },
+  };
+  let favs = favStore.read();
+
+  // ---------- ユーティリティ ----------
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const yen = (n) => (n == null ? null : n.toLocaleString("ja-JP") + "円");
+  const monthLabel = (ym) => { const [y, m] = ym.split("-"); return `${y}年${Number(m)}月`; };
+  const nowYm = (() => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}`; })();
+  const addMonths = (ym, n) => { const [y, m] = ym.split("-").map(Number); const d = new Date(y, m - 1 + n, 1); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}`; };
+  const hash = (s) => { let h = 0; for (const c of s) h = (h * 31 + c.codePointAt(0)) >>> 0; return h; };
+
+  // 全種を自力で回してそろえるときの平均回数（コレクター問題: n × 調和数）
+  const expectedPulls = (n) => { let h = 0; for (let i = 1; i <= n; i++) h += 1 / i; return n * h; };
+
+  function toast(msg) {
+    const t = $("#toast"); t.textContent = msg; t.classList.add("show");
+    clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove("show"), 1600);
+  }
+
+  // ---------- アフィリエイトリンク生成 ----------
+  // 「全5種」などは出品タイトルの書き方が店ごとに違うため外し、末尾に CONFIG.compSuffix を付ける
+  const keywordOf = (item) => `${(item.search_keyword || item.name).replace(/全\s*\d+\s*種/g, "").trim()} ${CONFIG.compSuffix}`.trim();
+
+  function rakutenUrl(item) {
+    const kw = encodeURIComponent(keywordOf(item));
+    const target = `https://search.rakuten.co.jp/search/mall/${kw}/`;
+    if (!CONFIG.rakutenAffiliateId) return target;
+    const t = encodeURIComponent(target);
+    return `https://hb.afl.rakuten.co.jp/hgc/${CONFIG.rakutenAffiliateId}/?pc=${t}&m=${t}`;
+  }
+  function amazonUrl(item) {
+    const u = new URL("https://www.amazon.co.jp/s");
+    u.searchParams.set("k", keywordOf(item));
+    if (CONFIG.amazonTag) u.searchParams.set("tag", CONFIG.amazonTag);
+    return u.toString();
+  }
+  function yahooUrl(item) {
+    const target = `https://shopping.yahoo.co.jp/search?p=${encodeURIComponent(keywordOf(item))}`;
+    const { sid, pid } = CONFIG.valuecommerce;
+    if (!sid || !pid) return target;
+    return `https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=${encodeURIComponent(sid)}&pid=${encodeURIComponent(pid)}&vc_url=${encodeURIComponent(target)}`;
+  }
+
+  // ---------- 広告枠 ----------
+  let adsenseLoaded = false;
+  function loadAdsense() {
+    if (adsenseLoaded || !CONFIG.adsense.client) return;
+    adsenseLoaded = true;
+    const s = document.createElement("script");
+    s.async = true; s.crossOrigin = "anonymous";
+    s.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(CONFIG.adsense.client)}`;
+    document.head.appendChild(s);
+  }
+  function fillAd(el, position) {
+    if (el.dataset.filled) return;
+    el.dataset.filled = "1";
+    const slot = CONFIG.adsense.slots[position === "infeed" ? "infeed" : position];
+    if (CONFIG.adsense.client && slot) {
+      loadAdsense();
+      el.innerHTML = `<div class="ad-label">スポンサーリンク</div>
+        <ins class="adsbygoogle" style="display:block" data-ad-client="${esc(CONFIG.adsense.client)}"
+             data-ad-slot="${esc(slot)}" data-ad-format="auto" data-full-width-responsive="true"></ins>`;
+      try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch { /* noop */ }
+    } else {
+      el.innerHTML = `<div class="ad-label">スポンサーリンク</div><div class="ad-placeholder">広告枠（${esc(position)}）<br>CONFIG.adsense を設定すると表示されます</div>`;
+    }
+  }
+  const adSlotHtml = (pos) => `<div class="ad-slot ${pos === "infeed" ? "in-feed" : ""}" data-ad-position="${pos}"></div>`;
+  const fillAllAds = () => document.querySelectorAll(".ad-slot[data-ad-position]").forEach((el) => fillAd(el, el.dataset.adPosition));
+
+  // ---------- 計測 ----------
+  function track(event, params) {
+    if (typeof window.gtag === "function") window.gtag("event", event, params);
+  }
+  if (CONFIG.ga4Id) {
+    const s = document.createElement("script");
+    s.async = true; s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(CONFIG.ga4Id)}`;
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag("js", new Date()); window.gtag("config", CONFIG.ga4Id);
+  }
+
+  // ---------- カード描画 ----------
+  const capsuleColors = ["#ff5a5f", "#ffb400", "#2bb5a0", "#5b8def", "#b06ab3", "#ff8a5b"];
+
+  function badgeHtml(item) {
+    const b = [];
+    if (item.release === nowYm) b.push('<span class="badge hot">今月発売</span>');
+    else if (item.release === addMonths(nowYm, 1)) b.push('<span class="badge soon">来月発売</span>');
+    else if (item.release > addMonths(nowYm, 1)) b.push('<span class="badge soon">予約受付中</span>');
+    if (item.auto) b.push('<span class="badge auto">新着コンプ</span>');
+    return `<div class="badges">${b.join("")}</div>`;
+  }
+
+  function thumbHtml(item) {
+    const img = item.image || item.market?.image;
+    if (img) return `<img src="${esc(img)}" alt="${esc(item.name)} の全種コンプセット" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`;
+    const color = capsuleColors[hash(item.maker || item.name) % capsuleColors.length];
+    return `<div class="capsule" style="background:${color}"><b>${esc((item.maker || "？").slice(0, 1))}</b></div>`;
+  }
+
+  function dupeHtml(item) {
+    if (!item.kinds || item.kinds < 2) return "";
+    const pulls = expectedPulls(item.kinds);
+    const cost = item.price ? `（約${yen(Math.round(pulls) * item.price)}）` : "";
+    return `<div class="dupe">自力で全${item.kinds}種そろえるには<strong>平均約${pulls.toFixed(1)}回</strong>${cost}必要。<br>ダブりが出る前に、全種セットと比べてみませんか？</div>`;
+  }
+
+  function cardHtml(item) {
+    const isFav = favs.has(item.id);
+    const copy = CONFIG.ctaCopies[hash(item.id) % CONFIG.ctaCopies.length];
+    const facts = [
+      `<div>発売 <b>${esc(item.release_label || monthLabel(item.release))}</b></div>`,
+      `<div>1回 <b>${item.price ? esc(yen(item.price)) : "価格未発表"}</b></div>`,
+      item.kinds ? `<div>全<b>${item.kinds}</b>種</div>` : "",
+    ].join("");
+    const lineup = (item.lineup || []).length ? `<div class="lineup">${item.lineup.map((l) => `<span>${esc(l)}</span>`).join("")}</div>` : "";
+    const market = item.market?.rakuten_min_price
+      ? `<div class="market">楽天でコンプセット ${item.market.rakuten_count || 1}件出品中・${esc(yen(item.market.rakuten_min_price))}〜</div>` : "";
+    const rel = 'rel="sponsored noopener" target="_blank"';
+    const src = item.source_url ? `<div class="src"><a href="${esc(item.source_url)}" target="_blank" rel="noopener">情報元</a></div>` : "";
+
+    return `<article class="card" data-id="${esc(item.id)}">
+      <div class="thumb">${thumbHtml(item)}${badgeHtml(item)}
+        <button class="fav-btn" data-fav="${esc(item.id)}" aria-pressed="${isFav}" aria-label="お気に入り${isFav ? "から外す" : "に追加"}">${isFav ? "♥" : "♡"}</button>
+      </div>
+      <div class="body">
+        <div class="maker"><span>${esc(item.maker)}</span><span class="g">${esc(item.genre)}</span></div>
+        <h3 class="name">${esc(item.name)}</h3>
+        <div class="facts">${facts}</div>
+        ${item.description ? `<p class="desc">${esc(item.description)}</p>` : ""}
+        ${lineup}
+        ${dupeHtml(item)}
+        ${market}
+        <div class="cta">
+          <p class="cta-copy">${esc(copy)}</p>
+          <div class="shops">
+            <a class="shop rakuten" ${rel} href="${esc(rakutenUrl(item))}" data-shop="rakuten">楽天市場<small>全種セットを探す</small></a>
+            <a class="shop amazon" ${rel} href="${esc(amazonUrl(item))}" data-shop="amazon">Amazon<small>コンプを探す</small></a>
+            <a class="shop yahoo" ${rel} href="${esc(yahooUrl(item))}" data-shop="yahoo">Yahoo!<small>ショッピング</small></a>
+          </div>
+        </div>
+        ${src}
+      </div>
+    </article>`;
+  }
+
+  // ---------- 絞り込み ----------
+  function filtered() {
+    const q = state.q.trim().toLowerCase().normalize("NFKC");
+    const words = q.split(/\s+/).filter(Boolean);
+    let list = state.items.filter((it) => {
+      if (state.month && it.release !== state.month) return false;
+      if (state.maker && it.maker !== state.maker) return false;
+      if (state.genre && it.genre !== state.genre) return false;
+      if (state.favOnly && !favs.has(it.id)) return false;
+      if (words.length) {
+        const hay = [it.name, it.maker, it.genre, it.description, ...(it.tags || []), ...(it.lineup || [])].join(" ").toLowerCase().normalize("NFKC");
+        if (!words.every((w) => hay.includes(w))) return false;
+      }
+      return true;
+    });
+    const by = {
+      release_desc: (a, b) => b.release.localeCompare(a.release) || a.name.localeCompare(b.name, "ja"),
+      release_asc: (a, b) => a.release.localeCompare(b.release) || a.name.localeCompare(b.name, "ja"),
+      price_asc: (a, b) => (a.price ?? 1e9) - (b.price ?? 1e9),
+      kinds_desc: (a, b) => (b.kinds ?? 0) - (a.kinds ?? 0),
+    }[state.sort];
+    return list.sort(by);
+  }
+
+  function render() {
+    const list = filtered();
+    const groupByMonth = state.sort.startsWith("release");
+    let html = "", lastMonth = null;
+    list.forEach((item, i) => {
+      if (groupByMonth && item.release !== lastMonth) {
+        lastMonth = item.release;
+        const n = list.filter((x) => x.release === item.release).length;
+        html += `<div class="month-head"><h2>${esc(monthLabel(item.release))}発売</h2><span>${n}件</span></div>`;
+      }
+      html += cardHtml(item);
+      if ((i + 1) % CONFIG.adEvery === 0 && i !== list.length - 1) html += adSlotHtml("infeed"); // 広告枠②：5件おき
+    });
+    if (!list.length) {
+      html = `<div class="empty">${state.favOnly ? "お気に入りはまだありません。<br>カードの ♡ をタップすると保存できます。" : "条件に合うガチャが見つかりませんでした。"}</div>`;
+    }
+    grid.innerHTML = html;
+    fillAllAds();
+
+    $("#resultCount").textContent = `${list.length}件 / 全${state.items.length}件`;
+    const active = state.q || state.month || state.maker || state.genre || state.favOnly;
+    $("#resetBtn").hidden = !active;
+  }
+
+  function buildChips(container, values, key, labelFn = (v) => v) {
+    const el = $(container);
+    const all = [["", "すべて"], ...values.map((v) => [v, labelFn(v)])];
+    el.innerHTML = all.map(([v, l]) => `<button class="chip" data-key="${key}" data-val="${esc(v)}" aria-pressed="${state[key] === v}">${esc(l)}</button>`).join("");
+  }
+  function syncChips() {
+    document.querySelectorAll(".chip[data-key]").forEach((c) => c.setAttribute("aria-pressed", String(state[c.dataset.key] === c.dataset.val)));
+    $("#favOnly").setAttribute("aria-pressed", String(state.favOnly));
+    $("#sort").value = state.sort;
+  }
+
+  // ---------- URL に絞り込み状態を保存（SNSシェア・SEO向け） ----------
+  function writeUrl() {
+    const p = new URLSearchParams();
+    ["q", "month", "maker", "genre"].forEach((k) => state[k] && p.set(k, state[k]));
+    if (state.sort !== "release_desc") p.set("sort", state.sort);
+    const qs = p.toString();
+    try { history.replaceState(null, "", qs ? `?${qs}` : location.pathname); } catch { /* sandbox */ }
+  }
+  function readUrl() {
+    const p = new URLSearchParams(location.search);
+    ["q", "month", "maker", "genre", "sort"].forEach((k) => p.get(k) && (state[k] = p.get(k)));
+  }
+
+  // ---------- イベント ----------
+  let qTimer;
+  $("#q").addEventListener("input", (e) => {
+    clearTimeout(qTimer);
+    qTimer = setTimeout(() => { state.q = e.target.value; writeUrl(); render(); }, 150);
+  });
+  $("#toggleFilters").addEventListener("click", (e) => {
+    const open = $("#filters").classList.toggle("open");
+    e.currentTarget.setAttribute("aria-expanded", String(open));
+  });
+  $("#filters").addEventListener("click", (e) => {
+    const c = e.target.closest(".chip[data-key]");
+    if (!c) return;
+    state[c.dataset.key] = c.dataset.val;
+    syncChips(); writeUrl(); render();
+  });
+  $("#favOnly").addEventListener("click", () => { state.favOnly = !state.favOnly; syncChips(); render(); });
+  $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; writeUrl(); render(); });
+  $("#resetBtn").addEventListener("click", () => {
+    Object.assign(state, { q: "", month: "", maker: "", genre: "", favOnly: false, sort: "release_desc" });
+    $("#q").value = ""; syncChips(); writeUrl(); render();
+  });
+  grid.addEventListener("click", (e) => {
+    const f = e.target.closest("[data-fav]");
+    if (f) {
+      const id = f.dataset.fav;
+      favs.has(id) ? favs.delete(id) : favs.add(id);
+      favStore.write(favs);
+      const on = favs.has(id);
+      f.setAttribute("aria-pressed", String(on)); f.textContent = on ? "♥" : "♡";
+      f.setAttribute("aria-label", `お気に入り${on ? "から外す" : "に追加"}`);
+      toast(on ? "お気に入りに保存しました" : "お気に入りから外しました");
+      if (state.favOnly) render();
+      return;
+    }
+    const a = e.target.closest("a[data-shop]");
+    if (a) {
+      const id = a.closest(".card")?.dataset.id;
+      track("affiliate_click", { shop: a.dataset.shop, item_id: id });
+    }
+  });
+
+  // ---------- データ読み込み ----------
+  function normalize(raw) {
+    const items = Array.isArray(raw) ? raw : raw?.items || [];
+    return items.filter((x) => x && x.id && x.name && /^\d{4}-\d{2}$/.test(x.release || ""));
+  }
+
+  async function load() {
+    let data = null;
+    try {
+      const res = await fetch(CONFIG.dataUrl, { cache: "no-cache" });
+      if (res.ok) data = await res.json();
+    } catch { /* ローカルで直接開いた場合など */ }
+    if (!data || !normalize(data).length) {
+      try { data = JSON.parse($("#fallback-data").textContent); } catch { data = []; }
+    }
+    state.items = normalize(data);
+
+    const upd = data?.updated_at ? new Date(data.updated_at) : null;
+    $("#updatedAt").textContent = upd && !isNaN(upd)
+      ? `最終更新：${upd.getFullYear()}年${upd.getMonth() + 1}月${upd.getDate()}日（毎週自動更新）`
+      : "毎週自動更新";
+
+    const uniq = (k) => [...new Set(state.items.map((i) => i[k]).filter(Boolean))];
+    buildChips("#monthChips", uniq("release").sort(), "month", monthLabel);
+    const makerOrder = ["バンダイ", "タカラトミーアーツ", "キタンクラブ", "ケンエレファント", "ブシロードクリエイティブ"];
+    buildChips("#makerChips", uniq("maker").sort((a, b) => ((makerOrder.indexOf(a) + 1) || 99) - ((makerOrder.indexOf(b) + 1) || 99)), "maker");
+    buildChips("#genreChips", uniq("genre").sort((a, b) => a.localeCompare(b, "ja")), "genre");
+
+    readUrl();
+    $("#q").value = state.q;
+    syncChips();
+    render();
+  }
+
+  $("#year").textContent = new Date().getFullYear();
+  load();
+})();
+</script>
+</body>
+</html>

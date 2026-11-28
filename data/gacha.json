@@ -1,0 +1,407 @@
+{
+  "updated_at": "2026-11-27T21:20:23+09:00",
+  "count": 20,
+  "items": [
+    {
+      "id": "tarts-katazun-dgrayman",
+      "name": "肩ズンFig. D.Gray-man",
+      "maker": "タカラトミーアーツ",
+      "genre": "人気キャラ",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": 400,
+      "kinds": 3,
+      "lineup": [
+        "アレン・ウォーカー",
+        "神田ユウ",
+        "ラビ"
+      ],
+      "description": "仲間の肩にもたれてうたた寝する人気シリーズ。黒の教団の団服姿で、並べると互いにもたれかかる。全高約45mm。",
+      "tags": [
+        "肩ズン",
+        "D.Gray-man",
+        "フィギュア"
+      ],
+      "search_keyword": "肩ズンFig. D.Gray-man 全3種",
+      "source_url": "https://www.toy-people.com/jp/?p=114805"
+    },
+    {
+      "id": "kenele-kougai-kyojin",
+      "name": "公害巨人 フィギュアコレクション",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": null,
+      "kinds": null,
+      "lineup": [],
+      "description": "インパクト抜群の造形で話題を呼びそうなフィギュアコレクション。",
+      "tags": [
+        "公害巨人",
+        "フィギュア",
+        "怪獣"
+      ],
+      "search_keyword": "公害巨人 フィギュアコレクション",
+      "source_url": "https://bestcalendar.jp/press/148674"
+    },
+    {
+      "id": "bandai-mha-gyuucot",
+      "name": "僕のヒーローアカデミア ぎゅーこっと",
+      "maker": "バンダイ",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": 500,
+      "kinds": 5,
+      "lineup": [
+        "緑谷出久",
+        "爆豪勝己",
+        "麗日お茶子",
+        "轟焦凍",
+        "ホークス"
+      ],
+      "description": "約4.5cmのデフォルメフィギュアが、オールマイト（ホークスはエンデヴァー）の小さなぬいぐるみを抱きしめる“ダブルのかわいさ”。",
+      "tags": [
+        "ヒロアカ",
+        "アニメ",
+        "フィギュア"
+      ],
+      "search_keyword": "僕のヒーローアカデミア ぎゅーこっと 全5種",
+      "source_url": "https://www.toy-people.com/jp/?p=113662"
+    },
+    {
+      "id": "kenele-budweiser-miniature",
+      "name": "バドワイザー ミニチュアマスコット",
+      "maker": "ケンエレファント",
+      "genre": "企業・作品コラボ",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": null,
+      "kinds": null,
+      "lineup": [],
+      "description": "米国ビールブランド「バドワイザー」の世界観をミニチュアマスコットで再現した企業コラボ。",
+      "tags": [
+        "バドワイザー",
+        "ビール",
+        "企業コラボ"
+      ],
+      "search_keyword": "バドワイザー ミニチュアマスコット ガチャ",
+      "source_url": "https://bestcalendar.jp/press/148674"
+    },
+    {
+      "id": "kenele-youkai-ningen-bem",
+      "name": "タイムトラベルシリーズ 妖怪人間ベム",
+      "maker": "ケンエレファント",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": null,
+      "kinds": null,
+      "lineup": [
+        "ベム",
+        "ベラ",
+        "ベロ"
+      ],
+      "description": "昭和の名作アニメ『妖怪人間ベム』がタイムトラベルシリーズに登場。",
+      "tags": [
+        "妖怪人間ベム",
+        "昭和レトロ",
+        "アニメ"
+      ],
+      "search_keyword": "タイムトラベルシリーズ 妖怪人間ベム",
+      "source_url": "https://bestcalendar.jp/press/148674"
+    },
+    {
+      "id": "kenele-cookiedog",
+      "name": "クッキードッグ マスコットチャーム",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": null,
+      "kinds": null,
+      "lineup": [],
+      "description": "原作カラーに加え、ラメ・蓄光仕様も展開予定のマスコットチャーム。",
+      "tags": [
+        "クッキードッグ",
+        "チャーム",
+        "蓄光"
+      ],
+      "search_keyword": "クッキードッグ マスコットチャーム",
+      "source_url": "https://bestcalendar.jp/press/148674"
+    },
+    {
+      "id": "bandai-ccsakura-sanrio-charm",
+      "name": "カードキャプターさくら×サンリオキャラクターズ コラボチャーム",
+      "maker": "バンダイ",
+      "genre": "企業・作品コラボ",
+      "release": "2026-12",
+      "release_label": "2026年12月下旬",
+      "price": 400,
+      "kinds": 5,
+      "lineup": [],
+      "description": "『カードキャプターさくら』とサンリオキャラクターズの夢のコラボチャーム。全長約5cm。",
+      "tags": [
+        "CCさくら",
+        "サンリオ",
+        "チャーム"
+      ],
+      "search_keyword": "カードキャプターさくら サンリオ コラボチャーム 全5種",
+      "source_url": "https://www.toy-people.com/jp/?p=113767"
+    },
+    {
+      "id": "kenele-yonayona-ale",
+      "name": "よなよなエール グッズコレクション",
+      "maker": "ケンエレファント",
+      "genre": "企業・作品コラボ",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": null,
+      "kinds": 5,
+      "lineup": [],
+      "description": "クラフトビール「よなよなエール」の5種のビールがモチーフ。ビール好きへのプレゼントにも。",
+      "tags": [
+        "よなよなエール",
+        "クラフトビール",
+        "企業コラボ"
+      ],
+      "search_keyword": "よなよなエール グッズコレクション ガチャ",
+      "source_url": "https://bestcalendar.jp/press/148674"
+    },
+    {
+      "id": "kenele-berobero-omamori",
+      "name": "べろべろの神様 おまもりマスコット",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": null,
+      "kinds": null,
+      "lineup": [],
+      "description": "ちょっとシュールな“べろべろの神様”がおまもり型マスコットに。",
+      "tags": [
+        "おまもり",
+        "シュール",
+        "マスコット"
+      ],
+      "search_keyword": "べろべろの神様 おまもりマスコット",
+      "source_url": "https://bestcalendar.jp/press/148674"
+    },
+    {
+      "id": "kenele-hatchpotch",
+      "name": "「ハッチポッチステーション」グッズコレクション",
+      "maker": "ケンエレファント",
+      "genre": "企業・作品コラボ",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": null,
+      "kinds": null,
+      "lineup": [],
+      "description": "懐かしのNHK教育番組『ハッチポッチステーション』のグッズがカプセルトイに。",
+      "tags": [
+        "ハッチポッチステーション",
+        "レトロ",
+        "NHK"
+      ],
+      "search_keyword": "ハッチポッチステーション グッズコレクション",
+      "source_url": "https://bestcalendar.jp/press/148674"
+    },
+    {
+      "id": "kenele-beco81-2",
+      "name": "beco+81 アートエモーショナル コレクション 第2弾",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": null,
+      "kinds": null,
+      "lineup": [],
+      "description": "人気作家beco+81の作品を立体化したアートコレクションの第2弾。",
+      "tags": [
+        "beco+81",
+        "アート",
+        "作家コラボ"
+      ],
+      "search_keyword": "beco+81 アートエモーショナル コレクション 第2弾",
+      "source_url": "https://bestcalendar.jp/press/148674"
+    },
+    {
+      "id": "bandai-ms-mechanical-bust-10",
+      "name": "MS MECHANICAL BUST 10 デスティニーガンダム",
+      "maker": "バンダイ",
+      "genre": "メカ・ロボット",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": null,
+      "kinds": null,
+      "lineup": [],
+      "description": "全高約9.5cmの精密胸像シリーズ第10弾。改修前イメージの高彩度カラーと、VPS装甲未起動状態のグレー装甲パーツを展開。",
+      "tags": [
+        "ガンダム",
+        "ガンダムSEED DESTINY",
+        "メカ"
+      ],
+      "search_keyword": "MSメカニカルバスト10 デスティニーガンダム",
+      "source_url": "https://www.toy-people.com/jp/?p=112751"
+    },
+    {
+      "id": "bandai-chokaguya-machibouke",
+      "name": "超かぐや姫! まちぼうけ",
+      "maker": "バンダイ",
+      "genre": "人気キャラ",
+      "release": "2026-11",
+      "release_label": "2026年11月下旬",
+      "price": null,
+      "kinds": 4,
+      "lineup": [],
+      "description": "人気の“まちぼうけ”シリーズに『超かぐや姫!』が登場。ちょこんと待つ姿を集めて並べたい全4種。",
+      "tags": [
+        "超かぐや姫",
+        "まちぼうけ",
+        "アニメ"
+      ],
+      "search_keyword": "超かぐや姫 まちぼうけ 全4種",
+      "source_url": "https://www.toy-people.com/jp/?p=112717"
+    },
+    {
+      "id": "kenele-victor-historical-2",
+      "name": "ビクター ヒストリカル ミニチュアコレクション 第2弾",
+      "maker": "ケンエレファント",
+      "genre": "ミニチュア家電",
+      "release": "2026-11",
+      "release_label": "2026年11月",
+      "price": null,
+      "kinds": null,
+      "lineup": [],
+      "description": "日本の音響・映像機器の名機をミニチュアで再現する人気シリーズの第2弾。レトロ家電好き必携。",
+      "tags": [
+        "ビクター",
+        "レトロ家電",
+        "ミニチュア"
+      ],
+      "search_keyword": "ビクター ヒストリカル ミニチュアコレクション 第2弾",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000111.000166988.html"
+    },
+    {
+      "id": "kenele-space-toolpack",
+      "name": "スペース ツールパック",
+      "maker": "ケンエレファント",
+      "genre": "雑貨・実用",
+      "release": "2026-11",
+      "release_label": "2026年11月",
+      "price": null,
+      "kinds": null,
+      "lineup": [],
+      "description": "宇宙モチーフの実用系カプセルトイ。持ち歩きたくなる“使えるガチャ”。",
+      "tags": [
+        "宇宙",
+        "実用",
+        "ポーチ"
+      ],
+      "search_keyword": "ケンエレファント スペース ツールパック",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000111.000166988.html"
+    },
+    {
+      "id": "kenele-mojojojo-teddy-2nd",
+      "name": "mojojojo テディ ジョージョー フィギュアコレクション 2nd color",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2026-11",
+      "release_label": "2026年11月",
+      "price": null,
+      "kinds": null,
+      "lineup": [],
+      "description": "人気作家mojojojoのテディベア「ジョージョー」が新色で再登場。",
+      "tags": [
+        "mojojojo",
+        "テディベア",
+        "新色"
+      ],
+      "search_keyword": "mojojojo テディ ジョージョー 2nd color",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000111.000166988.html"
+    },
+    {
+      "id": "bushicap-jojo-sdc-rich",
+      "name": "ジョジョの奇妙な冒険 スターダストクルセイダース コレクションフィギュアRICH",
+      "maker": "ブシロードクリエイティブ",
+      "genre": "人気キャラ",
+      "release": "2026-10",
+      "release_label": "2026年10月",
+      "price": 500,
+      "kinds": null,
+      "lineup": [],
+      "description": "全高約5cmのリッチ仕様コレクションフィギュア。ボックス版（660円）も11月27日発売。",
+      "tags": [
+        "ジョジョ",
+        "第3部",
+        "フィギュア"
+      ],
+      "search_keyword": "ジョジョ スターダストクルセイダース コレクションフィギュアRICH",
+      "source_url": "https://www.toy-people.com/jp/?p=111807"
+    },
+    {
+      "id": "bushicap-kisekoi-marin",
+      "name": "その着せ替え人形は恋をする Season 2 海夢がいっぱい みあげてすたぁマスコット",
+      "maker": "ブシロードクリエイティブ",
+      "genre": "人気キャラ",
+      "release": "2026-10",
+      "release_label": "2026年10月下旬",
+      "price": 500,
+      "kinds": null,
+      "lineup": [],
+      "description": "見上げるポーズがかわいい海夢のマスコット。全高約5cm。ボックス版（660円）も11月27日発売。",
+      "tags": [
+        "着せ恋",
+        "喜多川海夢",
+        "マスコット"
+      ],
+      "search_keyword": "着せ恋 海夢がいっぱい みあげてすたぁマスコット",
+      "source_url": "https://www.toy-people.com/jp/?p=111045"
+    },
+    {
+      "id": "kenele-casio-keyboard",
+      "name": "CASIO キーボード名機 ミニチュアマスコット",
+      "maker": "ケンエレファント",
+      "genre": "ミニチュア家電",
+      "release": "2026-10",
+      "release_label": "2026年10月",
+      "price": null,
+      "kinds": null,
+      "lineup": [],
+      "description": "カシオの歴代キーボード名機を手のひらサイズに。デスクに並べたくなる楽器ミニチュア。",
+      "tags": [
+        "CASIO",
+        "楽器",
+        "ミニチュア"
+      ],
+      "search_keyword": "CASIO キーボード名機 ミニチュアマスコット",
+      "source_url": "https://www.inside-games.jp/release/prtimes/20260624/293080.html"
+    },
+    {
+      "id": "kitan-fukura-fukuro-flocky",
+      "name": "ふっくら福福フクロウ フロッキー",
+      "maker": "キタンクラブ",
+      "genre": "動物",
+      "release": "2026-09",
+      "release_label": "2026年9月4日〜",
+      "price": 300,
+      "kinds": 6,
+      "lineup": [
+        "フクロウ",
+        "メンフクロウ",
+        "シロフクロウ",
+        "ワシミミズク",
+        "ウサギフクロウ",
+        "アフリカオオコノハズク"
+      ],
+      "description": "人気シリーズの“フクロウ”がもふもふフロッキー仕様に。首の可動ギミックつきで、ゆらゆら揺れる。",
+      "tags": [
+        "フクロウ",
+        "フロッキー",
+        "動物"
+      ],
+      "search_keyword": "ふっくら福福フクロウ フロッキー 全6種",
+      "source_url": "https://www.toy-people.com/jp/?p=113882"
+    }
+  ]
+}
