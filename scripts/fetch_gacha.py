@@ -49,7 +49,8 @@ API_ENDPOINT = os.environ.get(
 APP_ID = os.environ.get("RAKUTEN_APP_ID", "").strip()
 AFFILIATE_ID = os.environ.get("RAKUTEN_AFFILIATE_ID", "").strip()
 ACCESS_KEY = os.environ.get("RAKUTEN_ACCESS_KEY", "").strip()
-REFERER = os.environ.get("RAKUTEN_REFERER", "").strip()
+# 新APIは Referer ヘッダー必須（無いと 403 HTTP_REFERRER_MISSING）。未設定ならサイトURLを使う
+REFERER = os.environ.get("RAKUTEN_REFERER", "").strip() or "https://gacha-navi.pages.dev/"
 
 # 新着コンプセットを発見するための検索クエリ
 DISCOVERY_QUERIES = [
@@ -119,7 +120,9 @@ def rakuten_search(keyword: str, sort: str = "standard", hits: int = 30) -> list
         params["affiliateId"] = AFFILIATE_ID
     headers = {"User-Agent": "gacha-navi-bot/1.0"}
     if ACCESS_KEY:
-        headers["accessKey"] = ACCESS_KEY  # URLに残さないようヘッダで送る
+        # 解説記事によってクエリ派・ヘッダー派があるため両方で送る（ログにURLは出さないので鍵は漏れない）
+        headers["accessKey"] = ACCESS_KEY
+        params["accessKey"] = ACCESS_KEY
     if REFERER:
         headers["Referer"] = REFERER
         u = urllib.parse.urlsplit(REFERER)
