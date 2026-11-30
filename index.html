@@ -33,7 +33,7 @@
 
   /* ヘッダー */
   header.site{background:linear-gradient(135deg,#ff5a5f 0%,#ff8a5b 100%);color:#fff;padding:18px 0 22px}
-  .brand{display:flex;align-items:center;gap:10px}
+  .brand{display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none}
   .brand svg{flex:0 0 40px}
   .brand h1{font-size:1.15rem;margin:0;line-height:1.3;letter-spacing:.02em;min-width:0;word-break:keep-all;overflow-wrap:anywhere}
   .brand small{display:block;font-size:.72rem;opacity:.9;font-weight:normal}
@@ -138,6 +138,9 @@
   .share-menu.open{display:flex}
   .sns{display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:5px 12px;font-size:.75rem;font-weight:bold;text-decoration:none;color:#fff;border:none;cursor:pointer}
   .sns.x{background:#000}.sns.line{background:#06c755}.sns.copy{background:#7a6d65}
+  .sns.threads{background:#101010}
+  .sns.insta{background:linear-gradient(45deg,#f9ce34,#ee2a7b 50%,#6228d7)}
+  .sns.more{background:#5b8def}
   .site-share{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
   .site-share .sns{background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.5)}
   .single-note{grid-column:1/-1;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:.82rem;display:flex;justify-content:space-between;align-items:center}
@@ -202,13 +205,14 @@
 
 <header class="site">
   <div class="wrap">
-    <div class="brand">
+    <a class="brand" href="/" aria-label="トップページへ">
       <svg viewBox="0 0 64 64" width="40" height="40" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="#fff" opacity=".25"/><circle cx="32" cy="32" r="22" fill="#fff"/><path d="M10 32h44a22 22 0 0 0-44 0z" fill="#ffb400"/><circle cx="32" cy="32" r="5" fill="#2b2420"/></svg>
       <h1>ガチャ新作カレンダー＆コンプ予約ナビ<small>ガチャ新作をダブる前にチェック</small></h1>
-    </div>
+    </a>
     <div class="site-share" aria-label="このサイトをシェア">
       <a class="sns x" id="siteShareX" target="_blank" rel="noopener">𝕏 シェア</a>
       <a class="sns line" id="siteShareLine" target="_blank" rel="noopener">LINE</a>
+      <a class="sns threads" id="siteShareThreads" target="_blank" rel="noopener">Threads</a>
       <a class="sns stores-link" href="#stores">📍 近くの専門店</a>
     </div>
     <div class="meta-line">
@@ -720,6 +724,16 @@ const CONFIG = {
     if (CONFIG.shareHashtags?.length) u.searchParams.set("hashtags", CONFIG.shareHashtags.join(","));
     return u.toString();
   };
+  const threadsUrl = ({ url, text }) => `https://www.threads.com/intent/post?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`;
+  // インスタは外部からの投稿用URLが無いため、スマホは共有シート（インスタを選べる）、PCはリンクをコピー
+  async function shareInsta(item, data) {
+    if (navigator.share) {
+      try { await navigator.share({ title: item.name, text: data.text, url: data.url }); } catch { /* キャンセル */ }
+    } else {
+      copyText(`${data.text}\n${data.url}`);
+      toast("コピーしました。インスタのストーリーズのリンクスタンプやDMに貼り付けてください");
+    }
+  }
   const lineUrl = ({ url, text }) => `https://social-plugins.line.me/lineit/share?url=${encodeURIComponent(url)}&text=${encodeURIComponent(text)}`;
   async function copyText(t) {
     try { await navigator.clipboard.writeText(t); toast("リンクをコピーしました"); }
@@ -729,6 +743,7 @@ const CONFIG = {
     const data = { url: baseUrl(), text: `今月・来月のガチャ新作をまとめてチェックできる「${CONFIG.siteName}」🎰` };
     $("#siteShareX").href = xUrl(data);
     $("#siteShareLine").href = lineUrl(data);
+    $("#siteShareThreads").href = threadsUrl(data);
   }
   grid.addEventListener("click", async (e) => {
     if (e.target.closest("#showAll")) { state.id = ""; writeUrl(); render(); window.scrollTo({ top: 0 }); return; }
@@ -738,17 +753,22 @@ const CONFIG = {
       if (!item) return;
       const data = itemShare(item);
       track("share_click", { item_id: item.id });
-      if (navigator.share && matchMedia("(pointer:coarse)").matches) {   // スマホは共有シートを開く
-        try { await navigator.share({ title: item.name, text: data.text, url: data.url }); } catch { /* キャンセル */ }
-        return;
-      }
       const menu = grid.querySelector(`[data-share-menu="${CSS.escape(item.id)}"]`);
       const open = !menu.classList.contains("open");
-      menu.innerHTML = open ? `<a class="sns x" href="${esc(xUrl(data))}" target="_blank" rel="noopener">𝕏 ポスト</a>
+      menu.innerHTML = open ? `<a class="sns x" href="${esc(xUrl(data))}" target="_blank" rel="noopener">𝕏</a>
         <a class="sns line" href="${esc(lineUrl(data))}" target="_blank" rel="noopener">LINE</a>
+        <a class="sns threads" href="${esc(threadsUrl(data))}" target="_blank" rel="noopener">Threads</a>
+        <button class="sns insta" data-insta="${esc(item.id)}">Instagram</button>
+        ${navigator.share ? `<button class="sns more" data-more="${esc(item.id)}">その他</button>` : ""}
         <button class="sns copy" data-copy="${esc(data.url)}">リンクをコピー</button>` : "";
       menu.classList.toggle("open", open);
       btn.setAttribute("aria-expanded", String(open));
+      return;
+    }
+    const ig = e.target.closest("[data-insta],[data-more]");
+    if (ig) {
+      const item = state.items.find((i) => i.id === (ig.dataset.insta || ig.dataset.more));
+      if (item) { track("share_click", { item_id: item.id, via: ig.dataset.insta ? "instagram" : "other" }); shareInsta(item, itemShare(item)); }
       return;
     }
     const c = e.target.closest("[data-copy]");

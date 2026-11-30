@@ -162,7 +162,7 @@ th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertic
 .shop{display:flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;color:#fff;border-radius:12px;padding:10px 4px;font-weight:bold;font-size:.85rem;line-height:1.3;min-height:54px;text-align:center}
 .shop small{font-weight:normal;font-size:.7rem;opacity:.9}.rakuten{background:#bf0000}.amazon{background:#232f3e}.amazon small{color:#ff9900;opacity:1}.yahoo{background:#ff0033}
 .official-btn{display:block;text-align:center;margin-top:10px;border:1.5px solid var(--line);border-radius:12px;padding:10px;font-size:.85rem;font-weight:bold;text-decoration:none;background:#fffdfb}
-.share{display:flex;gap:8px;margin:14px 0 4px}.sns{border-radius:999px;padding:6px 14px;font-size:.8rem;font-weight:bold;text-decoration:none;color:#fff}.x{background:#000}.line{background:#06c755}
+.share{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}.sns{border-radius:999px;padding:6px 14px;font-size:.8rem;font-weight:bold;text-decoration:none;color:#fff}.x{background:#000}.line{background:#06c755}.threads{background:#101010}.insta{background:linear-gradient(45deg,#f9ce34,#ee2a7b 50%,#6228d7);border:none;cursor:pointer;font-family:inherit}
 .src{font-size:.75rem;color:var(--sub);text-align:right}
 h2{font-size:1.05rem;margin:28px 0 10px}
 .rel{display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -216,6 +216,7 @@ def item_page(item: dict, items: list[dict], cfg: dict, today: datetime) -> str:
     x_url = "https://x.com/intent/post?" + urllib.parse.urlencode(
         {"text": share_text, "url": url, "hashtags": "ガチャガチャ,カプセルトイ,ガチャ新作"})
     line_url = "https://social-plugins.line.me/lineit/share?" + urllib.parse.urlencode({"url": url, "text": share_text})
+    threads_url = "https://www.threads.com/intent/post?" + urllib.parse.urlencode({"text": share_text, "url": url})
 
     related = [i for i in items if i["id"] != item["id"] and (i["maker"] == item["maker"] or i["genre"] == item["genre"])]
     related.sort(key=lambda i: (i["maker"] != item["maker"], abs(int(i["release"].replace("-", "")) - int(item["release"].replace("-", "")))))
@@ -283,7 +284,12 @@ def item_page(item: dict, items: list[dict], cfg: dict, today: datetime) -> str:
         <a class="shop yahoo" {rel_attr} href="{esc(yahoo_url(item, cfg))}">Yahoo!<small>コンプを探す</small></a>
       </div>
       {(lambda o: f'<a class="official-btn" href="{esc(o[0])}" target="_blank" rel="noopener">🔗 {esc(o[1])}</a>' if o else '')(official_link(item))}
-      <div class="share"><a class="sns x" href="{esc(x_url)}" target="_blank" rel="noopener">𝕏 でポスト</a><a class="sns line" href="{esc(line_url)}" target="_blank" rel="noopener">LINEで送る</a></div>
+      <div class="share"><a class="sns x" href="{esc(x_url)}" target="_blank" rel="noopener">𝕏</a><a class="sns line" href="{esc(line_url)}" target="_blank" rel="noopener">LINE</a><a class="sns threads" href="{esc(threads_url)}" target="_blank" rel="noopener">Threads</a><button class="sns insta" type="button" data-text="{esc(share_text)}" data-url="{esc(url)}" onclick="shareInsta(this)">Instagram</button></div>
+      <script>
+      function shareInsta(b){{var t=b.dataset.text,u=b.dataset.url;
+        if(navigator.share){{navigator.share({{text:t,url:u}}).catch(function(){{}});return;}}
+        var s=t+"\\n"+u;(navigator.clipboard?navigator.clipboard.writeText(s):Promise.reject()).then(function(){{alert("コピーしました。インスタのストーリーズのリンクスタンプやDMに貼り付けてください");}},function(){{prompt("このテキストをコピーしてください",s);}});}}
+      </script>
       {source}
     </div>
   </article>
