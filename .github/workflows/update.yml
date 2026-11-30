@@ -52,7 +52,11 @@ jobs:
             echo "変更なし"
           else
             git commit -m "chore(data): 自動更新 $(TZ=Asia/Tokyo date +'%Y-%m-%d')"
-            git push
+            # 同時刻に別の更新が入っていても失敗しないよう、最新を取り込んでから push（最大3回）
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && break
+              sleep 5
+            done
           fi
 
       # （任意）Cloudflare Pages / Vercel の Deploy Hook を使う場合だけ Secrets に DEPLOY_HOOK_URL を登録
