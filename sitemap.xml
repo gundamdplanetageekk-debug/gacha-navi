@@ -1,7 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://gacha-navi.pages.dev/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/items/bandai-shiromofu-neko</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/tarts-katazun-dgrayman</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://gacha-navi.pages.dev/items/kenele-frozen-mammoth</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://gacha-navi.pages.dev/items/kenele-itojunji-goods-2</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://gacha-navi.pages.dev/items/bandai-hashimotomio-ultra-04</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://gacha-navi.pages.dev/items/kenele-baccan-orby</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://gacha-navi.pages.dev/items/kenele-kenwood-goods</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/auto-b0d2bdd25c</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/auto-95a370418d</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/kenele-kougai-kyojin</loc><changefreq>weekly</changefreq></url>

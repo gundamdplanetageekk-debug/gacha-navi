@@ -1,7 +1,32 @@
 {
-  "updated_at": "2026-11-30T19:54:03+09:00",
-  "count": 24,
+  "updated_at": "2026-12-01T04:15:10+09:00",
+  "count": 30,
   "items": [
+    {
+      "id": "bandai-shiromofu-neko",
+      "name": "木彫り作家しろもふさんの猫の日常",
+      "maker": "バンダイ",
+      "genre": "アート・クリエイター",
+      "release": "2027-02",
+      "release_label": "2027年2月",
+      "price": 500,
+      "kinds": 4,
+      "lineup": [
+        "箱に入ったサバトラ猫",
+        "塾帰りの黒猫",
+        "どら焼き大好きキジ白猫",
+        "買い物中の三毛猫"
+      ],
+      "description": "木彫り作家しろもふさんが彫る、ぽっちゃり猫たちの何気ない日常のひとコマを約5〜6cmのフィギュアにしたシリーズ。",
+      "tags": [
+        "猫",
+        "木彫り",
+        "作家コラボ",
+        "フィギュア"
+      ],
+      "search_keyword": "しろもふ 猫の日常 ガシャポン 全4種",
+      "source_url": "https://www.toy-people.com/jp/?p=116068"
+    },
     {
       "id": "tarts-katazun-dgrayman",
       "name": "肩ズンFig. D.Gray-man",
@@ -31,6 +56,128 @@
         "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901tta1"
       },
       "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901tta1"
+    },
+    {
+      "id": "kenele-frozen-mammoth",
+      "name": "冷凍マンモス FROZEN MAMMOTH",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": null,
+      "kinds": null,
+      "lineup": [],
+      "description": "アートユニット「現代美術二等兵」による、思わずクスッとなる“冷凍マンモス”のジョークアートフィギュア。",
+      "tags": [
+        "現代美術二等兵",
+        "アート",
+        "ネタ系"
+      ],
+      "search_keyword": "冷凍マンモス FROZEN MAMMOTH ガチャ",
+      "source_url": "https://www.inside-games.jp/release/prtimes/20260925/309232.html",
+      "market": {
+        "yahoo_min_price": 1800,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3901kenz1.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz1"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz1"
+    },
+    {
+      "id": "kenele-itojunji-goods-2",
+      "name": "伊藤潤二グッズ Vol.2",
+      "maker": "ケンエレファント",
+      "genre": "企業・作品コラボ",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": null,
+      "kinds": null,
+      "lineup": [],
+      "description": "ホラー漫画家・伊藤潤二さんの作品世界をグッズにしたコレクションの第2弾。",
+      "tags": [
+        "伊藤潤二",
+        "ホラー",
+        "漫画"
+      ],
+      "search_keyword": "伊藤潤二グッズ Vol.2 ガチャ",
+      "source_url": "https://www.inside-games.jp/release/prtimes/20260925/309232.html",
+      "market": {
+        "yahoo_min_price": 1800,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3901kenz3.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz3"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz3"
+    },
+    {
+      "id": "bandai-hashimotomio-ultra-04",
+      "name": "はしもとみおのウルトラ怪獣彫ってみた。04",
+      "maker": "バンダイ",
+      "genre": "アート・クリエイター",
+      "release": "2027-01",
+      "release_label": "2027年1月下旬（ガシャポンオンライン配送）",
+      "price": 800,
+      "kinds": 4,
+      "lineup": [
+        "ガボラ",
+        "ぺスター",
+        "ジャミラ",
+        "ミクラス"
+      ],
+      "description": "彫刻家はしもとみおさんがウルトラ怪獣を木彫りで表現したシリーズ第4弾。木目やノミ跡まで再現した、あたたかみのある造形。",
+      "tags": [
+        "ウルトラマン",
+        "怪獣",
+        "木彫り",
+        "作家コラボ"
+      ],
+      "search_keyword": "はしもとみお ウルトラ怪獣彫ってみた 04 全4種",
+      "source_url": "https://www.inside-games.jp/article/2026/09/03/187211.html"
+    },
+    {
+      "id": "kenele-baccan-orby",
+      "name": "baccan ORBY フィギュアコレクション",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": null,
+      "kinds": null,
+      "lineup": [],
+      "description": "baccanのクリーチャー「ORBY」のフィギュアコレクション。カプセルトイ版は店頭販売のみで、別途コンプリートボックス版も用意される。",
+      "tags": [
+        "baccan",
+        "クリーチャー",
+        "作家もの"
+      ],
+      "search_keyword": "baccan ORBY フィギュアコレクション",
+      "source_url": "https://www.inside-games.jp/release/prtimes/20260925/309232.html",
+      "market": {
+        "yahoo_min_price": 2800,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3901kenz8.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz8"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz8"
+    },
+    {
+      "id": "kenele-kenwood-goods",
+      "name": "KENWOOD グッズコレクション",
+      "maker": "ケンエレファント",
+      "genre": "企業・作品コラボ",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": null,
+      "kinds": null,
+      "lineup": [],
+      "description": "オーディオブランド「KENWOOD」のロゴをモチーフにしたグッズコレクション。オーディオ好きにはたまらない企業コラボ。",
+      "tags": [
+        "企業コラボ",
+        "オーディオ",
+        "ロゴ"
+      ],
+      "search_keyword": "KENWOOD グッズコレクション ケンエレファント",
+      "source_url": "https://www.inside-games.jp/release/prtimes/20260925/309232.html"
     },
     {
       "id": "auto-b0d2bdd25c",
@@ -379,14 +526,7 @@
         "ミニチュア"
       ],
       "search_keyword": "ビクター ヒストリカル ミニチュアコレクション 第2弾",
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000111.000166988.html",
-      "market": {
-        "yahoo_min_price": 1600,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/amyu-mustore/c2611225.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2611225"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2611225"
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000111.000166988.html"
     },
     {
       "id": "kenele-space-toolpack",
@@ -484,7 +624,7 @@
       "source_url": "https://prtimes.jp/main/html/rd/p/000000111.000166988.html",
       "market": {
         "yahoo_min_price": 1880,
-        "yahoo_count": 4,
+        "yahoo_count": 5,
         "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4582783907210.html",
         "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783907210"
       },
@@ -510,7 +650,7 @@
       "source_url": "https://www.toy-people.com/jp/?p=111807",
       "market": {
         "yahoo_min_price": 2700,
-        "yahoo_count": 2,
+        "yahoo_count": 1,
         "yahoo_url": "https://store.shopping.yahoo.co.jp/toysanta/g-5les0019t8-006-59372.html",
         "image": "https://item-shopping.c.yimg.jp/i/j/toysanta_g-5les0019t8-006-59372"
       },
