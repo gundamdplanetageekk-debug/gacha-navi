@@ -107,24 +107,10 @@ def where_section(item: dict, cfg: dict) -> str:
   </section>"""
 
 
-MAKER_OFFICIAL = {
-    "タカラトミーアーツ": "https://www.takaratomy-arts.co.jp/items/gacha/",
-    "キタンクラブ": "https://kitan.jp/products/",
-    "ケンエレファント": "https://www.kenelephant.co.jp/",
-    "ブシロードクリエイティブ": "https://capsule.bushiroad-creative.com/",
-}
-
-
 def official_link(item: dict) -> tuple[str, str] | None:
-    """アフィリエイトなしのメーカー公式リンク。seed の official_url を優先"""
+    """メーカー公式の商品個別ページが確認できたものだけ（トップページ等には飛ばさない）"""
     if item.get("official_url"):
         return item["official_url"], "公式サイトで商品を見る"
-    if item["maker"] == "バンダイ":
-        base = re.sub(r"全\s*\d+\s*種", "", item.get("search_keyword") or item["name"]).strip()
-        kw = max(base.split(), key=len) if base.split() else base
-        return "https://gashapon.jp/products/result.php?free=" + urllib.parse.quote(kw), "ガシャポン公式で見る"
-    if item["maker"] in MAKER_OFFICIAL:
-        return MAKER_OFFICIAL[item["maker"]], "メーカー公式サイトで見る"
     return None
 
 
