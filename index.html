@@ -120,6 +120,7 @@
   .market{font-size:.8rem;color:var(--mint);font-weight:bold}
   .cta{margin-top:auto;padding-top:4px}
   .cta-copy{font-size:.85rem;font-weight:bold;color:var(--brand-d);margin:0 0 6px}
+  .pr-tag{display:inline-block;font-size:.6rem;font-weight:bold;color:var(--sub);border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-right:6px;vertical-align:1px}
   .shops{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
   .shop{display:flex;align-items:center;justify-content:center;flex-direction:column;text-decoration:none;color:#fff;border-radius:10px;
     padding:8px 4px;font-size:.78rem;font-weight:bold;line-height:1.25;text-align:center;min-height:48px;transition:transform .08s}
@@ -208,13 +209,12 @@
     </div>
     <div class="meta-line">
       <span id="updatedAt">データ読み込み中…</span>
-      <span><span class="pr">PR</span> 当サイトはアフィリエイト広告を利用しています</span>
     </div>
   </div>
 </header>
 
 <!-- 広告枠①：ヘッダー下 -->
-<div class="wrap"><div class="ad-slot" data-ad-position="header"></div></div>
+<!-- ヘッダー下の広告枠は表示しない（AdSense導入時に戻す場合はここに data-ad-position="header" の枠を置く） -->
 
 <section class="controls" aria-label="絞り込み">
   <div class="wrap">
@@ -456,7 +456,7 @@ const CONFIG = {
     if (!list.length) {
       return `<div class="ad-label">スポンサーリンク</div><div class="ad-placeholder">広告枠（${esc(position)}）</div>`;
     }
-    const ad = position === "header" ? list[0] : list[(houseCursor++ % (list.length - 1)) + 1];
+    const ad = list[houseCursor++ % list.length];
     const shopName = { rakuten: "楽天市場", amazon: "Amazon", yahoo: "Yahoo!ショッピング" }[ad.shop] || "";
     return `<div class="ad-label">PR</div>
       <a class="house-ad ${esc(ad.shop)}" href="${esc(houseAdUrl(ad))}" target="_blank" rel="sponsored noopener" data-shop="${esc(ad.shop)}" data-house="1">
@@ -537,7 +537,7 @@ const CONFIG = {
         ${dupeHtml(item)}
         ${market}
         <div class="cta">
-          <p class="cta-copy">${esc(copy)}</p>
+          <p class="cta-copy"><span class="pr-tag">PR</span>${esc(copy)}</p>
           <div class="shops">
             <a class="shop rakuten" ${rel} href="${esc(rakutenUrl(item))}" data-shop="rakuten">楽天市場<small>全種セットを探す</small></a>
             <a class="shop amazon" ${rel} href="${esc(amazonUrl(item))}" data-shop="amazon">Amazon<small>コンプを探す</small></a>
