@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T19:44:05+09:00",
-  "count": 20,
+  "updated_at": "2026-11-30T19:54:03+09:00",
+  "count": 24,
   "items": [
     {
       "id": "tarts-katazun-dgrayman",
@@ -31,6 +31,56 @@
         "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901tta1"
       },
       "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901tta1"
+    },
+    {
+      "id": "auto-b0d2bdd25c",
+      "name": "肩ズンFig. トイ・ストーリー5 Part2",
+      "maker": "タカラトミーアーツ",
+      "genre": "雑貨・実用",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": null,
+      "kinds": 4,
+      "lineup": [],
+      "description": "Yahoo!ショッピングで全種コンプセットの予約・販売が始まっている新着アイテムです（自動取得）。",
+      "tags": [
+        "自動取得"
+      ],
+      "search_keyword": "肩ズンFig. トイ・ストーリー5 Part2",
+      "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612146",
+      "auto": true,
+      "first_seen": "2026-11-30",
+      "market": {
+        "yahoo_min_price": 1200,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/amyu-mustore/c2612146.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612146"
+      }
+    },
+    {
+      "id": "auto-95a370418d",
+      "name": "正規ライセンス プルバック スズキ キャリイ",
+      "maker": "その他メーカー",
+      "genre": "その他",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": null,
+      "kinds": 4,
+      "lineup": [],
+      "description": "Yahoo!ショッピングで全種コンプセットの予約・販売が始まっている新着アイテムです（自動取得）。",
+      "tags": [
+        "自動取得"
+      ],
+      "search_keyword": "正規ライセンス プルバック スズキ キャリイ",
+      "image": "https://item-shopping.c.yimg.jp/i/j/hkksg_261118swky004",
+      "auto": true,
+      "first_seen": "2026-11-30",
+      "market": {
+        "yahoo_min_price": 1780,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/hkksg/261118swky004.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/hkksg_261118swky004"
+      }
     },
     {
       "id": "kenele-kougai-kyojin",
@@ -363,6 +413,56 @@
         "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783902987"
       },
       "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783902987"
+    },
+    {
+      "id": "auto-2893239a23",
+      "name": "サンリオ シュガーバニーズ トートバッグ",
+      "maker": "その他メーカー",
+      "genre": "人気キャラ",
+      "release": "2026-11",
+      "release_label": "2026年11月",
+      "price": null,
+      "kinds": 4,
+      "lineup": [],
+      "description": "Yahoo!ショッピングで全種コンプセットの予約・販売が始まっている新着アイテムです（自動取得）。",
+      "tags": [
+        "自動取得"
+      ],
+      "search_keyword": "サンリオ シュガーバニーズ トートバッグ",
+      "image": "https://item-shopping.c.yimg.jp/i/j/hkksg_261118swky003",
+      "auto": true,
+      "first_seen": "2026-11-30",
+      "market": {
+        "yahoo_min_price": 2150,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/hkksg/261118swky003.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/hkksg_261118swky003"
+      }
+    },
+    {
+      "id": "auto-fb3f11f9f5",
+      "name": "おくすりケース２",
+      "maker": "その他メーカー",
+      "genre": "その他",
+      "release": "2026-11",
+      "release_label": "2026年11月",
+      "price": null,
+      "kinds": 4,
+      "lineup": [],
+      "description": "Yahoo!ショッピングで全種コンプセットの予約・販売が始まっている新着アイテムです（自動取得）。",
+      "tags": [
+        "自動取得"
+      ],
+      "search_keyword": "おくすりケース２",
+      "image": "https://item-shopping.c.yimg.jp/i/j/hkksg_261118swky005",
+      "auto": true,
+      "first_seen": "2026-11-30",
+      "market": {
+        "yahoo_min_price": 1780,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/hkksg/261118swky005.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/hkksg_261118swky005"
+      }
     },
     {
       "id": "kenele-mojojojo-teddy-2nd",
