@@ -10,6 +10,7 @@
   5. data/gacha.json を上書き（中身が変わらなければ書き換えない → 無駄コミット防止）
 
 必要な環境変数（GitHub Secrets に登録）
+  YAHOO_APP_ID          Yahoo!デベロッパーネットワークの Client ID（楽天が使えない間のメイン。両方あれば両方から取得）
   RAKUTEN_APP_ID        楽天ウェブサービスのアプリID（UUID形式。未設定ならAPIを呼ばずseedのみで出力）
   RAKUTEN_ACCESS_KEY    アクセスキー（pk_ で始まる値。2026年の新APIでは必須。ヘッダで送信）
   RAKUTEN_AFFILIATE_ID  楽天アフィリエイトID（任意。設定するとAPIがアフィリエイトURLを返す）
@@ -33,6 +34,7 @@ import sys
 import time
 import urllib.error
 import urllib.parse
+import unicodedata
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -51,6 +53,10 @@ AFFILIATE_ID = os.environ.get("RAKUTEN_AFFILIATE_ID", "").strip()
 ACCESS_KEY = os.environ.get("RAKUTEN_ACCESS_KEY", "").strip()
 # 新APIは Referer ヘッダー必須（無いと 403 HTTP_REFERRER_MISSING）。未設定ならサイトURLを使う
 REFERER = os.environ.get("RAKUTEN_REFERER", "").strip() or "https://gacha-navi.pages.dev/"
+
+YAHOO_APP_ID = os.environ.get("YAHOO_APP_ID", "").strip()
+YAHOO_ENDPOINT = "https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch"
+YAHOO_INTERVAL = 1.1         # Yahoo!は1秒1クエリまで
 
 # 新着コンプセットを発見するための検索クエリ
 DISCOVERY_QUERIES = [
@@ -237,24 +243,90 @@ def stable_id(text: str) -> str:
 
 
 # ------------------------------------------------------------------ メイン処理
+# ------------------------------------------------------------------ Yahoo!ショッピングAPI
+def yahoo_search(keyword: str, sort: str = "-score", hits: int = 30) -> list[dict]:
+    params = {"appid": YAHOO_APP_ID, "query": keyword, "results": hits, "sort": sort,
+              "in_stock": "true", "image_size": 300}
+    url = YAHOO_ENDPOINT + "?" + urllib.parse.urlencode(params)
+    req = urllib.request.Request(url, headers={"User-Agent": "gacha-navi-bot/1.0"})
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=20) as res:
+                data = json.loads(res.read().decode("utf-8"))
+            time.sleep(YAHOO_INTERVAL)
+            return data.get("hits", []) or []
+        except urllib.error.HTTPError as e:
+            body = e.read().decode("utf-8", "ignore")[:200]
+            if e.code == 429:
+                time.sleep(3 * (attempt + 1))
+                continue
+            if e.code in (400, 401, 403):
+                raise SystemExit(f"Yahoo!API 認証/設定エラー HTTP {e.code}: {body}")
+            log(f"Yahoo HTTP {e.code} '{keyword}': {body}")
+            time.sleep(YAHOO_INTERVAL)
+            return []
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as e:
+            log(f"Yahoo 通信エラー '{keyword}': {e}")
+            time.sleep(2 * (attempt + 1))
+    return []
+
+
+# ------------------------------------------------------------------ 楽天/Yahoo! の結果を同じ形にそろえる
+def offers(keyword: str, cheapest_first: bool) -> list[dict]:
+    """[{shop, name, price, url, image, caption}] を返す。使えるAPIだけ呼ぶ"""
+    out: list[dict] = []
+    if APP_ID:
+        for raw in rakuten_search(keyword, sort="+itemPrice" if cheapest_first else "-updateTimestamp"):
+            r = unwrap(raw)
+            out.append({"shop": "rakuten", "name": r.get("itemName", ""), "price": r.get("itemPrice"),
+                        "url": r.get("affiliateUrl") or r.get("itemUrl"), "image": first_image(r),
+                        "caption": (r.get("itemCaption") or "")[:300]})
+    if YAHOO_APP_ID:
+        for h in yahoo_search(keyword, sort="+price" if cheapest_first else "-score"):
+            img = (h.get("exImage") or {}).get("url") or (h.get("image") or {}).get("medium")
+            out.append({"shop": "yahoo", "name": h.get("name", ""), "price": h.get("price"),
+                        "url": h.get("url"), "image": img, "caption": (h.get("description") or "")[:300]})
+    return [o for o in out if o["name"] and o["price"]]
+
+
+def key_token(text: str) -> str:
+    base = re.sub(r"全\s*\d+\s*種", "", text).strip()
+    return unicodedata.normalize("NFKC", max(base.split(), key=len) if base.split() else base).lower()
+
+
+def relevant(o: dict, token: str) -> bool:
+    """コンプセットで、かつ商品の一番特徴的な語を含む出品だけを採用（別商品の写真が出るのを防ぐ）"""
+    title = unicodedata.normalize("NFKC", o["name"]).lower()
+    return is_comp_set(o["name"]) and (not token or token in title)
+
+
+def market_of(found: list[dict]) -> dict:
+    m: dict = {}
+    for shop in ("rakuten", "yahoo"):
+        xs = [o for o in found if o["shop"] == shop]
+        if xs:
+            c = min(xs, key=lambda o: o["price"])
+            m[f"{shop}_min_price"], m[f"{shop}_count"], m[f"{shop}_url"] = c["price"], len(xs), c["url"]
+    imgs = [o["image"] for o in sorted(found, key=lambda o: (o["shop"] != "rakuten", o["price"])) if o["image"]]
+    if imgs:
+        m["image"] = imgs[0]
+    return m
+
+
 def enrich_seed(seed: list[dict]) -> None:
     for item in seed:
         kw = item.get("search_keyword") or item["name"]
-        results = [unwrap(r) for r in rakuten_search(kw, sort="+itemPrice")]
-        comp = [r for r in results if is_comp_set(r.get("itemName", ""))]
-        if not comp:
+        token = key_token(kw)
+        found = [o for o in offers(kw, cheapest_first=True) if relevant(o, token)]
+        if not found:
             item.pop("market", None)
             continue
-        cheapest = min(comp, key=lambda r: r.get("itemPrice") or 10**9)
-        item["market"] = {
-            "rakuten_min_price": cheapest.get("itemPrice"),
-            "rakuten_count": len(comp),
-            "rakuten_url": cheapest.get("affiliateUrl") or cheapest.get("itemUrl"),
-            "image": first_image(cheapest),
-        }
-        if not item.get("image") and item["market"]["image"]:
+        item["market"] = market_of(found)
+        if not item.get("image_fixed") and item["market"].get("image"):
             item["image"] = item["market"]["image"]
-        log(f"✔ {item['name']}: {len(comp)}件 / 最安 {cheapest.get('itemPrice')}円")
+        log(f"✔ {item['name']}: " + " / ".join(
+            f"{s} {item['market'][s + '_count']}件 {item['market'][s + '_min_price']}円〜"
+            for s in ("rakuten", "yahoo") if item["market"].get(s + "_count")))
 
 
 def discover(existing: list[dict], previous_auto: list[dict], today: datetime) -> list[dict]:
@@ -269,27 +341,27 @@ def discover(existing: list[dict], previous_auto: list[dict], today: datetime) -
             auto.append(it)
 
     names = [e["name"] for e in existing] + [a["name"] for a in auto]
+    seen_today: dict[str, list[dict]] = {}
     for q in DISCOVERY_QUERIES:
-        for raw in rakuten_search(q, sort="-updateTimestamp"):
-            r = unwrap(raw)
-            title = r.get("itemName", "")
-            if not is_comp_set(title):
+        for o in offers(q, cheapest_first=False):
+            if not is_comp_set(o["name"]):
                 continue
-            name = normalize_name(title)
+            name = normalize_name(o["name"])
             if len(name) < 4:
                 continue
             match = next((a for a in auto if similar(a["name"], name)), None)
-            if match:  # 既知 → 価格だけ更新
-                p = r.get("itemPrice")
-                m = match.setdefault("market", {})
-                if p and (not m.get("rakuten_min_price") or p < m["rakuten_min_price"]):
-                    m["rakuten_min_price"] = p
-                    m["rakuten_url"] = r.get("affiliateUrl") or r.get("itemUrl")
+            if match:
+                lst = seen_today.setdefault(match["id"], [])
+                if all(x["url"] != o["url"] for x in lst):
+                    lst.append(o)
                 continue
             if any(similar(n, name) for n in names):
                 continue
-            release, release_label = guess_release(title, today)
-            text = title + " " + (r.get("itemCaption") or "")[:300]
+            release, release_label = guess_release(o["name"], today)
+            if release_label == "発売中・時期未定":
+                continue  # 発売月が書かれていない出品は古い商品や雑多な出品が多いので採用しない
+            text = o["name"] + " " + o["caption"]
+            shop_label = "楽天市場" if o["shop"] == "rakuten" else "Yahoo!ショッピング"
             new = {
                 "id": stable_id(name),
                 "name": name,
@@ -298,24 +370,24 @@ def discover(existing: list[dict], previous_auto: list[dict], today: datetime) -
                 "release": release,
                 "release_label": release_label,
                 "price": None,
-                "kinds": guess_kinds(title),
+                "kinds": guess_kinds(o["name"]),
                 "lineup": [],
-                "description": "楽天市場で全種コンプセットの予約・販売が始まっている新着アイテムです（自動取得）。",
+                "description": f"{shop_label}で全種コンプセットの予約・販売が始まっている新着アイテムです（自動取得）。",
                 "tags": ["自動取得"],
                 "search_keyword": name,
-                "image": first_image(r),
+                "image": o["image"],
                 "auto": True,
                 "first_seen": today.strftime("%Y-%m-%d"),
-                "market": {
-                    "rakuten_min_price": r.get("itemPrice"),
-                    "rakuten_count": 1,
-                    "rakuten_url": r.get("affiliateUrl") or r.get("itemUrl"),
-                    "image": first_image(r),
-                },
             }
             auto.append(new)
             names.append(name)
+            seen_today[new["id"]] = [o]
             log(f"＋ 新着: {name}")
+    for a in auto:  # 今日見つかった出品で価格・画像を更新
+        if seen_today.get(a["id"]):
+            a["market"] = market_of(seen_today[a["id"]])
+            if a["market"].get("image") and not a.get("image"):
+                a["image"] = a["market"]["image"]
     auto.sort(key=lambda a: (a.get("first_seen", ""), a["release"]), reverse=True)
     return auto[:MAX_AUTO_ITEMS]
 
@@ -337,8 +409,8 @@ def main() -> int:
     previous_items = previous.get("items", []) if isinstance(previous, dict) else []
     previous_auto = [i for i in previous_items if i.get("auto")]
 
-    if not APP_ID:
-        log("RAKUTEN_APP_ID 未設定のため、seed.json のみで出力します")
+    if not (APP_ID or YAHOO_APP_ID):
+        log("RAKUTEN_APP_ID / YAHOO_APP_ID とも未設定のため、seed.json のみで出力します")
         items = seed
     else:
         enrich_seed(seed)

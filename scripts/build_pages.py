@@ -186,8 +186,9 @@ def item_page(item: dict, items: list[dict], cfg: dict, today: datetime) -> str:
         dupe = (f'<div class="dupe">自力で全{item["kinds"]}種そろえるには<strong>平均約{p:.1f}回</strong>{cost}かかる計算です。'
                 f"ダブりが出る前に、全種コンプセットの価格と比べてみましょう。</div>")
     m = item.get("market") or {}
-    market = (f'<p class="market">楽天でコンプセット {m.get("rakuten_count", 1)}件出品中・{m["rakuten_min_price"]:,}円〜</p>'
-              if m.get("rakuten_min_price") else "")
+    mk = [f'{label} {m.get(k + "_count", 1)}件・{m[k + "_min_price"]:,}円〜'
+          for k, label in (("rakuten", "楽天"), ("yahoo", "Yahoo!")) if m.get(k + "_min_price")]
+    market = f'<p class="market">🛒 コンプセット出品中：{" ／ ".join(mk)}</p>' if mk else ""
 
     share_text = f"【{rel_label}発売】{name}（{item['maker']}）{spec}\nダブる前に全種コンプをチェック👇"
     x_url = "https://x.com/intent/post?" + urllib.parse.urlencode(

@@ -493,8 +493,10 @@ const CONFIG = {
       item.kinds ? `<div>全<b>${item.kinds}</b>種</div>` : "",
     ].join("");
     const lineup = (item.lineup || []).length ? `<div class="lineup">${item.lineup.map((l) => `<span>${esc(l)}</span>`).join("")}</div>` : "";
-    const market = item.market?.rakuten_min_price
-      ? `<div class="market">楽天でコンプセット ${item.market.rakuten_count || 1}件出品中・${esc(yen(item.market.rakuten_min_price))}〜</div>` : "";
+    const m = item.market || {};
+    const mk = [["rakuten", "楽天"], ["yahoo", "Yahoo!"]].filter(([k]) => m[`${k}_min_price`])
+      .map(([k, label]) => `${label} ${m[`${k}_count`] || 1}件・${esc(yen(m[`${k}_min_price`]))}〜`);
+    const market = mk.length ? `<div class="market">🛒 コンプセット出品中：${mk.join(" ／ ")}</div>` : "";
     const rel = 'rel="sponsored noopener" target="_blank"';
     const src = item.source_url ? `<div class="src"><a href="${esc(item.source_url)}" target="_blank" rel="noopener">情報元</a></div>` : "";
 
