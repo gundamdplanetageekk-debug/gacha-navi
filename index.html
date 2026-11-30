@@ -14,7 +14,7 @@
 <meta property="og:site_name" content="ガチャ新作カレンダー＆コンプ予約ナビ">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:title" content="ガチャ新作カレンダー＆コンプ予約ナビ">
-<meta property="og:description" content="毎日自動更新。ガチャ新作を発売月別にチェックして、全種コンプセットをネット予約。">
+<meta property="og:description" content="ガチャ新作を発売月別にチェックして、全種コンプセットをネット予約。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23ff5a5f'/%3E%3Cpath d='M4 32h56a28 28 0 0 1-56 0z' fill='%23fff'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23333'/%3E%3C/svg%3E">
 <style>
   :root{
@@ -261,7 +261,7 @@
 <footer>
   <div class="wrap">
     <h3>ガチャ新作カレンダー＆コンプ予約ナビについて</h3>
-    <p>各メーカーの公式発表・報道をもとに新作情報をまとめ、楽天市場の公開APIで全種コンプセットの販売状況を毎日自動更新しています。発売時期・価格・ラインナップは変更になる場合があります。最新情報は各メーカー公式サイトでご確認ください。</p>
+    <p>各メーカーの公式発表・報道をもとに新作情報をまとめ、通販サイトの全種コンプセットの販売状況とあわせて掲載しています。発売時期・価格・ラインナップは変更になる場合があります。最新情報は各メーカー公式サイトでご確認ください。</p>
     <p>当サイトは楽天アフィリエイト、Amazonアソシエイト・プログラム、バリューコマース等のアフィリエイトプログラムに参加しています。Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。</p>
     <p>コンプセットは販売店が独自に組んだセット商品です。メーカー公式の商品ではない場合があります。購入前に販売店の説明（カプセル・ミニブックの有無など）をご確認ください。</p>
     <p><!-- Rakuten Web Service Center のクレジット表記（楽天ウェブサービス規約により必須） -->
@@ -723,8 +723,8 @@ const CONFIG = {
 
     const upd = data?.updated_at ? new Date(data.updated_at) : null;
     $("#updatedAt").textContent = upd && !isNaN(upd)
-      ? `最終更新：${upd.getFullYear()}年${upd.getMonth() + 1}月${upd.getDate()}日（毎日自動更新）`
-      : "毎日自動更新";
+      ? `最終更新：${upd.getFullYear()}年${upd.getMonth() + 1}月${upd.getDate()}日`
+      : "";
 
     const uniq = (k) => [...new Set(state.items.map((i) => i[k]).filter(Boolean))];
     buildChips("#monthChips", uniq("release").sort(), "month", monthLabel);
