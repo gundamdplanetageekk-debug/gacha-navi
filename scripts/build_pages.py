@@ -256,9 +256,9 @@ def item_page(item: dict, items: list[dict], cfg: dict, today: datetime) -> str:
       {market}
       <p class="cta-copy">回してダブる前に全種コンプを予約する →</p>
       <div class="shops">
-        <a class="shop rakuten" {rel_attr} href="{esc(rakuten_url(item, cfg))}">楽天市場<small>全種セットを探す</small></a>
+        <a class="shop rakuten" {rel_attr} href="{esc(rakuten_url(item, cfg))}">楽天市場<small>コンプを探す</small></a>
         <a class="shop amazon" {rel_attr} href="{esc(amazon_url(item, cfg))}">Amazon<small>コンプを探す</small></a>
-        <a class="shop yahoo" {rel_attr} href="{esc(yahoo_url(item, cfg))}">Yahoo!<small>ショッピング</small></a>
+        <a class="shop yahoo" {rel_attr} href="{esc(yahoo_url(item, cfg))}">Yahoo!<small>コンプを探す</small></a>
       </div>
       <div class="share"><a class="sns x" href="{esc(x_url)}" target="_blank" rel="noopener">𝕏 でポスト</a><a class="sns line" href="{esc(line_url)}" target="_blank" rel="noopener">LINEで送る</a></div>
       {source}
