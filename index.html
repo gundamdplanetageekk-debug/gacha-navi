@@ -152,6 +152,7 @@
   .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%) translateY(80px);background:var(--ink);color:#fff;
     padding:8px 16px;border-radius:999px;font-size:.82rem;transition:transform .25s;z-index:50;pointer-events:none}
   .toast.show{transform:translateX(-50%) translateY(0)}
+  .official-btn{display:block;text-align:center;margin-top:8px;border:1.5px solid var(--line);border-radius:10px;padding:8px;font-size:.8rem;font-weight:bold;text-decoration:none;color:var(--ink);background:#fffdfb}
   .where{font-size:.78rem;color:var(--sub);margin:8px 0 0;text-align:center}
   .where a{color:var(--ink);font-weight:bold}
   .stores{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px}
@@ -416,6 +417,26 @@ const CONFIG = {
     return `https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=${encodeURIComponent(sid)}&pid=${encodeURIComponent(pid)}&vc_url=${encodeURIComponent(target)}`;
   }
 
+  // ---------- メーカー公式リンク（アフィリエイトなし） ----------
+  // seed.json に official_url があればその商品ページ、無ければメーカー公式の一覧・検索ページ
+  const MAKER_OFFICIAL = {
+    "バンダイ": (it) => `https://gashapon.jp/products/result.php?free=${encodeURIComponent(keyToken(it))}`,
+    "タカラトミーアーツ": () => "https://www.takaratomy-arts.co.jp/items/gacha/",
+    "キタンクラブ": () => "https://kitan.jp/products/",
+    "ケンエレファント": () => "https://www.kenelephant.co.jp/",
+    "ブシロードクリエイティブ": () => "https://capsule.bushiroad-creative.com/",
+  };
+  function keyToken(it) {
+    const base = (it.search_keyword || it.name).replace(/全\s*\d+\s*種/g, "").trim();
+    return base.split(/\s+/).sort((a, b) => b.length - a.length)[0] || base;
+  }
+  function officialLink(it) {
+    if (it.official_url) return { url: it.official_url, label: "公式サイトで商品を見る" };
+    const f = MAKER_OFFICIAL[it.maker];
+    if (!f) return null;
+    return { url: f(it), label: it.maker === "バンダイ" ? "ガシャポン公式で見る" : "メーカー公式サイトで見る" };
+  }
+
   // ---------- 広告枠 ----------
   let adsenseLoaded = false;
   function loadAdsense() {
@@ -525,6 +546,8 @@ const CONFIG = {
       .map(([k, label]) => `${label} ${m[`${k}_count`] || 1}件・${esc(yen(m[`${k}_min_price`]))}〜`);
     const market = mk.length ? `<div class="market">🛒 コンプセット出品中：${mk.join(" ／ ")}</div>` : "";
     const rel = 'rel="sponsored noopener" target="_blank"';
+    const off = officialLink(item);
+    const officialBtn = off ? `<a class="official-btn" href="${esc(off.url)}" target="_blank" rel="noopener">🔗 ${esc(off.label)}</a>` : "";
     const src = item.source_url ? `<div class="src"><a href="${esc(item.source_url)}" target="_blank" rel="noopener">情報元</a></div>` : "";
 
     return `<article class="card" data-id="${esc(item.id)}">
@@ -546,6 +569,7 @@ const CONFIG = {
             <a class="shop amazon" ${rel} href="${esc(amazonUrl(item))}" data-shop="amazon">Amazon<small>コンプを探す</small></a>
             <a class="shop yahoo" ${rel} href="${esc(yahooUrl(item))}" data-shop="yahoo">Yahoo!<small>コンプを探す</small></a>
           </div>
+          ${officialBtn}
           <p class="where">📍 お店で回したい人は <a href="items/${encodeURIComponent(item.id)}#where">取扱店・近くの専門店を探す →</a></p>
         </div>
         <div class="card-foot">

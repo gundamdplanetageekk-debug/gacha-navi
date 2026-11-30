@@ -107,6 +107,27 @@ def where_section(item: dict, cfg: dict) -> str:
   </section>"""
 
 
+MAKER_OFFICIAL = {
+    "タカラトミーアーツ": "https://www.takaratomy-arts.co.jp/items/gacha/",
+    "キタンクラブ": "https://kitan.jp/products/",
+    "ケンエレファント": "https://www.kenelephant.co.jp/",
+    "ブシロードクリエイティブ": "https://capsule.bushiroad-creative.com/",
+}
+
+
+def official_link(item: dict) -> tuple[str, str] | None:
+    """アフィリエイトなしのメーカー公式リンク。seed の official_url を優先"""
+    if item.get("official_url"):
+        return item["official_url"], "公式サイトで商品を見る"
+    if item["maker"] == "バンダイ":
+        base = re.sub(r"全\s*\d+\s*種", "", item.get("search_keyword") or item["name"]).strip()
+        kw = max(base.split(), key=len) if base.split() else base
+        return "https://gashapon.jp/products/result.php?free=" + urllib.parse.quote(kw), "ガシャポン公式で見る"
+    if item["maker"] in MAKER_OFFICIAL:
+        return MAKER_OFFICIAL[item["maker"]], "メーカー公式サイトで見る"
+    return None
+
+
 def expected_pulls(n: int) -> float:
     return n * sum(1 / i for i in range(1, n + 1))
 
@@ -140,6 +161,7 @@ th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertic
 .shops{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
 .shop{display:flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;color:#fff;border-radius:12px;padding:10px 4px;font-weight:bold;font-size:.85rem;line-height:1.3;min-height:54px;text-align:center}
 .shop small{font-weight:normal;font-size:.7rem;opacity:.9}.rakuten{background:#bf0000}.amazon{background:#232f3e}.amazon small{color:#ff9900;opacity:1}.yahoo{background:#ff0033}
+.official-btn{display:block;text-align:center;margin-top:10px;border:1.5px solid var(--line);border-radius:12px;padding:10px;font-size:.85rem;font-weight:bold;text-decoration:none;background:#fffdfb}
 .share{display:flex;gap:8px;margin:14px 0 4px}.sns{border-radius:999px;padding:6px 14px;font-size:.8rem;font-weight:bold;text-decoration:none;color:#fff}.x{background:#000}.line{background:#06c755}
 .src{font-size:.75rem;color:var(--sub);text-align:right}
 h2{font-size:1.05rem;margin:28px 0 10px}
@@ -260,6 +282,7 @@ def item_page(item: dict, items: list[dict], cfg: dict, today: datetime) -> str:
         <a class="shop amazon" {rel_attr} href="{esc(amazon_url(item, cfg))}">Amazon<small>コンプを探す</small></a>
         <a class="shop yahoo" {rel_attr} href="{esc(yahoo_url(item, cfg))}">Yahoo!<small>コンプを探す</small></a>
       </div>
+      {(lambda o: f'<a class="official-btn" href="{esc(o[0])}" target="_blank" rel="noopener">🔗 {esc(o[1])}</a>' if o else '')(official_link(item))}
       <div class="share"><a class="sns x" href="{esc(x_url)}" target="_blank" rel="noopener">𝕏 でポスト</a><a class="sns line" href="{esc(line_url)}" target="_blank" rel="noopener">LINEで送る</a></div>
       {source}
     </div>
