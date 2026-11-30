@@ -65,7 +65,23 @@ DISCOVERY_QUERIES = [
     "ガシャポン 全種 コンプリートセット",
     "ガチャガチャ フルコンプ 新作",
 ]
-MAX_AUTO_ITEMS = 40          # 自動追加アイテムの上限
+# 発売月入りのクエリ（今月〜3か月先）。出品タイトルに「2026年12月発売」等が入るので新作を拾いやすい
+MONTH_QUERY_TEMPLATES = [
+    "ガチャ 全種 {y}年{m}月",
+    "カプセルトイ コンプ {y}年{m}月",
+    "ガシャポン 全種 {y}年{m}月",
+]
+
+
+def discovery_queries(today: datetime) -> list[str]:
+    qs = list(DISCOVERY_QUERIES)
+    for k in range(0, 4):
+        y, m = today.year + (today.month - 1 + k) // 12, (today.month - 1 + k) % 12 + 1
+        qs += [t.format(y=y, m=m) for t in MONTH_QUERY_TEMPLATES]
+    return qs
+
+
+MAX_AUTO_ITEMS = 60          # 自動追加アイテムの上限
 AUTO_EXPIRE_DAYS = 120       # 発売月の初日からこの日数を過ぎた自動追加アイテムは削除
 REQUEST_INTERVAL = 1.6       # 一括処理は1.5秒以上あけるのが安全
 COMP_WORDS = ("全種", "コンプ", "フルセット", "全部セット", "フルコンプ")
@@ -342,7 +358,7 @@ def discover(existing: list[dict], previous_auto: list[dict], today: datetime) -
 
     names = [e["name"] for e in existing] + [a["name"] for a in auto]
     seen_today: dict[str, list[dict]] = {}
-    for q in DISCOVERY_QUERIES:
+    for q in discovery_queries(today):
         for o in offers(q, cheapest_first=False):
             if not is_comp_set(o["name"]):
                 continue
