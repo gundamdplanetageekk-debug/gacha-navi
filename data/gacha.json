@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T21:20:23+09:00",
+  "updated_at": "2026-11-30T19:44:05+09:00",
   "count": 20,
   "items": [
     {
@@ -23,7 +23,14 @@
         "フィギュア"
       ],
       "search_keyword": "肩ズンFig. D.Gray-man 全3種",
-      "source_url": "https://www.toy-people.com/jp/?p=114805"
+      "source_url": "https://www.toy-people.com/jp/?p=114805",
+      "market": {
+        "yahoo_min_price": 1100,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3901tta1.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901tta1"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901tta1"
     },
     {
       "id": "kenele-kougai-kyojin",
@@ -42,7 +49,14 @@
         "怪獣"
       ],
       "search_keyword": "公害巨人 フィギュアコレクション",
-      "source_url": "https://bestcalendar.jp/press/148674"
+      "source_url": "https://bestcalendar.jp/press/148674",
+      "market": {
+        "yahoo_min_price": 2100,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/amyu-mustore/c2612086.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612086"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612086"
     },
     {
       "id": "bandai-mha-gyuucot",
@@ -67,7 +81,14 @@
         "フィギュア"
       ],
       "search_keyword": "僕のヒーローアカデミア ぎゅーこっと 全5種",
-      "source_url": "https://www.toy-people.com/jp/?p=113662"
+      "source_url": "https://www.toy-people.com/jp/?p=113662",
+      "market": {
+        "yahoo_min_price": 12980,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202609041111.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202609041111"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202609041111"
     },
     {
       "id": "kenele-budweiser-miniature",
@@ -86,7 +107,14 @@
         "企業コラボ"
       ],
       "search_keyword": "バドワイザー ミニチュアマスコット ガチャ",
-      "source_url": "https://bestcalendar.jp/press/148674"
+      "source_url": "https://bestcalendar.jp/press/148674",
+      "market": {
+        "yahoo_min_price": 2300,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3812kena6.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812kena6"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812kena6"
     },
     {
       "id": "kenele-youkai-ningen-bem",
@@ -109,7 +137,14 @@
         "アニメ"
       ],
       "search_keyword": "タイムトラベルシリーズ 妖怪人間ベム",
-      "source_url": "https://bestcalendar.jp/press/148674"
+      "source_url": "https://bestcalendar.jp/press/148674",
+      "market": {
+        "yahoo_min_price": 1900,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyou/g26124ss01t.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/yuyou_g26124ss01t"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/yuyou_g26124ss01t"
     },
     {
       "id": "kenele-cookiedog",
@@ -128,7 +163,14 @@
         "蓄光"
       ],
       "search_keyword": "クッキードッグ マスコットチャーム",
-      "source_url": "https://bestcalendar.jp/press/148674"
+      "source_url": "https://bestcalendar.jp/press/148674",
+      "market": {
+        "yahoo_min_price": 2300,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3812kena4.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812kena4"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812kena4"
     },
     {
       "id": "bandai-ccsakura-sanrio-charm",
@@ -223,7 +265,14 @@
         "作家コラボ"
       ],
       "search_keyword": "beco+81 アートエモーショナル コレクション 第2弾",
-      "source_url": "https://bestcalendar.jp/press/148674"
+      "source_url": "https://bestcalendar.jp/press/148674",
+      "market": {
+        "yahoo_min_price": 1600,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/amyu-mustore/c2612087.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612087"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612087"
     },
     {
       "id": "bandai-ms-mechanical-bust-10",
@@ -280,7 +329,14 @@
         "ミニチュア"
       ],
       "search_keyword": "ビクター ヒストリカル ミニチュアコレクション 第2弾",
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000111.000166988.html"
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000111.000166988.html",
+      "market": {
+        "yahoo_min_price": 1600,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/amyu-mustore/c2611225.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2611225"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2611225"
     },
     {
       "id": "kenele-space-toolpack",
@@ -299,7 +355,14 @@
         "ポーチ"
       ],
       "search_keyword": "ケンエレファント スペース ツールパック",
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000111.000166988.html"
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000111.000166988.html",
+      "market": {
+        "yahoo_min_price": 1980,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4582783902987.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783902987"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783902987"
     },
     {
       "id": "kenele-mojojojo-teddy-2nd",
@@ -318,7 +381,14 @@
         "新色"
       ],
       "search_keyword": "mojojojo テディ ジョージョー 2nd color",
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000111.000166988.html"
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000111.000166988.html",
+      "market": {
+        "yahoo_min_price": 1880,
+        "yahoo_count": 4,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4582783907210.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783907210"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783907210"
     },
     {
       "id": "bushicap-jojo-sdc-rich",
@@ -337,7 +407,14 @@
         "フィギュア"
       ],
       "search_keyword": "ジョジョ スターダストクルセイダース コレクションフィギュアRICH",
-      "source_url": "https://www.toy-people.com/jp/?p=111807"
+      "source_url": "https://www.toy-people.com/jp/?p=111807",
+      "market": {
+        "yahoo_min_price": 2700,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/toysanta/g-5les0019t8-006-59372.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/toysanta_g-5les0019t8-006-59372"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/toysanta_g-5les0019t8-006-59372"
     },
     {
       "id": "bushicap-kisekoi-marin",
@@ -356,7 +433,14 @@
         "マスコット"
       ],
       "search_keyword": "着せ恋 海夢がいっぱい みあげてすたぁマスコット",
-      "source_url": "https://www.toy-people.com/jp/?p=111045"
+      "source_url": "https://www.toy-people.com/jp/?p=111045",
+      "market": {
+        "yahoo_min_price": 3499,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/toys-cramps/kisekoimiagetester.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/toys-cramps_kisekoimiagetester"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/toys-cramps_kisekoimiagetester"
     },
     {
       "id": "kenele-casio-keyboard",
@@ -375,7 +459,14 @@
         "ミニチュア"
       ],
       "search_keyword": "CASIO キーボード名機 ミニチュアマスコット",
-      "source_url": "https://www.inside-games.jp/release/prtimes/20260624/293080.html"
+      "source_url": "https://www.inside-games.jp/release/prtimes/20260624/293080.html",
+      "market": {
+        "yahoo_min_price": 1980,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4582783902581.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783902581"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783902581"
     },
     {
       "id": "kitan-fukura-fukuro-flocky",
@@ -401,7 +492,14 @@
         "動物"
       ],
       "search_keyword": "ふっくら福福フクロウ フロッキー 全6種",
-      "source_url": "https://www.toy-people.com/jp/?p=113882"
+      "source_url": "https://www.toy-people.com/jp/?p=113882",
+      "market": {
+        "yahoo_min_price": 2070,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/suruga-ya/601220642001.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/suruga-ya_601220642001"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/suruga-ya_601220642001"
     }
   ]
 }
