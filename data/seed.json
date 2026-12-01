@@ -531,5 +531,107 @@
     "search_keyword": "baccan ORBY フィギュアコレクション",
     "source_url": "https://www.inside-games.jp/release/prtimes/20260925/309232.html",
     "official_url": "https://kenelestore.jp/products/gc0834z"
+  },
+  {
+    "id": "bandai-kimetsu-machibouke-akaza-02",
+    "name": "鬼滅の刃 まちぼうけ『劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来』02",
+    "maker": "バンダイ",
+    "genre": "人気キャラ",
+    "release": "2026-12",
+    "release_label": "2026年12月",
+    "price": 500,
+    "kinds": 5,
+    "lineup": [
+      "我妻善逸",
+      "胡蝶しのぶ",
+      "胡蝶カナエ",
+      "童磨",
+      "獪岳"
+    ],
+    "description": "ちょこんと座って誰かを待つ姿の「まちぼうけ」シリーズに、無限城編の第2弾が登場。善逸やしのぶに加え、童磨・獪岳ら上弦の鬼側もラインナップ。",
+    "tags": [
+      "鬼滅の刃",
+      "無限城編",
+      "まちぼうけ",
+      "ガシャポン"
+    ],
+    "search_keyword": "鬼滅の刃 まちぼうけ 無限城編 02 全5種",
+    "source_url": "https://www.inside-games.jp/article/2026/09/02/187159.html"
+  },
+  {
+    "id": "bandai-keroro-chibikero-punipuni",
+    "name": "ケロロ軍曹 ちびケロぷにぷにし隊であります",
+    "maker": "バンダイ",
+    "genre": "人気キャラ",
+    "release": "2026-12",
+    "release_label": "2026年12月下旬",
+    "price": 400,
+    "kinds": null,
+    "lineup": [],
+    "description": "『ケロロ軍曹』のキャラクターたちが、ちびサイズの“ぷにぷに”マスコットになって登場するガシャポン。",
+    "tags": [
+      "ケロロ軍曹",
+      "ぷにぷに",
+      "ガシャポン"
+    ],
+    "search_keyword": "ケロロ軍曹 ちびケロぷにぷにし隊であります",
+    "source_url": "https://www.toy-people.com/jp/release-date/202612"
+  },
+  {
+    "id": "bandai-keion-mejirushi-accessory",
+    "name": "けいおん! めじるしアクセサリー",
+    "maker": "バンダイ",
+    "genre": "人気キャラ",
+    "release": "2026-12",
+    "release_label": "2026年12月下旬",
+    "price": 400,
+    "kinds": null,
+    "lineup": [],
+    "description": "『けいおん!』が、持ち物の目印として付けられる「めじるしアクセサリー」シリーズに登場。",
+    "tags": [
+      "けいおん!",
+      "めじるしアクセサリー",
+      "ガシャポン"
+    ],
+    "search_keyword": "けいおん! めじるしアクセサリー",
+    "source_url": "https://www.toy-people.com/jp/release-date/202612"
+  },
+  {
+    "id": "kenele-goodsleep-figure",
+    "name": "グッドスリープ フィギュアコレクション",
+    "maker": "ケンエレファント",
+    "genre": "アート・クリエイター",
+    "release": "2027-01",
+    "release_label": "2027年1月",
+    "price": null,
+    "kinds": null,
+    "lineup": [],
+    "description": "作家・大津由佳さんによる、陶器のような風合いのフィギュア。小さな花などを挿して飾れる遊び心のあるデザイン。",
+    "tags": [
+      "大津由佳",
+      "作家もの",
+      "インテリア"
+    ],
+    "search_keyword": "グッドスリープ フィギュアコレクション ケンエレファント",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000142.000166988.html"
+  },
+  {
+    "id": "kenele-jurassicnas-nuimirror",
+    "name": "ジュラシックナス ぬいミラー フィギュアコレクション",
+    "maker": "ケンエレファント",
+    "genre": "アート・クリエイター",
+    "release": "2027-01",
+    "release_label": "2027年1月",
+    "price": null,
+    "kinds": null,
+    "lineup": [],
+    "description": "ジュラシックナスさんの作品「ぬいミラー」をフィギュアにしたコレクション。",
+    "tags": [
+      "ジュラシックナス",
+      "ぬいミラー",
+      "作家もの"
+    ],
+    "search_keyword": "ジュラシックナス ぬいミラー フィギュアコレクション",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000142.000166988.html"
   }
 ]
