@@ -363,16 +363,10 @@ const CONFIG = {
   // SNSシェア文に付けるハッシュタグ（# は不要）
   // 人気カテゴリ（検索欄の下にいつも表示）。words のどれかが商品名・タグ・説明・ラインナップに含まれれば該当。
   // 該当商品が0件のカテゴリは自動で非表示
+  // 人気カテゴリは data/categories.json で管理（週1回の定期タスクが動向を見て更新）。読めないときはこの予備を使う
   popularCategories: [
-    { label: "サンリオ", words: ["サンリオ", "ハローキティ", "キティ", "シナモロール", "マイメロ", "クロミ", "ポムポムプリン", "ポチャッコ", "ポムポム"] },
-    { label: "ちいかわ", words: ["ちいかわ", "ハチワレ"] },
-    { label: "ポケモン", words: ["ポケモン", "ポケットモンスター", "ピカチュウ"] },
-    { label: "ガンダム", words: ["ガンダム", "ザク", "ガンプラ", "モビルスーツ"] },
-    { label: "ディズニー・ピクサー", words: ["ディズニー", "ミッキー", "ピクサー", "トイ・ストーリー", "トイストーリー"] },
-    { label: "ジャンプ作品", words: ["ヒロアカ", "僕のヒーローアカデミア", "ワンピース", "ONE PIECE", "鬼滅", "呪術廻戦", "ジョジョ", "D.Gray-man", "ハイキュー", "SPY×FAMILY", "チェンソーマン", "NARUTO", "ドラゴンボール"] },
-    { label: "ウルトラマン・特撮", words: ["ウルトラ", "仮面ライダー", "ゴジラ", "スーパー戦隊"] },
-    { label: "ミニチュア", words: ["ミニチュア"] },
-    { label: "企業コラボ", words: ["企業コラボ", "公式コラボ"] },
+    { label: "サンリオ", words: ["サンリオ", "ハローキティ", "シナモロール", "マイメロ", "クロミ", "ポムポムプリン", "ポチャッコ"] },
+    { label: "ガンダム", words: ["ガンダム", "ザク"] },
   ],
 
   shareHashtags: ["ガチャガチャ", "カプセルトイ", "ガチャ新作"],
@@ -826,6 +820,14 @@ const CONFIG = {
       try { data = JSON.parse($("#fallback-data").textContent); } catch { data = []; }
     }
     state.items = normalize(data);
+    try {
+      const cr = await fetch("data/categories.json", { cache: "no-cache" });
+      if (cr.ok) {
+        const cj = await cr.json();
+        const list = (cj.categories || []).filter((c) => c.active !== false && c.label && (c.words || []).length);
+        if (list.length) CONFIG.popularCategories = list;
+      }
+    } catch { /* 予備の CONFIG.popularCategories を使う */ }
 
     const upd = data?.updated_at ? new Date(data.updated_at) : null;
     $("#updatedAt").textContent = upd && !isNaN(upd)
