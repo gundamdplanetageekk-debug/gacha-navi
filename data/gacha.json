@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T04:15:10+09:00",
-  "count": 30,
+  "updated_at": "2026-12-02T07:52:28+09:00",
+  "count": 35,
   "items": [
     {
       "id": "bandai-shiromofu-neko",
@@ -75,14 +75,14 @@
       ],
       "search_keyword": "冷凍マンモス FROZEN MAMMOTH ガチャ",
       "source_url": "https://www.inside-games.jp/release/prtimes/20260925/309232.html",
+      "official_url": "https://kenelestore.jp/products/gc0833c",
       "market": {
         "yahoo_min_price": 1800,
         "yahoo_count": 2,
         "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3901kenz1.html",
         "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz1"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz1",
-      "official_url": "https://kenelestore.jp/products/gc0833c"
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz1"
     },
     {
       "id": "kenele-itojunji-goods-2",
@@ -102,14 +102,59 @@
       ],
       "search_keyword": "伊藤潤二グッズ Vol.2 ガチャ",
       "source_url": "https://www.inside-games.jp/release/prtimes/20260925/309232.html",
+      "official_url": "https://kenelestore.jp/products/gc0837c",
       "market": {
         "yahoo_min_price": 1800,
         "yahoo_count": 1,
         "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3901kenz3.html",
         "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz3"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz3",
-      "official_url": "https://kenelestore.jp/products/gc0837c"
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz3"
+    },
+    {
+      "id": "kenele-jurassicnas-nuimirror",
+      "name": "ジュラシックナス ぬいミラー フィギュアコレクション",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": null,
+      "kinds": null,
+      "lineup": [],
+      "description": "ジュラシックナスさんの作品「ぬいミラー」をフィギュアにしたコレクション。",
+      "tags": [
+        "ジュラシックナス",
+        "ぬいミラー",
+        "作家もの"
+      ],
+      "search_keyword": "ジュラシックナス ぬいミラー フィギュアコレクション",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000142.000166988.html"
+    },
+    {
+      "id": "kenele-goodsleep-figure",
+      "name": "グッドスリープ フィギュアコレクション",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": null,
+      "kinds": null,
+      "lineup": [],
+      "description": "作家・大津由佳さんによる、陶器のような風合いのフィギュア。小さな花などを挿して飾れる遊び心のあるデザイン。",
+      "tags": [
+        "大津由佳",
+        "作家もの",
+        "インテリア"
+      ],
+      "search_keyword": "グッドスリープ フィギュアコレクション ケンエレファント",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000142.000166988.html",
+      "market": {
+        "yahoo_min_price": 1800,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3901kenz6.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz6"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz6"
     },
     {
       "id": "bandai-hashimotomio-ultra-04",
@@ -154,14 +199,14 @@
       ],
       "search_keyword": "baccan ORBY フィギュアコレクション",
       "source_url": "https://www.inside-games.jp/release/prtimes/20260925/309232.html",
+      "official_url": "https://kenelestore.jp/products/gc0834z",
       "market": {
         "yahoo_min_price": 2800,
         "yahoo_count": 2,
         "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3901kenz8.html",
         "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz8"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz8",
-      "official_url": "https://kenelestore.jp/products/gc0834z"
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz8"
     },
     {
       "id": "kenele-kenwood-goods",
@@ -182,6 +227,39 @@
       "search_keyword": "KENWOOD グッズコレクション ケンエレファント",
       "source_url": "https://www.inside-games.jp/release/prtimes/20260925/309232.html",
       "official_url": "https://kenelestore.jp/products/gc0829c"
+    },
+    {
+      "id": "bandai-kimetsu-machibouke-akaza-02",
+      "name": "鬼滅の刃 まちぼうけ『劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来』02",
+      "maker": "バンダイ",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": 500,
+      "kinds": 5,
+      "lineup": [
+        "我妻善逸",
+        "胡蝶しのぶ",
+        "胡蝶カナエ",
+        "童磨",
+        "獪岳"
+      ],
+      "description": "ちょこんと座って誰かを待つ姿の「まちぼうけ」シリーズに、無限城編の第2弾が登場。善逸やしのぶに加え、童磨・獪岳ら上弦の鬼側もラインナップ。",
+      "tags": [
+        "鬼滅の刃",
+        "無限城編",
+        "まちぼうけ",
+        "ガシャポン"
+      ],
+      "search_keyword": "鬼滅の刃 まちぼうけ 無限城編 02 全5種",
+      "source_url": "https://www.inside-games.jp/article/2026/09/02/187159.html",
+      "market": {
+        "yahoo_min_price": 11980,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202609040909.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202609040909"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202609040909"
     },
     {
       "id": "auto-b0d2bdd25c",
@@ -348,6 +426,25 @@
       "image": "https://item-shopping.c.yimg.jp/i/j/yuyou_g26124ss01t"
     },
     {
+      "id": "bandai-keroro-chibikero-punipuni",
+      "name": "ケロロ軍曹 ちびケロぷにぷにし隊であります",
+      "maker": "バンダイ",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月下旬",
+      "price": 400,
+      "kinds": null,
+      "lineup": [],
+      "description": "『ケロロ軍曹』のキャラクターたちが、ちびサイズの“ぷにぷに”マスコットになって登場するガシャポン。",
+      "tags": [
+        "ケロロ軍曹",
+        "ぷにぷに",
+        "ガシャポン"
+      ],
+      "search_keyword": "ケロロ軍曹 ちびケロぷにぷにし隊であります",
+      "source_url": "https://www.toy-people.com/jp/release-date/202612"
+    },
+    {
       "id": "kenele-cookiedog",
       "name": "クッキードッグ マスコットチャーム",
       "maker": "ケンエレファント",
@@ -429,6 +526,25 @@
       ],
       "search_keyword": "べろべろの神様 おまもりマスコット",
       "source_url": "https://bestcalendar.jp/press/148674"
+    },
+    {
+      "id": "bandai-keion-mejirushi-accessory",
+      "name": "けいおん! めじるしアクセサリー",
+      "maker": "バンダイ",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月下旬",
+      "price": 400,
+      "kinds": null,
+      "lineup": [],
+      "description": "『けいおん!』が、持ち物の目印として付けられる「めじるしアクセサリー」シリーズに登場。",
+      "tags": [
+        "けいおん!",
+        "めじるしアクセサリー",
+        "ガシャポン"
+      ],
+      "search_keyword": "けいおん! めじるしアクセサリー",
+      "source_url": "https://www.toy-people.com/jp/release-date/202612"
     },
     {
       "id": "kenele-hatchpotch",
@@ -626,14 +742,14 @@
       ],
       "search_keyword": "mojojojo テディ ジョージョー 2nd color",
       "source_url": "https://prtimes.jp/main/html/rd/p/000000111.000166988.html",
+      "official_url": "https://kenelestore.jp/products/gc0803z",
       "market": {
         "yahoo_min_price": 1880,
         "yahoo_count": 5,
         "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4582783907210.html",
         "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783907210"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783907210",
-      "official_url": "https://kenelestore.jp/products/gc0803z"
+      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783907210"
     },
     {
       "id": "bushicap-jojo-sdc-rich",
@@ -681,7 +797,7 @@
       "source_url": "https://www.toy-people.com/jp/?p=111045",
       "market": {
         "yahoo_min_price": 3499,
-        "yahoo_count": 2,
+        "yahoo_count": 1,
         "yahoo_url": "https://store.shopping.yahoo.co.jp/toys-cramps/kisekoimiagetester.html",
         "image": "https://item-shopping.c.yimg.jp/i/j/toys-cramps_kisekoimiagetester"
       },
@@ -705,14 +821,14 @@
       ],
       "search_keyword": "CASIO キーボード名機 ミニチュアマスコット",
       "source_url": "https://www.inside-games.jp/release/prtimes/20260624/293080.html",
+      "official_url": "https://kenelestore.jp/products/gc0785c",
       "market": {
         "yahoo_min_price": 1980,
         "yahoo_count": 2,
         "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4582783902581.html",
         "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783902581"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783902581",
-      "official_url": "https://kenelestore.jp/products/gc0785c"
+      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783902581"
     },
     {
       "id": "kitan-fukura-fukuro-flocky",
