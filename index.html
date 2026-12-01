@@ -80,6 +80,8 @@
   .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
   .chip.fav[aria-pressed="true"]{background:var(--brand);border-color:var(--brand)}
   select{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:7px 10px;font-size:.85rem}
+  .pop-chips{margin-top:8px}
+  .pop-chips .chip{font-size:.78rem;padding:4px 11px}
   .summary{display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-size:.8rem;color:var(--sub)}
   .reset{background:none;border:none;color:var(--brand);cursor:pointer;font-size:.8rem;padding:0}
 
@@ -164,6 +166,9 @@
   .store-btns{display:flex;flex-wrap:wrap;gap:8px}
   .store-btns a{display:inline-flex;align-items:center;gap:4px;border:1.5px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.8rem;text-decoration:none;background:#fffdfb}
   .store-btns a.main{background:var(--ink);color:#fff;border-color:var(--ink);font-weight:bold}
+  .site-share .site-share-btn{border:1px solid rgba(255,255,255,.6);cursor:pointer;font-family:inherit}
+  .site-menu{margin-top:8px}
+  .site-menu.open{display:flex}
   .site-share a.stores-link{background:#fff;color:var(--brand-d);border-color:#fff}
   .all-items{margin-top:10px;font-size:.82rem}
   .all-items summary{cursor:pointer;color:var(--sub);padding:8px 0}
@@ -210,11 +215,10 @@
       <h1>ガチャ新作カレンダー＆コンプ予約ナビ<small>ガチャ新作をダブる前にチェック</small></h1>
     </a>
     <div class="site-share" aria-label="このサイトをシェア">
-      <a class="sns x" id="siteShareX" target="_blank" rel="noopener">𝕏 シェア</a>
-      <a class="sns line" id="siteShareLine" target="_blank" rel="noopener">LINE</a>
-      <a class="sns threads" id="siteShareThreads" target="_blank" rel="noopener">Threads</a>
+      <button class="sns site-share-btn" id="siteShareBtn" aria-expanded="false" aria-controls="siteShareMenu">↗ このサイトをシェア</button>
       <a class="sns stores-link" href="#stores">📍 近くの専門店</a>
     </div>
+    <div class="share-menu site-menu" id="siteShareMenu"></div>
     <div class="meta-line">
       <span id="updatedAt">データ読み込み中…</span>
     </div>
@@ -254,6 +258,7 @@
         <button class="chip fav" id="favOnly" aria-pressed="false">♥ お気に入りだけ</button>
       </div>
     </div>
+    <div class="chips pop-chips" id="popChips" aria-label="人気カテゴリ"></div>
     <div class="summary">
       <span id="resultCount"></span>
       <button class="reset" id="resetBtn" hidden>条件をリセット</button>
@@ -356,6 +361,20 @@ const CONFIG = {
   compSuffix: "コンプ",
 
   // SNSシェア文に付けるハッシュタグ（# は不要）
+  // 人気カテゴリ（検索欄の下にいつも表示）。words のどれかが商品名・タグ・説明・ラインナップに含まれれば該当。
+  // 該当商品が0件のカテゴリは自動で非表示
+  popularCategories: [
+    { label: "サンリオ", words: ["サンリオ", "ハローキティ", "キティ", "シナモロール", "マイメロ", "クロミ", "ポムポムプリン", "ポチャッコ", "ポムポム"] },
+    { label: "ちいかわ", words: ["ちいかわ", "ハチワレ"] },
+    { label: "ポケモン", words: ["ポケモン", "ポケットモンスター", "ピカチュウ"] },
+    { label: "ガンダム", words: ["ガンダム", "ザク", "ガンプラ", "モビルスーツ"] },
+    { label: "ディズニー・ピクサー", words: ["ディズニー", "ミッキー", "ピクサー", "トイ・ストーリー", "トイストーリー"] },
+    { label: "ジャンプ作品", words: ["ヒロアカ", "僕のヒーローアカデミア", "ワンピース", "ONE PIECE", "鬼滅", "呪術廻戦", "ジョジョ", "D.Gray-man", "ハイキュー", "SPY×FAMILY", "チェンソーマン", "NARUTO", "ドラゴンボール"] },
+    { label: "ウルトラマン・特撮", words: ["ウルトラ", "仮面ライダー", "ゴジラ", "スーパー戦隊"] },
+    { label: "ミニチュア", words: ["ミニチュア"] },
+    { label: "企業コラボ", words: ["企業コラボ", "公式コラボ"] },
+  ],
+
   shareHashtags: ["ガチャガチャ", "カプセルトイ", "ガチャ新作"],
 
   ctaCopies: [
@@ -370,7 +389,7 @@ const CONFIG = {
   "use strict";
 
   const FAV_KEY = "gachaNavi.favorites.v1";
-  const state = { items: [], q: "", month: "", maker: "", genre: "", id: "", favOnly: false, sort: "release_desc" };
+  const state = { items: [], q: "", pop: "", month: "", maker: "", genre: "", id: "", favOnly: false, sort: "release_desc" };
   const $ = (s) => document.querySelector(s);
   const grid = $("#grid");
 
@@ -574,6 +593,13 @@ const CONFIG = {
   }
 
   // ---------- 絞り込み ----------
+  const itemText = (it) => [it.name, it.genre, it.description, ...(it.tags || []), ...(it.lineup || [])].join(" ").normalize("NFKC").toLowerCase();
+  function matchesPop(it, label) {
+    const cat = (CONFIG.popularCategories || []).find((c) => c.label === label);
+    if (!cat) return true;
+    const t = itemText(it);
+    return cat.words.some((w) => t.includes(w.normalize("NFKC").toLowerCase()));
+  }
   function filtered() {
     const q = state.q.trim().toLowerCase().normalize("NFKC");
     const words = q.split(/\s+/).filter(Boolean);
@@ -582,6 +608,7 @@ const CONFIG = {
       if (state.month && it.release !== state.month) return false;
       if (state.maker && it.maker !== state.maker) return false;
       if (state.genre && it.genre !== state.genre) return false;
+      if (state.pop && !matchesPop(it, state.pop)) return false;
       if (state.favOnly && !favs.has(it.id)) return false;
       if (words.length) {
         const hay = [it.name, it.maker, it.genre, it.description, ...(it.tags || []), ...(it.lineup || [])].join(" ").toLowerCase().normalize("NFKC");
@@ -622,7 +649,7 @@ const CONFIG = {
     fillAllAds();
 
     $("#resultCount").textContent = `${list.length}件 / 全${state.items.length}件`;
-    const active = state.q || state.month || state.maker || state.genre || state.id || state.favOnly;
+    const active = state.q || state.pop || state.month || state.maker || state.genre || state.id || state.favOnly;
     $("#resetBtn").hidden = !active;
   }
 
@@ -640,14 +667,14 @@ const CONFIG = {
   // ---------- URL に絞り込み状態を保存（SNSシェア・SEO向け） ----------
   function writeUrl() {
     const p = new URLSearchParams();
-    ["q", "month", "maker", "genre", "id"].forEach((k) => state[k] && p.set(k, state[k]));
+    ["q", "pop", "month", "maker", "genre", "id"].forEach((k) => state[k] && p.set(k, state[k]));
     if (state.sort !== "release_desc") p.set("sort", state.sort);
     const qs = p.toString();
     try { history.replaceState(null, "", qs ? `?${qs}` : location.pathname); } catch { /* sandbox */ }
   }
   function readUrl() {
     const p = new URLSearchParams(location.search);
-    ["q", "month", "maker", "genre", "sort", "id"].forEach((k) => p.get(k) && (state[k] = p.get(k)));
+    ["q", "pop", "month", "maker", "genre", "sort", "id"].forEach((k) => p.get(k) && (state[k] = p.get(k)));
   }
 
   // ---------- イベント ----------
@@ -666,10 +693,16 @@ const CONFIG = {
     state[c.dataset.key] = c.dataset.val;
     syncChips(); writeUrl(); render();
   });
+  $("#popChips").addEventListener("click", (e) => {
+    const c = e.target.closest(".chip[data-key]");
+    if (!c) return;
+    state.pop = state.pop === c.dataset.val ? "" : c.dataset.val;
+    syncChips(); writeUrl(); render();
+  });
   $("#favOnly").addEventListener("click", () => { state.favOnly = !state.favOnly; syncChips(); render(); });
   $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; writeUrl(); render(); });
   $("#resetBtn").addEventListener("click", () => {
-    Object.assign(state, { q: "", month: "", maker: "", genre: "", id: "", favOnly: false, sort: "release_desc" });
+    Object.assign(state, { q: "", pop: "", month: "", maker: "", genre: "", id: "", favOnly: false, sort: "release_desc" });
     $("#q").value = ""; syncChips(); writeUrl(); render();
   });
   grid.addEventListener("click", (e) => {
@@ -727,11 +760,30 @@ const CONFIG = {
     try { await navigator.clipboard.writeText(t); toast("リンクをコピーしました"); }
     catch { prompt("このリンクをコピーしてください", t); }
   }
+  // 共通：シェア先を選ぶメニューのHTML（𝕏・LINE・Threads・Instagram・その他・コピー）
+  function shareMenuHtml(data, key) {
+    return `<a class="sns x" href="${esc(xUrl(data))}" target="_blank" rel="noopener">𝕏</a>
+      <a class="sns line" href="${esc(lineUrl(data))}" target="_blank" rel="noopener">LINE</a>
+      <a class="sns threads" href="${esc(threadsUrl(data))}" target="_blank" rel="noopener">Threads</a>
+      <button class="sns insta" data-insta="${esc(key)}">Instagram</button>
+      ${navigator.share ? `<button class="sns more" data-more="${esc(key)}">その他</button>` : ""}
+      <button class="sns copy" data-copy="${esc(data.url)}">リンクをコピー</button>`;
+  }
+  const siteShareData = () => ({ url: baseUrl(), text: `今月・来月のガチャ新作をまとめてチェックできる「${CONFIG.siteName}」🎰` });
   function setupSiteShare() {
-    const data = { url: baseUrl(), text: `今月・来月のガチャ新作をまとめてチェックできる「${CONFIG.siteName}」🎰` };
-    $("#siteShareX").href = xUrl(data);
-    $("#siteShareLine").href = lineUrl(data);
-    $("#siteShareThreads").href = threadsUrl(data);
+    const btn = $("#siteShareBtn"), menu = $("#siteShareMenu");
+    btn.addEventListener("click", () => {
+      const open = !menu.classList.contains("open");
+      menu.innerHTML = open ? shareMenuHtml(siteShareData(), "__site__") : "";
+      menu.classList.toggle("open", open);
+      btn.setAttribute("aria-expanded", String(open));
+      track("share_click", { item_id: "site" });
+    });
+    menu.addEventListener("click", (e) => {
+      if (e.target.closest("[data-insta],[data-more]")) { shareInsta({ name: CONFIG.siteName }, siteShareData()); return; }
+      const c = e.target.closest("[data-copy]");
+      if (c) copyText(c.dataset.copy);
+    });
   }
   grid.addEventListener("click", async (e) => {
     if (e.target.closest("#showAll")) { state.id = ""; writeUrl(); render(); window.scrollTo({ top: 0 }); return; }
@@ -743,12 +795,7 @@ const CONFIG = {
       track("share_click", { item_id: item.id });
       const menu = grid.querySelector(`[data-share-menu="${CSS.escape(item.id)}"]`);
       const open = !menu.classList.contains("open");
-      menu.innerHTML = open ? `<a class="sns x" href="${esc(xUrl(data))}" target="_blank" rel="noopener">𝕏</a>
-        <a class="sns line" href="${esc(lineUrl(data))}" target="_blank" rel="noopener">LINE</a>
-        <a class="sns threads" href="${esc(threadsUrl(data))}" target="_blank" rel="noopener">Threads</a>
-        <button class="sns insta" data-insta="${esc(item.id)}">Instagram</button>
-        ${navigator.share ? `<button class="sns more" data-more="${esc(item.id)}">その他</button>` : ""}
-        <button class="sns copy" data-copy="${esc(data.url)}">リンクをコピー</button>` : "";
+      menu.innerHTML = open ? shareMenuHtml(data, item.id) : "";
       menu.classList.toggle("open", open);
       btn.setAttribute("aria-expanded", String(open));
       return;
@@ -790,6 +837,9 @@ const CONFIG = {
     const makerOrder = ["バンダイ", "タカラトミーアーツ", "キタンクラブ", "ケンエレファント", "ブシロードクリエイティブ"];
     buildChips("#makerChips", uniq("maker").sort((a, b) => ((makerOrder.indexOf(a) + 1) || 99) - ((makerOrder.indexOf(b) + 1) || 99)), "maker");
     buildChips("#genreChips", uniq("genre").sort((a, b) => a.localeCompare(b, "ja")), "genre");
+    const pops = (CONFIG.popularCategories || []).map((c) => c.label).filter((l) => state.items.some((it) => matchesPop(it, l)));
+    buildChips("#popChips", pops, "pop", (l) => `#${l}`);
+    $("#popChips").firstElementChild && ($("#popChips").firstElementChild.textContent = "🔥人気：すべて");
 
     readUrl();
     $("#q").value = state.q;
