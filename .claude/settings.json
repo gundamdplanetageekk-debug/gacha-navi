@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:gashapon.jp)",
+      "WebFetch(domain:www.takaratomy-arts.co.jp)",
+      "WebFetch(domain:takaratomy-arts.co.jp)",
+      "WebFetch(domain:kitan.jp)",
+      "WebFetch(domain:prtimes.jp)",
+      "WebFetch(domain:kenelephant.co.jp)",
+      "WebFetch(domain:www.kenelephant.co.jp)",
+      "WebFetch(domain:kenelestore.jp)",
+      "WebFetch(domain:capsule.bushiroad-creative.com)",
+      "WebFetch(domain:bushiroad.com)",
+      "WebFetch(domain:www.toy-people.com)",
+      "WebFetch(domain:toy-people.com)",
+      "WebFetch(domain:parks2.bandainamco-am.co.jp)",
+      "WebFetch(domain:www.epoch.jp)",
+      "WebFetch(domain:www.inside-games.jp)",
+      "WebFetch(domain:koubo.jp)",
+      "WebFetch(domain:premium.gamepedia.jp)",
+      "WebFetch(domain:www.famitsu.com)"
+    ]
+  }
+}
