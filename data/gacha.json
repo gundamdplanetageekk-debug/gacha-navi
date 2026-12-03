@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T08:05:24+09:00",
+  "updated_at": "2026-12-04T07:58:22+09:00",
   "count": 35,
   "items": [
     {
@@ -48,7 +48,14 @@
         "フィギュア"
       ],
       "search_keyword": "肩ズンFig. D.Gray-man 全3種",
-      "source_url": "https://www.toy-people.com/jp/?p=114805"
+      "source_url": "https://www.toy-people.com/jp/?p=114805",
+      "market": {
+        "yahoo_min_price": 1100,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3901tta1.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901tta1"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901tta1"
     },
     {
       "id": "kenele-frozen-mammoth",
@@ -556,7 +563,14 @@
         "NHK"
       ],
       "search_keyword": "ハッチポッチステーション グッズコレクション",
-      "source_url": "https://bestcalendar.jp/press/148674"
+      "source_url": "https://bestcalendar.jp/press/148674",
+      "market": {
+        "yahoo_min_price": 1800,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3812kena3.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812kena3"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812kena3"
     },
     {
       "id": "kenele-beco81-2",
@@ -658,14 +672,7 @@
         "ポーチ"
       ],
       "search_keyword": "ケンエレファント スペース ツールパック",
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000111.000166988.html",
-      "market": {
-        "yahoo_min_price": 1980,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4582783902987.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783902987"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783902987"
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000111.000166988.html"
     },
     {
       "id": "auto-2893239a23",
@@ -764,7 +771,7 @@
       "source_url": "https://www.toy-people.com/jp/?p=111807",
       "market": {
         "yahoo_min_price": 2700,
-        "yahoo_count": 1,
+        "yahoo_count": 2,
         "yahoo_url": "https://store.shopping.yahoo.co.jp/toysanta/g-5les0019t8-006-59372.html",
         "image": "https://item-shopping.c.yimg.jp/i/j/toysanta_g-5les0019t8-006-59372"
       },
