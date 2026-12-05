@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T07:10:26+09:00",
+  "updated_at": "2026-12-06T07:03:47+09:00",
   "count": 35,
   "items": [
     {
@@ -658,7 +658,14 @@
         "ポーチ"
       ],
       "search_keyword": "ケンエレファント スペース ツールパック",
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000111.000166988.html"
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000111.000166988.html",
+      "market": {
+        "yahoo_min_price": 1980,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4582783902987.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783902987"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783902987"
     },
     {
       "id": "auto-2893239a23",
@@ -756,12 +763,12 @@
       "search_keyword": "ジョジョ スターダストクルセイダース コレクションフィギュアRICH",
       "source_url": "https://www.toy-people.com/jp/?p=111807",
       "market": {
-        "yahoo_min_price": 2700,
-        "yahoo_count": 2,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/toysanta/g-5les0019t8-006-59372.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/toysanta_g-5les0019t8-006-59372"
+        "yahoo_min_price": 2980,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/suns-online-store/fe-jn8w-vh21.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/suns-online-store_fe-jn8w-vh21"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/toysanta_g-5les0019t8-006-59372"
+      "image": "https://item-shopping.c.yimg.jp/i/j/suns-online-store_fe-jn8w-vh21"
     },
     {
       "id": "bushicap-kisekoi-marin",
