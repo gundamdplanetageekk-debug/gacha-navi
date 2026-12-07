@@ -460,7 +460,7 @@
     "release": "2027-01",
     "release_label": "2027年1月",
     "price": null,
-    "kinds": null,
+    "kinds": 4,
     "lineup": [],
     "description": "オーディオブランド「KENWOOD」のロゴをモチーフにしたグッズコレクション。オーディオ好きにはたまらない企業コラボ。",
     "tags": [
@@ -480,7 +480,7 @@
     "release": "2027-01",
     "release_label": "2027年1月",
     "price": null,
-    "kinds": null,
+    "kinds": 5,
     "lineup": [],
     "description": "ホラー漫画家・伊藤潤二さんの作品世界をグッズにしたコレクションの第2弾。",
     "tags": [
@@ -500,7 +500,7 @@
     "release": "2027-01",
     "release_label": "2027年1月",
     "price": null,
-    "kinds": null,
+    "kinds": 4,
     "lineup": [],
     "description": "アートユニット「現代美術二等兵」による、思わずクスッとなる“冷凍マンモス”のジョークアートフィギュア。",
     "tags": [
@@ -520,7 +520,7 @@
     "release": "2027-01",
     "release_label": "2027年1月",
     "price": null,
-    "kinds": null,
+    "kinds": 6,
     "lineup": [],
     "description": "baccanのクリーチャー「ORBY」のフィギュアコレクション。カプセルトイ版は店頭販売のみで、別途コンプリートボックス版も用意される。",
     "tags": [
@@ -604,7 +604,7 @@
     "release": "2027-01",
     "release_label": "2027年1月",
     "price": null,
-    "kinds": null,
+    "kinds": 4,
     "lineup": [],
     "description": "作家・大津由佳さんによる、陶器のような風合いのフィギュア。小さな花などを挿して飾れる遊び心のあるデザイン。",
     "tags": [
@@ -613,7 +613,8 @@
       "インテリア"
     ],
     "search_keyword": "グッドスリープ フィギュアコレクション ケンエレファント",
-    "source_url": "https://prtimes.jp/main/html/rd/p/000000142.000166988.html"
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000142.000166988.html",
+    "official_url": "https://kenelestore.jp/products/gc0831z"
   },
   {
     "id": "kenele-jurassicnas-nuimirror",
@@ -623,7 +624,7 @@
     "release": "2027-01",
     "release_label": "2027年1月",
     "price": null,
-    "kinds": null,
+    "kinds": 5,
     "lineup": [],
     "description": "ジュラシックナスさんの作品「ぬいミラー」をフィギュアにしたコレクション。",
     "tags": [
@@ -632,6 +633,187 @@
       "作家もの"
     ],
     "search_keyword": "ジュラシックナス ぬいミラー フィギュアコレクション",
-    "source_url": "https://prtimes.jp/main/html/rd/p/000000142.000166988.html"
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000142.000166988.html",
+    "official_url": "https://kenelestore.jp/products/gc0836c"
+  },
+  {
+    "id": "bandai-m1-big-figure",
+    "name": "M-1グランプリ BIGフィギュアコレクション",
+    "maker": "バンダイ",
+    "genre": "企業・作品コラボ",
+    "release": "2026-12",
+    "release_label": "2026年12月第3週",
+    "price": 500,
+    "kinds": 4,
+    "lineup": [],
+    "description": "漫才日本一を決める「M-1グランプリ」の優勝トロフィーや番組でおなじみのモチーフを、ギミック付きの大きめフィギュアにしたシリーズ。",
+    "tags": [
+      "M-1グランプリ",
+      "お笑い",
+      "フィギュア"
+    ],
+    "search_keyword": "M-1グランプリ BIGフィギュアコレクション 全4種",
+    "source_url": "https://gashapon.jp/schedule/",
+    "official_url": "https://gashapon.jp/products/detail.php?jan_code=4582770081527000"
+  },
+  {
+    "id": "bandai-mizuno-glove-2",
+    "name": "ミズノ 野球グローブコレクション 第2弾",
+    "maker": "バンダイ",
+    "genre": "企業・作品コラボ",
+    "release": "2026-12",
+    "release_label": "2026年12月第4週",
+    "price": 400,
+    "kinds": 6,
+    "lineup": [
+      "ミズノプロ 投手用（ナチュラルライム）",
+      "ミズノプロ 投手用（オレンジ）",
+      "グローバルエリート 捕手用（ブラック）",
+      "ミズノプロ 内野手用（オレンジ）",
+      "グローバルエリート 内野手用（ブロンド）",
+      "ミズノプロプラチナ 外野手用（グレー）"
+    ],
+    "description": "ミズノの本格野球グローブをミニチュアで再現したシリーズの第2弾。今回はキャッチャーミットも初めてラインナップ入り。",
+    "tags": [
+      "ミズノ",
+      "野球",
+      "グローブ",
+      "ミニチュア"
+    ],
+    "search_keyword": "ミズノ 野球グローブコレクション 第2弾 全6種",
+    "source_url": "https://gashapon.jp/schedule/",
+    "official_url": "https://gashapon.jp/products/detail.php?jan_code=4570118197351000"
+  },
+  {
+    "id": "bandai-lotte-chocolate-mejirushi",
+    "name": "LOTTEチョコレート めじるしアクセサリー",
+    "maker": "バンダイ",
+    "genre": "食品サンプル",
+    "release": "2026-12",
+    "release_label": "2026年12月第1週",
+    "price": 300,
+    "kinds": 6,
+    "lineup": [
+      "コアラのマーチ",
+      "パイの実",
+      "トッポ",
+      "ガーナミルク",
+      "クランキー",
+      "チョコパイ"
+    ],
+    "description": "ロッテの定番チョコ菓子とパッケージを小さく再現し、カバンなどに付けられる「めじるし」アクセサリーにしたもの。",
+    "tags": [
+      "ロッテ",
+      "お菓子",
+      "めじるしアクセサリー",
+      "企業コラボ"
+    ],
+    "search_keyword": "LOTTEチョコレート めじるしアクセサリー 全6種",
+    "source_url": "https://gashapon.jp/schedule/",
+    "official_url": "https://gashapon.jp/products/detail.php?jan_code=4582770081688000"
+  },
+  {
+    "id": "kenele-sanrio-yoiko-sofubi",
+    "name": "サンリオキャラクターズ よいこのソフビマスコット",
+    "maker": "ケンエレファント",
+    "genre": "人気キャラ",
+    "release": "2027-02",
+    "release_label": "2027年2月",
+    "price": null,
+    "kinds": 4,
+    "lineup": [
+      "ハローキティ",
+      "マイメロディ",
+      "ポチャッコ",
+      "ハンギョドン"
+    ],
+    "description": "サンリオの人気キャラを昔なつかしい雰囲気の約10cmのソフビマスコットにしたシリーズ。ラメ入りアクリルタグなどが付属。",
+    "tags": [
+      "サンリオ",
+      "ソフビ",
+      "レトロ"
+    ],
+    "search_keyword": "サンリオキャラクターズ よいこのソフビマスコット 全4種",
+    "source_url": "https://kenelephant.co.jp/topics210325/",
+    "official_url": "https://kenelestore.jp/products/gc0843"
+  },
+  {
+    "id": "kenele-victor-goods",
+    "name": "Victor グッズコレクション",
+    "maker": "ケンエレファント",
+    "genre": "雑貨・実用",
+    "release": "2027-02",
+    "release_label": "2027年2月",
+    "price": 400,
+    "kinds": 4,
+    "lineup": [
+      "トートバッグ",
+      "小銭入れ",
+      "缶ミラー",
+      "ポーチ"
+    ],
+    "description": "ビクターの看板犬ニッパーをデザインしたレトロな実用雑貨のコレクション。ポーチはCDが入るサイズ。",
+    "tags": [
+      "ビクター",
+      "ニッパー",
+      "企業コラボ",
+      "雑貨"
+    ],
+    "search_keyword": "Victor グッズコレクション ケンエレファント 全4種",
+    "source_url": "https://kenelephant.co.jp/topics210325/",
+    "official_url": "https://kenelestore.jp/products/gc0842"
+  },
+  {
+    "id": "kenele-uni-miniature",
+    "name": "うに ミニチュアコレクション",
+    "maker": "ケンエレファント",
+    "genre": "アート・クリエイター",
+    "release": "2027-02",
+    "release_label": "2027年2月",
+    "price": 500,
+    "kinds": 5,
+    "lineup": [
+      "りんご",
+      "ポットクイーン",
+      "ひまわりウマ",
+      "コウモリ",
+      "サイコロピエロ"
+    ],
+    "description": "イラストレーター・粘土作家のuniさんの落書きから生まれたゆるいキャラクターたちを、約5cmのフィギュアにしたコレクション。",
+    "tags": [
+      "uni",
+      "作家もの",
+      "フィギュア"
+    ],
+    "search_keyword": "うに ミニチュアコレクション 全5種",
+    "source_url": "https://kenelephant.co.jp/topics210325/",
+    "official_url": "https://kenelestore.jp/products/gc0857z"
+  },
+  {
+    "id": "kitan-kireina-kurage-mc",
+    "name": "きれいなクラゲ マーカーチャーム",
+    "maker": "キタンクラブ",
+    "genre": "動物",
+    "release": "2026-12",
+    "release_label": "2026年12月中旬",
+    "price": 300,
+    "kinds": 6,
+    "lineup": [
+      "ブルー",
+      "パープル",
+      "レッド",
+      "グリーン",
+      "イエロー",
+      "ピンク"
+    ],
+    "description": "透き通った質感が人気の「きれいなクラゲ」を、傘やペットボトルの目印にできる約3cmのマーカーチャームにしたもの。",
+    "tags": [
+      "クラゲ",
+      "マーカーチャーム",
+      "目印"
+    ],
+    "search_keyword": "きれいなクラゲ マーカーチャーム 全6種",
+    "source_url": "https://kitan.jp/products/kireinakurage_mc/",
+    "official_url": "https://kitan.jp/products/kireinakurage_mc/"
   }
 ]
