@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T07:21:49+09:00",
+  "updated_at": "2026-12-09T07:14:48+09:00",
   "count": 42,
   "items": [
     {
@@ -809,7 +809,14 @@
         "アニメ"
       ],
       "search_keyword": "超かぐや姫 まちぼうけ 全4種",
-      "source_url": "https://www.toy-people.com/jp/?p=112717"
+      "source_url": "https://www.toy-people.com/jp/?p=112717",
+      "market": {
+        "yahoo_min_price": 2500,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/toysanta/g-5ljs001aa3-005-59979.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/toysanta_g-5ljs001aa3-005-59979"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/toysanta_g-5ljs001aa3-005-59979"
     },
     {
       "id": "kenele-victor-historical-2",
