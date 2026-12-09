@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T07:29:27+09:00",
-  "count": 42,
+  "updated_at": "2026-12-10T07:51:57+09:00",
+  "count": 48,
   "items": [
     {
       "id": "bandai-shiromofu-neko",
@@ -229,6 +229,38 @@
       "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz6"
     },
     {
+      "id": "bandai-inazuma-victoryroad-machibouke",
+      "name": "イナズマイレブン 英雄たちのヴィクトリーロード まちぼうけ",
+      "maker": "バンダイ",
+      "genre": "人気キャラ",
+      "release": "2027-01",
+      "release_label": "2027年1月下旬",
+      "price": 400,
+      "kinds": null,
+      "lineup": [
+        "円堂守",
+        "吹雪士郎",
+        "豪炎寺修也",
+        "鬼道有人",
+        "五条勝"
+      ],
+      "description": "体育座りで並べて飾れる、約4cm・2頭身のデフォルメフィギュア。",
+      "tags": [
+        "イナズマイレブン",
+        "まちぼうけ",
+        "フィギュア"
+      ],
+      "search_keyword": "イナズマイレブン ヴィクトリーロード まちぼうけ",
+      "source_url": "https://www.toy-people.com/jp/?p=114954",
+      "market": {
+        "yahoo_min_price": 9780,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202609300303.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202609300303"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202609300303"
+    },
+    {
       "id": "bandai-hashimotomio-ultra-04",
       "name": "はしもとみおのウルトラ怪獣彫ってみた。04",
       "maker": "バンダイ",
@@ -252,6 +284,24 @@
       ],
       "search_keyword": "はしもとみお ウルトラ怪獣彫ってみた 04 全4種",
       "source_url": "https://www.inside-games.jp/article/2026/09/03/187211.html"
+    },
+    {
+      "id": "kenele-beco81-kogao-nyanzu",
+      "name": "beco+81 小顔矯正 フィギュアチャーム にゃんずVer.",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": null,
+      "kinds": null,
+      "description": "beco+81の「小顔矯正」シリーズ第2弾。今回は猫たちが主役のフィギュアチャーム。",
+      "tags": [
+        "beco+81",
+        "猫",
+        "チャーム"
+      ],
+      "search_keyword": "beco+81 小顔矯正 にゃんず フィギュアチャーム",
+      "source_url": "https://koubo.jp/press-release/prtimes/c166988_r142"
     },
     {
       "id": "kenele-baccan-orby",
@@ -299,6 +349,31 @@
       "search_keyword": "KENWOOD グッズコレクション ケンエレファント",
       "source_url": "https://www.inside-games.jp/release/prtimes/20260925/309232.html",
       "official_url": "https://kenelestore.jp/products/gc0829c"
+    },
+    {
+      "id": "kenele-dollssan-kebin-2",
+      "name": "DOLLSSAN KEBIN コレクション 第2弾",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": null,
+      "kinds": null,
+      "description": "作家DOLLSSANによるキャラクター「KEBIN」のフィギュア第2弾。新しい仲間も加わった、ポップな色づかいのシリーズ。",
+      "tags": [
+        "DOLLSSAN",
+        "KEBIN",
+        "作家もの"
+      ],
+      "search_keyword": "DOLLSSAN KEBIN コレクション 第2弾",
+      "source_url": "https://koubo.jp/press-release/prtimes/c166988_r142",
+      "market": {
+        "yahoo_min_price": 2800,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3901kenz4.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz4"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz4"
     },
     {
       "id": "bandai-kimetsu-machibouke-akaza-02",
@@ -382,6 +457,37 @@
         "yahoo_url": "https://store.shopping.yahoo.co.jp/hkksg/261118swky004.html",
         "image": "https://item-shopping.c.yimg.jp/i/j/hkksg_261118swky004"
       }
+    },
+    {
+      "id": "bandai-gundam-robot-spirits-mini-2",
+      "name": "機動戦士ガンダム ROBOT魂 Miniature Collection 2",
+      "maker": "バンダイ",
+      "genre": "メカ・ロボット",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": 500,
+      "kinds": 4,
+      "lineup": [
+        "ストライクガンダム ver. A.N.I.M.E.",
+        "イージスガンダム ver. A.N.I.M.E.",
+        "グフ ver. A.N.I.M.E.",
+        "シャア専用ズゴック ver. A.N.I.M.E."
+      ],
+      "description": "ROBOT魂を約4.1cmに小型化したコレクション。実際のパッケージをもとに6面を印刷した箱も付く。",
+      "tags": [
+        "ガンダム",
+        "ROBOT魂",
+        "ミニチュア"
+      ],
+      "search_keyword": "ガンダム ROBOT魂 Miniature Collection 2 全4種",
+      "source_url": "https://www.toy-people.com/jp/?p=113379",
+      "market": {
+        "yahoo_min_price": 11980,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202608191010.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202608191010"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202608191010"
     },
     {
       "id": "kenele-kougai-kyojin",
@@ -517,6 +623,64 @@
       ],
       "search_keyword": "タイムトラベルシリーズ 妖怪人間ベム",
       "source_url": "https://bestcalendar.jp/press/148674"
+    },
+    {
+      "id": "bandai-sanrio-miniature-candy-charm",
+      "name": "サンリオキャラクターズ ミニチュアキャンディチャーム",
+      "maker": "バンダイ",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": 300,
+      "kinds": 6,
+      "lineup": [
+        "ハローキティ",
+        "マイメロディ",
+        "ポムポムプリン",
+        "クロミ",
+        "シナモロール",
+        "ウサハナ"
+      ],
+      "description": "本物のキャンディのような透明感のあるフィギュアを袋に入れたチャーム。カラーボールチェーン付き。",
+      "tags": [
+        "サンリオ",
+        "チャーム",
+        "ミニチュア"
+      ],
+      "search_keyword": "サンリオ ミニチュアキャンディチャーム 全6種",
+      "source_url": "https://premium.gamepedia.jp/hobby/?p=308730",
+      "market": {
+        "yahoo_min_price": 6980,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612010808.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612010808"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612010808"
+    },
+    {
+      "id": "bandai-keroro-minipackage-new",
+      "name": "ケロロ軍曹 ミニチュアパッケージチャーム NEW EDITION",
+      "maker": "バンダイ",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月下旬",
+      "price": 400,
+      "kinds": 5,
+      "lineup": [
+        "ケロロ軍曹",
+        "タママ二等兵",
+        "ギロロ伍長",
+        "クルル曹長",
+        "ドロロ兵長"
+      ],
+      "description": "約4.9cmのキャラクターを小さなパッケージに収めたチャーム。表情とポーズを新しくし、台紙はプラモデルのランナー風デザイン。",
+      "tags": [
+        "ケロロ軍曹",
+        "チャーム",
+        "ミニチュア"
+      ],
+      "search_keyword": "ケロロ軍曹 ミニチュアパッケージチャーム 全5種",
+      "source_url": "https://www.toy-people.com/jp/?p=113385"
     },
     {
       "id": "bandai-keroro-chibikero-punipuni",
