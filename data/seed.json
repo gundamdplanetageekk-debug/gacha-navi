@@ -822,7 +822,7 @@
     "maker": "バンダイ",
     "genre": "人気キャラ",
     "release": "2026-12",
-    "release_label": "2026年12月下旬",
+    "release_label": "2026年12月第3週",
     "price": 400,
     "kinds": 5,
     "lineup": [
@@ -839,7 +839,8 @@
       "ミニチュア"
     ],
     "search_keyword": "ケロロ軍曹 ミニチュアパッケージチャーム 全5種",
-    "source_url": "https://www.toy-people.com/jp/?p=113385"
+    "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582770130003000",
+    "official_url": "https://gashapon.jp/products/detail.php?jan_code=4582770130003000"
   },
   {
     "id": "bandai-gundam-robot-spirits-mini-2",
@@ -847,7 +848,7 @@
     "maker": "バンダイ",
     "genre": "メカ・ロボット",
     "release": "2026-12",
-    "release_label": "2026年12月",
+    "release_label": "2026年12月第4週",
     "price": 500,
     "kinds": 4,
     "lineup": [
@@ -863,7 +864,8 @@
       "ミニチュア"
     ],
     "search_keyword": "ガンダム ROBOT魂 Miniature Collection 2 全4種",
-    "source_url": "https://www.toy-people.com/jp/?p=113379"
+    "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582770076615000",
+    "official_url": "https://gashapon.jp/products/detail.php?jan_code=4582770076615000"
   },
   {
     "id": "bandai-inazuma-victoryroad-machibouke",
@@ -896,7 +898,7 @@
     "maker": "バンダイ",
     "genre": "人気キャラ",
     "release": "2026-12",
-    "release_label": "2026年12月",
+    "release_label": "2026年12月第1週",
     "price": 300,
     "kinds": 6,
     "lineup": [
@@ -914,7 +916,8 @@
       "ミニチュア"
     ],
     "search_keyword": "サンリオ ミニチュアキャンディチャーム 全6種",
-    "source_url": "https://premium.gamepedia.jp/hobby/?p=308730"
+    "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582770070729000",
+    "official_url": "https://gashapon.jp/products/detail.php?jan_code=4582770070729000"
   },
   {
     "id": "kenele-dollssan-kebin-2",
@@ -923,16 +926,24 @@
     "genre": "アート・クリエイター",
     "release": "2027-01",
     "release_label": "2027年1月",
-    "price": null,
-    "kinds": null,
+    "price": 500,
+    "kinds": 6,
+    "lineup": [
+      "GRAY",
+      "SKY BLUE",
+      "BROWN",
+      "LIME GREEN",
+      "LIGHT PURPLE",
+      "IVORY"
+    ],
     "description": "作家DOLLSSANによるキャラクター「KEBIN」のフィギュア第2弾。新しい仲間も加わった、ポップな色づかいのシリーズ。",
     "tags": [
       "DOLLSSAN",
       "KEBIN",
       "作家もの"
     ],
-    "search_keyword": "DOLLSSAN KEBIN コレクション 第2弾",
-    "source_url": "https://koubo.jp/press-release/prtimes/c166988_r142"
+    "search_keyword": "DOLLSSAN KEBIN コレクション 第2弾 全6種",
+    "source_url": "https://kenelestore.jp/products/gc0828z"
   },
   {
     "id": "kenele-beco81-kogao-nyanzu",
@@ -941,15 +952,73 @@
     "genre": "アート・クリエイター",
     "release": "2027-01",
     "release_label": "2027年1月",
-    "price": null,
-    "kinds": null,
+    "price": 500,
+    "kinds": 5,
+    "lineup": [
+      "招き猫",
+      "白猫",
+      "黒猫",
+      "茶トラ猫",
+      "灰色猫"
+    ],
     "description": "beco+81の「小顔矯正」シリーズ第2弾。今回は猫たちが主役のフィギュアチャーム。",
     "tags": [
       "beco+81",
       "猫",
       "チャーム"
     ],
-    "search_keyword": "beco+81 小顔矯正 にゃんず フィギュアチャーム",
-    "source_url": "https://koubo.jp/press-release/prtimes/c166988_r142"
+    "search_keyword": "beco+81 小顔矯正 にゃんず フィギュアチャーム 全5種",
+    "source_url": "https://kenelestore.jp/products/gc0832c"
+  },
+  {
+    "id": "bandai-pokemon-mega-raichu-xy",
+    "name": "ポケットモンスター 組立可動！メガライチュウX・メガライチュウY",
+    "maker": "バンダイ",
+    "genre": "人気キャラ",
+    "release": "2026-12",
+    "release_label": "2026年12月第4週",
+    "price": 800,
+    "kinds": 2,
+    "lineup": [
+      "メガライチュウX",
+      "メガライチュウY"
+    ],
+    "description": "大きめの90mmカプセルに入った、組み立てて動かせるメガライチュウのフィギュア。XとYの2種類。",
+    "tags": [
+      "ポケモン",
+      "ライチュウ",
+      "可動フィギュア"
+    ],
+    "search_keyword": "ポケモン 組立可動 メガライチュウX Y 全2種",
+    "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582770054156000",
+    "official_url": "https://gashapon.jp/products/detail.php?jan_code=4582770054156000"
+  },
+  {
+    "id": "kitan-osanpokaeru-fit-otenki",
+    "name": "おさんぽカエル Fit お天気チェック",
+    "maker": "キタンクラブ",
+    "genre": "動物",
+    "release": "2026-12",
+    "release_label": "2026年12月中旬",
+    "price": 300,
+    "kinds": 7,
+    "lineup": [
+      "青空",
+      "木漏れ日",
+      "大雨",
+      "もや",
+      "猛暑",
+      "月夜",
+      "シークレット"
+    ],
+    "description": "天気をテーマにした「おさんぽカエル」の約30mmのマーカーチャーム。手足と舌が動く仕掛け付きで、シークレット1種を含む。",
+    "tags": [
+      "おさんぽカエル",
+      "カエル",
+      "マーカーチャーム"
+    ],
+    "search_keyword": "おさんぽカエル Fit お天気チェック 全7種",
+    "source_url": "https://kitan.jp/products/osanpokaeru_fitotenki/",
+    "official_url": "https://kitan.jp/products/osanpokaeru_fitotenki/"
   }
 ]
