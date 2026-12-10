@@ -1,0 +1,49 @@
+name: Collect official new items
+
+on:
+  schedule:
+    # 日曜・水曜 18:37 UTC（定期タスクが動く月・木の朝より前）
+    - cron: "37 18 * * 0,3"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-sources
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # 結果は公開サイトに混ざらないよう sources ブランチに置く
+      - name: Prepare sources branch
+        run: |
+          if git ls-remote --exit-code --heads origin sources >/dev/null; then
+            git fetch --depth 1 origin sources
+            git worktree add -B sources ../out FETCH_HEAD
+          else
+            git worktree add --detach ../out
+            git -C ../out checkout --orphan sources
+            git -C ../out rm -rfq .
+          fi
+
+      - name: Collect
+        run: python scripts/fetch_sources.py ../out/sources.json
+
+      - name: Commit & push
+        run: |
+          cd ../out
+          git config user.name  "gacha-navi-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sources.json
+          git diff --cached --quiet || git commit -m "[CF-Pages-Skip] 公式サイトの新商品情報 $(TZ=Asia/Tokyo date +'%Y-%m-%d')"
+          git push origin sources
