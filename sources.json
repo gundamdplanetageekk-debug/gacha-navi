@@ -1,0 +1,997 @@
+{
+ "sources": {
+  "kitan": {
+   "ok": true,
+   "checked_at": "2026-12-10T11:31:00+09:00",
+   "items": [
+    {
+     "url": "https://kitan.jp/products/osanpokaeru_fitotenki/",
+     "name": "",
+     "first_seen": "2026-12-10",
+     "title": "おさんぽカエル Fit お天気チェック｜株式会社キタンクラブ",
+     "facts": [
+      "ラインナップは「 青空 、木漏れ日 、大雨 、もや 、猛暑 、月夜 、シークレット 」の全7種。",
+      "発売元 株式会社キタンクラブ",
+      "発売日 2026年12月中旬",
+      "価格 1回300円",
+      "1回300円 全7種（内シークレット1種）",
+      "全7種（内シークレット1種）"
+     ],
+     "fetched_at": "2026-12-10"
+    },
+    {
+     "url": "https://kitan.jp/products/komatsuzaki_iruka/",
+     "name": "",
+     "first_seen": "2026-12-10",
+     "title": "小松崎茂 イルカがせめてきたぞっ コレクションアソート｜株式会社キタンクラブ",
+     "facts": [
+      "ラインナップは「 フィギュア（組み立て式） 、アクリルキーホルダー（A） 、アクリルキーホルダー（B） 、缶バッヂ 」の全４種。",
+      "発売元 株式会社キタンクラブ",
+      "発売日 2026年12月中旬",
+      "価格 1回400円",
+      "1回400円 全4種",
+      "全4種 ©Shigeru Komatsuzaki"
+     ],
+     "fetched_at": "2026-12-10"
+    },
+    {
+     "url": "https://kitan.jp/products/kireinakurage_mc/",
+     "name": "",
+     "first_seen": "2026-12-10",
+     "title": "きれいなクラゲ マーカーチャーム｜株式会社キタンクラブ",
+     "facts": [
+      "ラインナップは「 ブルー 、パープル 、レッド 、グリーン 、イエロー 、ピンク 」の全6種。",
+      "発売元 株式会社キタンクラブ",
+      "発売日 2026年12月中旬",
+      "価格 1回300円",
+      "1回300円 全6種",
+      "全6種 ©KITAN CLUB"
+     ],
+     "fetched_at": "2026-12-10"
+    },
+    {
+     "url": "https://kitan.jp/products/kinokohamster_mc/",
+     "name": "",
+     "first_seen": "2026-12-10",
+     "title": "いろいろキノコとハムスター マーカーチャーム｜株式会社キタンクラブ",
+     "facts": [
+      "発売元 株式会社キタンクラブ",
+      "発売日 2026年12月中旬",
+      "価格 1回300円",
+      "1回300円 全6種",
+      "全6種 ©hamco./KITAN CLUB"
+     ],
+     "fetched_at": "2026-12-10"
+    },
+    {
+     "url": "https://kitan.jp/products/estherbunny_pouch2/",
+     "name": "",
+     "first_seen": "2026-12-10",
+     "title": "EstherBunny ぬいぐるみポーチ２｜株式会社キタンクラブ",
+     "facts": [
+      "ラインナップは「 RIBBON BUNNY 、LAVENDER BUNNY 、CREAM BUNNY 、BLUE BUNNY 」の全4種。",
+      "発売元 株式会社キタンクラブ",
+      "発売日 2026年12月上旬",
+      "価格 1回500円",
+      "1回500円 全4種",
+      "全4種 © esther kim. All Rights Reserved"
+     ],
+     "fetched_at": "2026-12-10"
+    },
+    {
+     "url": "https://kitan.jp/products/sanrio_suizokukan/",
+     "name": "",
+     "first_seen": "2026-12-10",
+     "title": "PUTITTO サンリオキャラクターズ 水族館１｜株式会社キタンクラブ",
+     "facts": [
+      "コップに飾れば、いつものティータイムがもっと楽しくにぎやかに♪思わず並べて飾りたくなる、魅力たっぷりの全５種類をぜひお楽しみください！",
+      "発売元 株式会社キタンクラブ",
+      "発売日 2026年11月下旬",
+      "価格 1回500円",
+      "1回500円 全5種",
+      "全5種 © 2026 SANRIO CO., LTD. APPROVAL NO.L67071"
+     ],
+     "fetched_at": "2026-12-10"
+    },
+    {
+     "url": "https://kitan.jp/products/touchkoneko_mc/",
+     "name": "",
+     "first_seen": "2026-12-10",
+     "title": "たっちTouch～こねこ～ マーカーチャーム｜株式会社キタンクラブ",
+     "facts": [
+      "ラインナップ「 ミケ 、トラ 、クロ 、ハチワレ 、シロ 」の全５種。",
+      "発売元 株式会社キタンクラブ",
+      "発売日 2026年11月",
+      "価格 1回300円",
+      "1回300円 全5種",
+      "全5種 ©KITAN CLUB"
+     ],
+     "fetched_at": "2026-12-10"
+    }
+   ]
+  },
+  "takaratomy_arts": {
+   "ok": true,
+   "checked_at": "2026-12-10T11:31:32+09:00",
+   "items": [
+    {
+     "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901201",
+     "name": "ポケモン Yummy! スイーツマスコット ～みやびなおかし～ スイーツとポケモンの色合いもマッチ！ ポケモン Yummy! スイーツマスコット ～みやびなおか",
+     "first_seen": "2026-12-10",
+     "title": "ポケモン Yummy! スイーツマスコット ～みやびなおかし～｜商品情報｜タカラトミーアーツ",
+     "facts": [
+      "■価格:400円(税込) ■発売時期:2026年12月（12月7日週発売）",
+      "ゾロア（ヒスイのすがた）の全4種。",
+      "筐体、ゲーム筐体で販売される商品は税込価格です。また、キャンディトイ商品は一部消費税8％の商品がございます。"
+     ],
+     "fetched_at": "2026-12-10"
+    },
+    {
+     "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909078",
+     "name": "夏目友人帳 フェイス型シリコンケース",
+     "first_seen": "2026-12-10",
+     "title": "夏目友人帳 フェイス型シリコンケース｜商品情報｜タカラトミーアーツ",
+     "facts": [
+      "■価格:400円(税込) ■発売時期:2026年12月（12月7日週発売）",
+      "「黒ニャンコ」の全5種。",
+      "筐体、ゲーム筐体で販売される商品は税込価格です。また、キャンディトイ商品は一部消費税8％の商品がございます。"
+     ],
+     "fetched_at": "2026-12-10"
+    },
+    {
+     "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y900129",
+     "name": "トムとジェリー タフィーいっぱいコレクション2",
+     "first_seen": "2026-12-10",
+     "title": "トムとジェリー タフィーいっぱいコレクション2｜商品情報｜タカラトミーアーツ",
+     "facts": [
+      "■価格:400円(税込) ■発売時期:2026年3月（3月23日週発売・2026年12月7日週再発売）",
+      "「コーヒーカップをかぶったタフィー」の全4種。",
+      "筐体、ゲーム筐体で販売される商品は税込価格です。また、キャンディトイ商品は一部消費税8％の商品がございます。"
+     ],
+     "fetched_at": "2026-12-10"
+    },
+    {
+     "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y096457",
+     "name": "パワーパフガールズ ぬいぐるみといっしょフィギュア",
+     "first_seen": "2026-12-10",
+     "title": "パワーパフガールズ ぬいぐるみといっしょフィギュア｜商品情報｜タカラトミーアーツ",
+     "facts": [
+      "■価格:400円(税込) ■発売時期:2026年12月（12月7日週発売）",
+      "「バブルス（オクティ）」の全4種。",
+      "筐体、ゲーム筐体で販売される商品は税込価格です。また、キャンディトイ商品は一部消費税8％の商品がございます。"
+     ],
+     "fetched_at": "2026-12-10"
+    },
+    {
+     "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907869",
+     "name": "おねがいアイプリ めじるしガチャマスコット2",
+     "first_seen": "2026-12-10",
+     "title": "おねがいアイプリ めじるしガチャマスコット2｜商品情報｜タカラトミーアーツ",
+     "facts": [
+      "■価格:400円(税込) ■発売時期:2026年12月（12月7日週発売）",
+      "「エマ」の全6種。",
+      "筐体、ゲーム筐体で販売される商品は税込価格です。また、キャンディトイ商品は一部消費税8％の商品がございます。"
+     ],
+     "fetched_at": "2026-12-10"
+    },
+    {
+     "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906275",
+     "name": "コスチュームエイリアン ゆらゆらつながるマスコット Part1",
+     "first_seen": "2026-12-10",
+     "title": "コスチュームエイリアン ゆらゆらつながるマスコット Part1｜商品情報｜タカラトミーアーツ",
+     "facts": [
+      "■価格:400円(税込) ■発売時期:2026年12月（12月7日週発売）",
+      "「コスチューム：ロッツォ」の全5種。",
+      "筐体、ゲーム筐体で販売される商品は税込価格です。また、キャンディトイ商品は一部消費税8％の商品がございます。"
+     ],
+     "fetched_at": "2026-12-10"
+    },
+    {
+     "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911293",
+     "name": "おさるのジョージ 推し色パーカーマスコット",
+     "first_seen": "2026-12-10",
+     "title": "おさるのジョージ 推し色パーカーマスコット｜商品情報｜タカラトミーアーツ",
+     "facts": [
+      "■価格:400円(税込) ■発売時期:2026年12月（12月7日週発売）",
+      "「ウィンク×ホワイト」の全8種。",
+      "筐体、ゲーム筐体で販売される商品は税込価格です。また、キャンディトイ商品は一部消費税8％の商品がございます。"
+     ],
+     "fetched_at": "2026-12-10"
+    },
+    {
+     "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910975",
+     "name": "MOOMIN もふもふポーシェット2",
+     "first_seen": "2026-12-10",
+     "title": "MOOMIN もふもふポーシェット2｜商品情報｜タカラトミーアーツ",
+     "facts": [
+      "■価格:500円(税込) ■発売時期:2026年12月（12月7日週発売）",
+      "「ムーミンやしき」の全5種。",
+      "筐体、ゲーム筐体で販売される商品は税込価格です。また、キャンディトイ商品は一部消費税8％の商品がございます。"
+     ],
+     "fetched_at": "2026-12-10"
+    },
+    {
+     "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911699",
+     "name": "KPOPガールズ!デーモン・ハンターズ シャイニーポーシェット",
+     "first_seen": "2026-12-10",
+     "title": "KPOPガールズ!デーモン・ハンターズ シャイニーポーシェット｜商品情報｜タカラトミーアーツ",
+     "facts": [
+      "■価格:400円(税込) ■発売時期:2026年12月（12月7日週発売）",
+      "「SAJA BOYS」の全4種。",
+      "筐体、ゲーム筐体で販売される商品は税込価格です。また、キャンディトイ商品は一部消費税8％の商品がございます。"
+     ],
+     "fetched_at": "2026-12-10"
+    },
+    {
+     "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905438",
+     "name": "スポンジ・ボブ teary eyes",
+     "first_seen": "2026-12-10",
+     "title": "スポンジ・ボブ teary eyes｜商品情報｜タカラトミーアーツ",
+     "facts": [
+      "■価格:400円(税込) ■発売時期:2026年12月（12月7日週発売）",
+      "「パトリック」の全4種。",
+      "筐体、ゲーム筐体で販売される商品は税込価格です。また、キャンディトイ商品は一部消費税8％の商品がございます。"
+     ],
+     "fetched_at": "2026-12-10"
+    },
+    {
+     "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912214",
+     "name": "1位 PEANUTS 十二支メタルチャームマスコット",
+     "first_seen": "2026-12-10",
+     "title": "PEANUTS 十二支メタルチャームマスコット｜商品情報｜タカラトミーアーツ",
+     "facts": [
+      "■価格:300円(税込) ■発売時期:2026年12月（12月7日週発売）",
+      "「いのしし」の全12種。",
+      "筐体、ゲーム筐体で販売される商品は税込価格です。また、キャンディトイ商品は一部消費税8％の商品がございます。"
+     ],
+     "fetched_at": "2026-12-10"
+    },
+    {
+     "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901942",
+     "name": "2位 ディズニープリンセス ひみつのお茶会",
+     "first_seen": "2026-12-10",
+     "title": "ディズニープリンセス ひみつのお茶会｜商品情報｜タカラトミーアーツ",
+     "facts": [
+      "■価格:300円(税込) ■発売時期:2026年12月（12月21日週発売）",
+      "「ディズニープリンセス」の全8種。",
+      "筐体、ゲーム筐体で販売される商品は税込価格です。また、キャンディトイ商品は一部消費税8％の商品がございます。"
+     ],
+     "fetched_at": "2026-12-10"
+    },
+    {
+     "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912016",
+     "name": "4位 miffy きらきら星空の めじるしガチャマスコット",
+     "first_seen": "2026-12-10",
+     "title": "miffy きらきら星空の めじるしガチャマスコット｜商品情報｜タカラトミーアーツ",
+     "facts": [
+      "■価格:300円(税込) ■発売時期:2026年11月（11月16日週発売）",
+      "「Rainy Day boris」の全5種。",
+      "筐体、ゲーム筐体で販売される商品は税込価格です。また、キャンディトイ商品は一部消費税8％の商品がございます。"
+     ],
+     "fetched_at": "2026-12-10"
+    },
+    {
+     "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906527",
+     "name": "5位 スター・ウォーズ グローグーいっぱいコレクション3",
+     "first_seen": "2026-12-10",
+     "title": "スター・ウォーズ グローグーいっぱいコレクション3｜商品情報｜タカラトミーアーツ",
+     "facts": [
+      "■価格:400円(税込) ■発売時期:2026年11月（11月30日週発売）",
+      "「グローグー（D）」の全4種。",
+      "筐体、ゲーム筐体で販売される商品は税込価格です。また、キャンディトイ商品は一部消費税8％の商品がございます。"
+     ],
+     "fetched_at": "2026-12-10"
+    },
+    {
+     "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905575",
+     "name": "9位 ポケモン 30周年 メタルチャームマスコット イーブイフレンズ",
+     "first_seen": "2026-12-10",
+     "title": "ポケモン 30周年 メタルチャームマスコット イーブイフレンズ｜商品情報｜タカラトミーアーツ",
+     "facts": [
+      "■価格:300円(税込) ■発売時期:2026年11月（11月16日週発売）",
+      "ニンフィアの全9種。",
+      "筐体、ゲーム筐体で販売される商品は税込価格です。また、キャンディトイ商品は一部消費税8％の商品がございます。"
+     ],
+     "fetched_at": "2026-12-10"
+    },
+    {
+     "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906626",
+     "name": "10位 プレイバック・ムービー リロ＆スティッチ",
+     "first_seen": "2026-12-10"
+    }
+   ]
+  },
+  "kenelephant": {
+   "ok": true,
+   "checked_at": "2026-12-10T11:32:43+09:00",
+   "items": [
+    {
+     "article": "https://kenelephant.co.jp/topics210325/",
+     "lines": [
+      "メインコンテンツへ移動",
+      "MENU",
+      "TOP",
+      "KENELE STAND",
+      "商品情報",
+      "ミニチュアコレクション",
+      "NEWSED",
+      "VINYL",
+      "中空工房",
+      "ケンエレブックス",
+      "ブランド",
+      "ミニチュアコレクション",
+      "NEWSED",
+      "VINYL",
+      "中空工房",
+      "ケンエレブックス",
+      "企業情報",
+      "経営理念",
+      "会社概要",
+      "アクセス",
+      "SNS",
+      "採用情報",
+      "中途採用",
+      "アルバイト",
+      "お問い合わせ",
+      "Twitter",
+      "Instagram",
+      "Facebook",
+      "YouTube",
+      "Weibo",
+      "MENU",
+      "TOP",
+      "お知らせ一覧",
+      "TOPICS",
+      "ミニチュア",
+      "【速報☆】ケンエレのカプセルトイ 12〜4月の新商品はこちら！",
+      "【速報☆】ケンエレのカプセルトイ 12〜4月の新商品はこちら！",
+      "投稿日",
+      "2026/11/24",
+      "カテゴリー",
+      "ミニチュア",
+      "カテゴリー",
+      "TOPICS",
+      "▼ケンエレファント 4月の新商品！",
+      "mojojojo おでかけマスコット",
+      "2027年4月頃発売予定",
+      "全6種",
+      "https://kenelestore.jp/products/gc0870c",
+      "パンどろぼう フィギュアコレクション 第7弾",
+      "2027年4月頃発売予定",
+      "全4種",
+      "https://kenelestore.jp/products/gc0847c",
+      "そねぽん フィギュアコレクション",
+      "2027年4月頃発売予定",
+      "全4種",
+      "https://kenelestore.jp/products/gc0867z",
+      "PEZ×サンリオキャラクターズ マスコット",
+      "2027年4月頃発売予定",
+      "全6種",
+      "https://kenelestore.jp/products/gc0872c",
+      "ハローキティ まんまるおかおポーチ",
+      "2027年4月頃発売予定",
+      "全6種",
+      "https://kenelestore.jp/products/gc0875c",
+      "LIP SLIPS -Body POP Friends- フィギュアマスコット",
+      "2027年4月頃発売予定",
+      "全6種",
+      "https://kenelestore.jp/products/gc0873z",
+      "maitoparta NEO FRIENDS アートピースコレクション",
+      "2027年4月頃発売予定",
+      "全5種",
+      "https://kenelestore.jp/products/gc0871z",
+      "横尾忠則 マイマーク",
+      "2027年5月頃発売予定",
+      "全6種",
+      "https://kenelestore.jp/products/gc0865c",
+      "ベロたん マスコットポーチ",
+      "2027年4月頃発売予定",
+      "全4種",
+      "https://kenelestore.jp/products/gc0868c",
+      "4月発売商品はKENELE STORE(ケンエレストア)にてご予約受付中です！",
+      "https://kenelestore.jp/collections/miniature_apr",
+      "▼ケンエレファント 3月の新商品！",
+      "クインテット グッズコレクション",
+      "2027年3月頃発売予定",
+      "全5種",
+      "https://kenelestore.jp/products/gc0850",
+      "中島ミドリ タイニーストレンジガールズ フィギュリーン",
+      "2027年3月頃発売予定",
+      "全5種",
+      "https://kenelestore.jp/products/gc0851z",
+      "円谷プロ怪獣 キーチェーン大全 其ﾉ壱",
+      "2027年3月頃発売予定",
+      "全4種",
+      "https://kenelestore.jp/products/gc0855",
+      "タイムトラベルシリーズ 手塚治虫キャラクターズ コインケース",
+      "2027年3月頃発売予定",
+      "全4種",
+      "https://kenelestore.jp/products/gc0845",
+      "野球少年 フィギュアマスコット",
+      "2027年3月頃発売予定",
+      "全5種",
+      "https://kenelestore.jp/products/gc0854z",
+      "福田利之 どうぶつたちのとなり",
+      "2027年3月頃発売予定",
+      "全5種",
+      "https://kenelestore.jp/products/gc0844z",
+      "ヒラツカニット フィギュアマスコット",
+      "2027年3月頃発売予定",
+      "全4種",
+      "https://kenelestore.jp/products/gc0859z",
+      "ぽっこし グッズコレクション 第2弾",
+      "2027年3月頃発売予定",
+      "全5種",
+      "https://kenelestore.jp/products/gc0846z",
+      "3月発売商品はKENELE STORE(ケンエレストア)にてご予約受付中です！",
+      "https://kenelestore.jp/collections/miniature_mar",
+      "▼ケンエレファント 2月の新商品！",
+      "うに ミニチュアコレクション",
+      "2027年2月頃発売予定",
+      "全5種",
+      "https://kenelestore.jp/products/gc0857z",
+      "そねぽん グッズコレクション",
+      "2027年2月頃発売予定",
+      "全5種",
+      "https://kenelestore.jp/products/gc0848z",
+      "MONKEY CRAB TINY REX フィギュアコレクション",
+      "2027年2月頃発売予定",
+      "全4種",
+      "https://kenelestore.jp/products/gc0856z",
+      "おいろっぷ フィギュアストラップ",
+      "2027年2月頃発売予定",
+      "全4種",
+      "https://kenelestore.jp/products/gc0853z",
+      "PEPOTARO フィギュアコレクション",
+      "2027年2月頃発売予定",
+      "全6種",
+      "https://kenelestore.jp/products/gc0852z",
+      "mojojojo Todd Friends pouch Vol.2",
+      "2027年2月頃発売予定",
+      "全4種",
+      "https://kenelestore.jp/products/gc0858c",
+      "boiboi プラネット ネンネ フィギュアマスコット",
+      "2027年2月頃発売予定",
+      "全5種",
+      "https://kenelestore.jp/products/gc0841z",
+      "サンリオキャラクターズ よいこのソフビマスコット",
+      "2027年2月頃発売予定",
+      "全4種",
+      "https://kenelestore.jp/products/gc0843",
+      "Victor グッズコレクション",
+      "2027年2月頃発売予定",
+      "全4種",
+      "https://kenelestore.jp/products/gc0842",
+      "デハラユキノリ JIZO- マスコットチャーム",
+      "2027年2月頃発売予定",
+      "全5種",
+      "https://kenelestore.jp/products/gc0849c",
+      "2月発売商品はKENELE STORE(ケンエレストア)にてご予約受付中です！",
+      "https://kenelestore.jp/collections/miniature_feb",
+      "▼ケンエレファント 1月の新商品！",
+      "パチもんのトモダチ！ よいこのソフビマスコット",
+      "2027年1月頃発売予定",
+      "全4種",
+      "https://kenelestore.jp/products/gc0830b",
+      "大地の子 ぬいぐるみマスコット",
+      "2027年1月頃発売予定",
+      "全6種",
+      "https://kenelestore.jp/products/gc0838b",
+      "Yuka Otsu グッドスリープ フィギュアコレクション",
+      "2027年1月頃発売予定",
+      "全4種",
+      "https://kenelestore.jp/products/gc0831z",
+      "DOLLSSAN KEBIN コレクション 第2弾",
+      "2027年1月頃発売予定",
+      "全6種",
+      "https://kenelestore.jp/products/gc0828z",
+      "伊藤潤二グッズ Vol.2",
+      "2027年1月頃発売予定",
+      "全5種",
+      "https://kenelestore.jp/products/gc0837c",
+      "beco+81 小顔矯正 フィギュアチャーム にゃんず Ver.",
+      "2027年1月頃発売予定",
+      "全5種",
+      "https://kenelestore.jp/products/gc0832c",
+      "ジュラシックナス ぬいミラー フィギュアコレクション",
+      "2027年1月頃発売予定",
+      "全5種",
+      "https://kenelestore.jp/products/gc0836c",
+      "baccan ORBY フィギュアコレクション",
+      "2027年1月頃発売予定",
+      "全6種",
+      "https://kenelestore.jp/products/gc0834z",
+      "快獣ブースカ よいこのソフビマスコット",
+      "2027年1月頃発売予定",
+      "全6種",
+      "https://kenelestore.jp/products/gc0835b",
+      "冷凍マンモス FROZEN MAMMOTH",
+      "2027年1月頃発売予定",
+      "全4種",
+      "https://kenelestore.jp/products/gc0833c",
+      "KENWOOD グッズコレクション",
+      "2027年1月頃発売予定",
+      "全4種",
+      "https://kenelestore.jp/products/gc0829c",
+      "1月発売商品はKENELE STORE(ケンエレストア)にてご予約受付中です！",
+      "https://kenelestore.jp/collections/miniature_january",
+      "▼ケンエレファント 12月の新商品！",
+      "mojojojo Pack Charm",
+      "2026年12月頃発売予定",
+      "全8種",
+      "https://kenelestore.jp/products/gc0792c",
+      "ルルニュイ マスコットチャーム",
+      "2026年12月頃発売予定",
+      "全4種",
+      "https://kenelestore.jp/products/gc0821z",
+      "「ハッチポッチステーション」 グッズコレクション",
+      "2026年12月頃発売予定",
+      "全5種",
+      "https://kenelestore.jp/products/gc0822c",
+      "umao MY GHOST BEAR チャームコレクション",
+      "2026年12月頃発売予定",
+      "全4種",
+      "https://kenelestore.jp/products/gc0813c",
+      "山崎若菜 THE DRAGON コンプリートエディション",
+      "2026年12月頃発売予定",
+      "全6種",
+      "https://kenelestore.jp/products/gc0814c",
+      "beco+81 アートエモーショナルコレクション 第2弾",
+      "2026年12月頃発売予定",
+      "全4種",
+      "https://kenelestore.jp/products/gc0811c",
+      "クッキードッグ マスコットチャーム",
+      "2026年12月頃発売予定",
+      "全5種",
+      "https://kenelestore.jp/products/gc0817z",
+      "タイムトラベルシリーズ 妖怪人間ベム",
+      "2026年12月頃発売予定",
+      "全5種",
+      "https://kenelestore.jp/products/gc0823c",
+      "公害巨人 フィギュアコレクション",
+      "2026年12月頃発売予定",
+      "全5種",
+      "https://kenelestore.jp/products/gc0812c",
+      "べろべろの神様 おまもりマスコット",
+      "2026年12月頃発売予定",
+      "全5種",
+      "https://kenelestore.jp/products/gc0816z",
+      "よなよなエール グッズコレクション",
+      "2026年12月頃発売予定",
+      "全5種",
+      "https://kenelestore.jp/products/gc0818c",
+      "バドワイザー ミニチュアマスコット",
+      "2026年12月頃発売予定",
+      "全5種",
+      "https://kenelestore.jp/products/gc0815c",
+      "12月発売商品はKENELE STORE(ケンエレストア)にてご予約受付中です！",
+      "https://kenelestore.jp/collections/miniature_december",
+      "※掲載の商品は開発中につき内容が変更となる可能性がございます",
+      "関連記事",
+      "ミニチュア",
+      "2024.02.01",
+      "横浜赤レンガ倉庫店 「ケンエレスタンド」オープン！",
+      "ミニチュア",
+      "2020.05.08",
+      "『上野ランド』営業再開のお知らせ",
+      "ミニチュア",
+      "2019.08.06",
+      "ワンフェス出展レポート 「ミニチュア」編",
+      "ミニチュア",
+      "2023.05.18",
+      "上野ランド 一時休業のお知らせ",
+      "ミニチュア",
+      "2021.01.23",
+      "人気の現代美術作家・加賀美健氏による初の絵本作品『くっつけてみよう』が刊行",
+      "ミニチュア",
+      "2020.09.18",
+      "「VINYLS Exhibition 」10月の展示情報！",
+      "企業情報",
+      "プライバシーポリシー",
+      "お問い合わせ",
+      "© Kenelephant Co., Ltd.",
+      "検索"
+     ],
+     "links": [
+      [
+       "https://kenelestore.jp/products/gc0870c",
+       "mojojojo おでかけマスコット\n2027年4月頃発売予定"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0870c",
+       "https://kenelestore.jp/products/gc0870c"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0847c",
+       "パンどろぼう フィギュアコレクション 第7弾\n2027年4月頃発売予定"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0847c",
+       "https://kenelestore.jp/products/gc0847c"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0867z",
+       "そねぽん フィギュアコレクション\n2027年4月頃発売予定"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0867z",
+       "https://kenelestore.jp/products/gc0867z"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0872c",
+       "PEZ×サンリオキャラクターズ マスコット 2027年4月頃発売予定"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0872c",
+       "https://kenelestore.jp/products/gc0872c"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0875c",
+       "ハローキティ まんまるおかおポーチ 2027年4月頃発売予定"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0875c",
+       "https://kenelestore.jp/products/gc0875c"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0873z",
+       ""
+      ],
+      [
+       "https://kenelestore.jp/products/gc0873z",
+       "https://kenelestore.jp/products/gc0873z"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0871z",
+       "maitoparta NEO FRIENDS アートピースコレクション\n2027年4月頃発売予定"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0871z",
+       "https://kenelestore.jp/products/gc0871z"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0865c",
+       "横尾忠則 マイマーク\n2027年5月頃発売予定"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0865c",
+       "https://kenelestore.jp/products/gc0865c"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0868c",
+       "ベロたん マスコットポーチ\n2027年4月頃発売予定"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0868c",
+       "https://kenelestore.jp/products/gc0868c"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0850",
+       "クインテット グッズコレクション"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0850",
+       "https://kenelestore.jp/products/gc0850"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0851z",
+       "中島ミドリ タイニーストレンジガールズ フィギュリーン"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0851z",
+       "https://kenelestore.jp/products/gc0851z"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0855",
+       "円谷プロ怪獣 キーチェーン大全 其ﾉ壱"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0855",
+       "https://kenelestore.jp/products/gc0855"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0845",
+       "タイムトラベルシリーズ 手塚治虫キャラクターズ コインケース"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0845",
+       "https://kenelestore.jp/products/gc0845"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0854z",
+       "野球少年 フィギュアマスコット"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0854z",
+       "https://kenelestore.jp/products/gc0854z"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0844z",
+       "福田利之 どうぶつたちのとなり"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0844z",
+       "https://kenelestore.jp/products/gc0844z"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0859z",
+       "ヒラツカニット フィギュアマスコット"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0859z",
+       "https://kenelestore.jp/products/gc0859z"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0846z",
+       "ぽっこし グッズコレクション 第2弾"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0846z",
+       "https://kenelestore.jp/products/gc0846z"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0857z",
+       "うに ミニチュアコレクション"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0857z",
+       "https://kenelestore.jp/products/gc0857z"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0848z",
+       "そねぽん グッズコレクション"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0848z",
+       "https://kenelestore.jp/products/gc0848z"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0856z",
+       "MONKEY CRAB TINY REX フィギュアコレクション"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0856z",
+       "https://kenelestore.jp/products/gc0856z"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0853z",
+       "おいろっぷ フィギュアストラップ"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0853z",
+       "https://kenelestore.jp/products/gc0853z"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0852z",
+       "PEPOTARO フィギュアコレクション"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0852z",
+       "https://kenelestore.jp/products/gc0852z"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0858c",
+       "https://kenelestore.jp/products/gc0858c"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0841z",
+       "boiboi プラネット ネンネ フィギュアマスコット"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0841z",
+       "https://kenelestore.jp/products/gc0841z"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0843",
+       "サンリオキャラクターズ よいこのソフビマスコット"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0843",
+       "https://kenelestore.jp/products/gc0843"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0842",
+       "Victor グッズコレクション"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0842",
+       "https://kenelestore.jp/products/gc0842"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0849c",
+       "デハラユキノリ JIZO- マスコットチャーム"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0849c",
+       "https://kenelestore.jp/products/gc0849c"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0830b",
+       "パチもんのトモダチ！ よいこのソフビマスコット"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0830b",
+       "https://kenelestore.jp/products/gc0830b"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0838b",
+       "大地の子 ぬいぐるみマスコット"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0838b",
+       "https://kenelestore.jp/products/gc0838b"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0831z",
+       "Yuka Otsu グッドスリープ フィギュアコレクション"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0831z",
+       "https://kenelestore.jp/products/gc0831z"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0828z",
+       "DOLLSSAN KEBIN コレクション 第2弾"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0828z",
+       "https://kenelestore.jp/products/gc0828z"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0837c",
+       "伊藤潤二グッズ Vol.2"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0837c",
+       "https://kenelestore.jp/products/gc0837c"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0832c",
+       "beco+81 小顔矯正 フィギュアチャーム にゃんず Ver."
+      ],
+      [
+       "https://kenelestore.jp/products/gc0832c",
+       "https://kenelestore.jp/products/gc0832c"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0836c",
+       "ジュラシックナス ぬいミラー フィギュアコレクション"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0836c",
+       "https://kenelestore.jp/products/gc0836c"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0834z",
+       "baccan ORBY フィギュアコレクション"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0834z",
+       "https://kenelestore.jp/products/gc0834z"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0835b",
+       "快獣ブースカ よいこのソフビマスコット"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0835b",
+       "https://kenelestore.jp/products/gc0835b"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0833c",
+       "冷凍マンモス FROZEN MAMMOTH"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0833c",
+       "https://kenelestore.jp/products/gc0833c"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0829c",
+       "KENWOOD グッズコレクション"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0829c",
+       "https://kenelestore.jp/products/gc0829c"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0792c",
+       "mojojojo Pack Charm\n2026年12月頃発売予定"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0792c",
+       "https://kenelestore.jp/products/gc0792c"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0821z",
+       "ルルニュイ マスコットチャーム 2026年12月頃発売予定"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0821z",
+       "https://kenelestore.jp/products/gc0821z"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0822c",
+       "「ハッチポッチステーション」 グッズコレクション 2026年12月頃発売予定"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0822c",
+       "https://kenelestore.jp/products/gc0822c"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0813c",
+       "umao MY GHOST BEAR チャームコレクション 2026年12月頃発売予定"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0813c",
+       "https://kenelestore.jp/products/gc0813c"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0814c",
+       "山崎若菜 THE DRAGON コンプリートエディション 2026年12月頃発売予定"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0814c",
+       "https://kenelestore.jp/products/gc0814c"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0811c",
+       "beco+81 アートエモーショナルコレクション 第2弾 2026年12月頃発売予定"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0811c",
+       "https://kenelestore.jp/products/gc0811c"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0817z",
+       "クッキードッグ マスコットチャーム 2026年12月頃発売予定"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0817z",
+       "https://kenelestore.jp/products/gc0817z"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0823c",
+       "タイムトラベルシリーズ 妖怪人間ベム 2026年12月頃発売予定"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0823c",
+       "https://kenelestore.jp/products/gc0823c"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0812c",
+       "公害巨人 フィギュアコレクション 2026年12月頃発売予定"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0812c",
+       "https://kenelestore.jp/products/gc0812c"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0816z",
+       "べろべろの神様 おまもりマスコット 2026年12月頃発売予定"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0816z",
+       "https://kenelestore.jp/products/gc0816z"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0818c",
+       "よなよなエール グッズコレクション 2026年12月頃発売予定"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0818c",
+       "https://kenelestore.jp/products/gc0818c"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0815c",
+       "バドワイザー ミニチュアマスコット 2026年12月頃発売予定"
+      ],
+      [
+       "https://kenelestore.jp/products/gc0815c",
+       "https://kenelestore.jp/products/gc0815c"
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}
