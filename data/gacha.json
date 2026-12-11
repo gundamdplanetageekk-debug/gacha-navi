@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T16:32:45+09:00",
+  "updated_at": "2026-12-12T07:27:17+09:00",
   "count": 50,
   "items": [
     {
@@ -904,7 +904,14 @@
       ],
       "search_keyword": "おさんぽカエル Fit お天気チェック 全7種",
       "source_url": "https://kitan.jp/products/osanpokaeru_fitotenki/",
-      "official_url": "https://kitan.jp/products/osanpokaeru_fitotenki/"
+      "official_url": "https://kitan.jp/products/osanpokaeru_fitotenki/",
+      "market": {
+        "yahoo_min_price": 3500,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyou/g26125is01t.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/yuyou_g26125is01t"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/yuyou_g26125is01t"
     },
     {
       "id": "kenele-hatchpotch",
@@ -1231,12 +1238,12 @@
       "source_url": "https://www.inside-games.jp/release/prtimes/20260624/293080.html",
       "official_url": "https://kenelestore.jp/products/gc0785c",
       "market": {
-        "yahoo_min_price": 1980,
-        "yahoo_count": 2,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4582783902581.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783902581"
+        "yahoo_min_price": 2000,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/kidsroom/g73913.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/kidsroom_g73913"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783902581"
+      "image": "https://item-shopping.c.yimg.jp/i/j/kidsroom_g73913"
     },
     {
       "id": "kitan-fukura-fukuro-flocky",
