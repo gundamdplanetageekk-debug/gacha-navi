@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T07:35:54+09:00",
+  "updated_at": "2026-12-11T16:32:45+09:00",
   "count": 50,
   "items": [
     {
@@ -520,7 +520,7 @@
       "release": "2026-12",
       "release_label": "2026年12月",
       "price": null,
-      "kinds": null,
+      "kinds": 5,
       "lineup": [],
       "description": "インパクト抜群の造形で話題を呼びそうなフィギュアコレクション。",
       "tags": [
@@ -528,7 +528,7 @@
         "フィギュア",
         "怪獣"
       ],
-      "search_keyword": "公害巨人 フィギュアコレクション",
+      "search_keyword": "公害巨人 フィギュアコレクション 全5種",
       "source_url": "https://bestcalendar.jp/press/148674",
       "market": {
         "yahoo_min_price": 2100,
@@ -638,7 +638,14 @@
         "企業コラボ"
       ],
       "search_keyword": "バドワイザー ミニチュアマスコット ガチャ",
-      "source_url": "https://bestcalendar.jp/press/148674"
+      "source_url": "https://bestcalendar.jp/press/148674",
+      "market": {
+        "yahoo_min_price": 2300,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3812kena6.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812kena6"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812kena6"
     },
     {
       "id": "kenele-youkai-ningen-bem",
@@ -648,7 +655,7 @@
       "release": "2026-12",
       "release_label": "2026年12月",
       "price": null,
-      "kinds": null,
+      "kinds": 5,
       "lineup": [
         "ベム",
         "ベラ",
@@ -660,7 +667,7 @@
         "昭和レトロ",
         "アニメ"
       ],
-      "search_keyword": "タイムトラベルシリーズ 妖怪人間ベム",
+      "search_keyword": "タイムトラベルシリーズ 妖怪人間ベム 全5種",
       "source_url": "https://bestcalendar.jp/press/148674"
     },
     {
@@ -750,7 +757,7 @@
       "release": "2026-12",
       "release_label": "2026年12月",
       "price": null,
-      "kinds": null,
+      "kinds": 5,
       "lineup": [],
       "description": "原作カラーに加え、ラメ・蓄光仕様も展開予定のマスコットチャーム。",
       "tags": [
@@ -758,7 +765,7 @@
         "チャーム",
         "蓄光"
       ],
-      "search_keyword": "クッキードッグ マスコットチャーム",
+      "search_keyword": "クッキードッグ マスコットチャーム 全5種",
       "source_url": "https://bestcalendar.jp/press/148674",
       "market": {
         "yahoo_min_price": 2300,
@@ -814,7 +821,7 @@
       "release": "2026-12",
       "release_label": "2026年12月",
       "price": null,
-      "kinds": null,
+      "kinds": 5,
       "lineup": [],
       "description": "ちょっとシュールな“べろべろの神様”がおまもり型マスコットに。",
       "tags": [
@@ -822,7 +829,7 @@
         "シュール",
         "マスコット"
       ],
-      "search_keyword": "べろべろの神様 おまもりマスコット",
+      "search_keyword": "べろべろの神様 おまもりマスコット 全5種",
       "source_url": "https://bestcalendar.jp/press/148674"
     },
     {
@@ -907,7 +914,7 @@
       "release": "2026-12",
       "release_label": "2026年12月",
       "price": null,
-      "kinds": null,
+      "kinds": 5,
       "lineup": [],
       "description": "懐かしのNHK教育番組『ハッチポッチステーション』のグッズがカプセルトイに。",
       "tags": [
@@ -915,7 +922,7 @@
         "レトロ",
         "NHK"
       ],
-      "search_keyword": "ハッチポッチステーション グッズコレクション",
+      "search_keyword": "ハッチポッチステーション グッズコレクション 全5種",
       "source_url": "https://bestcalendar.jp/press/148674"
     },
     {
@@ -926,7 +933,7 @@
       "release": "2026-12",
       "release_label": "2026年12月",
       "price": null,
-      "kinds": null,
+      "kinds": 4,
       "lineup": [],
       "description": "人気作家beco+81の作品を立体化したアートコレクションの第2弾。",
       "tags": [
@@ -934,11 +941,11 @@
         "アート",
         "作家コラボ"
       ],
-      "search_keyword": "beco+81 アートエモーショナル コレクション 第2弾",
+      "search_keyword": "beco+81 アートエモーショナル コレクション 第2弾 全4種",
       "source_url": "https://bestcalendar.jp/press/148674",
       "market": {
         "yahoo_min_price": 1600,
-        "yahoo_count": 2,
+        "yahoo_count": 1,
         "yahoo_url": "https://store.shopping.yahoo.co.jp/amyu-mustore/c2612087.html",
         "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612087"
       },
