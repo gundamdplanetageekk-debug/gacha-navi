@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T07:27:17+09:00",
+  "updated_at": "2026-12-13T07:30:24+09:00",
   "count": 50,
   "items": [
     {
@@ -930,7 +930,14 @@
         "NHK"
       ],
       "search_keyword": "ハッチポッチステーション グッズコレクション 全5種",
-      "source_url": "https://bestcalendar.jp/press/148674"
+      "source_url": "https://bestcalendar.jp/press/148674",
+      "market": {
+        "yahoo_min_price": 1800,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3812kena3.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812kena3"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812kena3"
     },
     {
       "id": "kenele-beco81-2",
