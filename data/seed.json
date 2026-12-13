@@ -170,7 +170,7 @@
     "release": "2026-12",
     "release_label": "2026年12月",
     "price": null,
-    "kinds": null,
+    "kinds": 5,
     "lineup": [],
     "description": "米国ビールブランド「バドワイザー」の世界観をミニチュアマスコットで再現した企業コラボ。",
     "tags": [
@@ -178,7 +178,7 @@
       "ビール",
       "企業コラボ"
     ],
-    "search_keyword": "バドワイザー ミニチュアマスコット ガチャ",
+    "search_keyword": "バドワイザー ミニチュアマスコット 全5種",
     "source_url": "https://bestcalendar.jp/press/148674"
   },
   {
@@ -1020,5 +1020,192 @@
     "search_keyword": "おさんぽカエル Fit お天気チェック 全7種",
     "source_url": "https://kitan.jp/products/osanpokaeru_fitotenki/",
     "official_url": "https://kitan.jp/products/osanpokaeru_fitotenki/"
+  },
+  {
+    "id": "kitan-komatsuzaki-iruka",
+    "name": "小松崎茂 イルカがせめてきたぞっ コレクションアソート",
+    "maker": "キタンクラブ",
+    "genre": "アート・クリエイター",
+    "release": "2026-12",
+    "release_label": "2026年12月中旬",
+    "price": 400,
+    "kinds": 4,
+    "lineup": [
+      "フィギュア（組み立て式）",
+      "アクリルキーホルダー（A）",
+      "アクリルキーホルダー（B）",
+      "缶バッヂ"
+    ],
+    "description": "画家・小松崎茂の「イルカがせめてきたぞっ」を題材に、組み立て式フィギュアやアクリルキーホルダー、缶バッヂを詰め合わせたシリーズ。",
+    "tags": [
+      "小松崎茂",
+      "イルカ",
+      "レトロ",
+      "作家もの"
+    ],
+    "search_keyword": "小松崎茂 イルカがせめてきたぞっ コレクション 全4種",
+    "source_url": "https://kitan.jp/products/komatsuzaki_iruka/",
+    "official_url": "https://kitan.jp/products/komatsuzaki_iruka/"
+  },
+  {
+    "id": "kitan-cats-and-goldfish-2",
+    "name": "猫と金魚 ～其の二～",
+    "maker": "キタンクラブ",
+    "genre": "動物",
+    "release": "2026-12",
+    "release_label": "2026年12月中旬",
+    "price": 500,
+    "kinds": 4,
+    "lineup": [
+      "茶トラと金魚（白に赤）",
+      "黒猫と金魚（赤）",
+      "ぶち猫と金魚（赤に白）",
+      "サバトラ白猫と金魚（キャリコ）"
+    ],
+    "description": "猫と金魚の組み合わせを楽しむシリーズの第2弾。毛柄の違う4匹の猫に、それぞれ色の異なる金魚が組み合わされている。",
+    "tags": [
+      "猫",
+      "金魚",
+      "フィギュア"
+    ],
+    "search_keyword": "猫と金魚 其の二 全4種",
+    "source_url": "https://kitan.jp/products/cats_and_goldfish2/",
+    "official_url": "https://kitan.jp/products/cats_and_goldfish2/"
+  },
+  {
+    "id": "tarts-carebears-illit",
+    "name": "Care Bears™ × ILLIT フィギュアマスコット",
+    "maker": "タカラトミーアーツ",
+    "genre": "企業・作品コラボ",
+    "release": "2026-12",
+    "release_label": "2026年12月第2週（12月7日週）",
+    "price": 500,
+    "kinds": 5,
+    "lineup": [],
+    "description": "「ケアベア」とガールグループILLITのコラボによるフィギュアマスコット。メンバーにちなんだバージョンのケアベアを集められる。",
+    "tags": [
+      "ケアベア",
+      "ILLIT",
+      "コラボ",
+      "マスコット"
+    ],
+    "search_keyword": "Care Bears ILLIT フィギュアマスコット 全5種",
+    "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908521",
+    "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908521"
+  },
+  {
+    "id": "tarts-pokemon-yummy-miyabi",
+    "name": "ポケモン Yummy! スイーツマスコット ～みやびなおかし～",
+    "maker": "タカラトミーアーツ",
+    "genre": "人気キャラ",
+    "release": "2026-12",
+    "release_label": "2026年12月第2週（12月7日週）",
+    "price": 400,
+    "kinds": 4,
+    "lineup": [],
+    "description": "ポケモンとお菓子を組み合わせた「Yummy! スイーツマスコット」の和菓子風テーマ。ポケモンとお菓子の色合わせも見どころ。",
+    "tags": [
+      "ポケモン",
+      "スイーツ",
+      "マスコット"
+    ],
+    "search_keyword": "ポケモン Yummy スイーツマスコット みやびなおかし 全4種",
+    "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901201",
+    "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901201"
+  },
+  {
+    "id": "tarts-et-meibamen",
+    "name": "E.T. 名場面コレクション -ボクたちの大好きなE.T.-",
+    "maker": "タカラトミーアーツ",
+    "genre": "企業・作品コラボ",
+    "release": "2026-12",
+    "release_label": "2026年12月第2週（12月7日週）",
+    "price": 400,
+    "kinds": 5,
+    "lineup": [],
+    "description": "映画『E.T.』の場面をモチーフにしたコレクション。叫ぶE.T.など、作品を思い出す姿を手元に並べられる。",
+    "tags": [
+      "E.T.",
+      "映画",
+      "フィギュア"
+    ],
+    "search_keyword": "E.T. 名場面コレクション 全5種",
+    "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y913075",
+    "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y913075"
+  },
+  {
+    "id": "bandai-disney-bonbondrop-charm",
+    "name": "ディズニーキャラクター ボンボンドロップミニチュアチャーム",
+    "maker": "バンダイ",
+    "genre": "企業・作品コラボ",
+    "release": "2026-12",
+    "release_label": "2026年12月第4週",
+    "price": 400,
+    "kinds": 5,
+    "lineup": [
+      "ズートピア",
+      "ベイマックス",
+      "モンスターズ・インク",
+      "スティッチ＆エンジェル",
+      "くまのプーさん"
+    ],
+    "description": "ぷっくりつやつやの「ボンボンドロップシール」風の見た目を、ディズニー作品の絵柄でミニチュアチャームにしたもの。",
+    "tags": [
+      "ディズニー",
+      "ボンボンドロップ",
+      "チャーム"
+    ],
+    "search_keyword": "ディズニー ボンボンドロップミニチュアチャーム 全5種",
+    "source_url": "https://www.inside-games.jp/article/2026/12/01/191897.html"
+  },
+  {
+    "id": "bandai-capchara-pandorobou-2",
+    "name": "カプキャラ パンどろぼう2",
+    "maker": "バンダイ",
+    "genre": "人気キャラ",
+    "release": "2026-12",
+    "release_label": "2026年12月第4週",
+    "price": 500,
+    "kinds": 4,
+    "lineup": [
+      "パンどろぼう（サササッ）",
+      "パンどろぼう（ぶどうパン）",
+      "パンどろぼう（のぞいてみるか）",
+      "おにぎりぼうや"
+    ],
+    "description": "人気絵本『パンどろぼう』のキャラクターを集めるカプキャラの第2弾。おなじみの場面を思わせるポーズやおにぎりぼうやがそろう。",
+    "tags": [
+      "パンどろぼう",
+      "絵本",
+      "フィギュア"
+    ],
+    "search_keyword": "カプキャラ パンどろぼう2 全4種",
+    "source_url": "https://www.inside-games.jp/article/2026/12/02/191948.html"
+  },
+  {
+    "id": "sota-eldenring-magnet",
+    "name": "ELDEN RING マグネットマスコット",
+    "maker": "STUDIO SO-TA",
+    "genre": "企業・作品コラボ",
+    "release": "2026-12",
+    "release_label": "2026年12月",
+    "price": 500,
+    "kinds": 6,
+    "lineup": [
+      "マレニアの翼兜",
+      "ラダーンの赤髪兜",
+      "戦鬼の兜",
+      "魔女の輝石頭",
+      "しろがねの覆面",
+      "霊馬トレント"
+    ],
+    "description": "アクションRPG『ELDEN RING』の印象的な兜や霊馬トレントをマグネットにしたシリーズ。冷蔵庫やホワイトボードに飾れる。",
+    "tags": [
+      "ELDEN RING",
+      "ゲーム",
+      "マグネット"
+    ],
+    "search_keyword": "ELDEN RING マグネットマスコット 全6種",
+    "source_url": "https://www.toy-people.com/jp/?p=112482"
   }
 ]
