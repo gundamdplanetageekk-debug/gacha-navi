@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T10:34:56+09:00",
+  "updated_at": "2026-12-15T07:33:17+09:00",
   "count": 131,
   "items": [
     {
@@ -1274,10 +1274,10 @@
       "auto": true,
       "first_seen": "2026-11-30",
       "market": {
-        "yahoo_min_price": 1200,
+        "yahoo_min_price": 5980,
         "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/amyu-mustore/c2612146.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612146"
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612141313.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612141313"
       }
     },
     {
@@ -1422,7 +1422,14 @@
         "作家もの"
       ],
       "search_keyword": "山崎若菜 THE DRAGON コンプリートエディション 全6種",
-      "source_url": "https://kenelephant.co.jp/topics210325/"
+      "source_url": "https://kenelephant.co.jp/topics210325/",
+      "market": {
+        "yahoo_min_price": 7180,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/digitamin/yt191216.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/digitamin_yt191216"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/digitamin_yt191216"
     },
     {
       "id": "kitan-komatsuzaki-iruka",
@@ -1548,7 +1555,14 @@
         "チャーム"
       ],
       "search_keyword": "ルルニュイ マスコットチャーム 全4種",
-      "source_url": "https://kenelephant.co.jp/topics210325/"
+      "source_url": "https://kenelephant.co.jp/topics210325/",
+      "market": {
+        "yahoo_min_price": 1800,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3812kena1.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812kena1"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812kena1"
     },
     {
       "id": "furyu-cecilmcbee-tshirt",
@@ -3063,7 +3077,7 @@
       "source_url": "https://www.toy-people.com/jp/?p=111045",
       "market": {
         "yahoo_min_price": 3499,
-        "yahoo_count": 2,
+        "yahoo_count": 1,
         "yahoo_url": "https://store.shopping.yahoo.co.jp/toys-cramps/kisekoimiagetester.html",
         "image": "https://item-shopping.c.yimg.jp/i/j/toys-cramps_kisekoimiagetester"
       },
