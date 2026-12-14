@@ -1,7 +1,183 @@
 {
-  "updated_at": "2026-12-14T07:52:19+09:00",
-  "count": 58,
+  "updated_at": "2026-12-14T10:07:07+09:00",
+  "count": 95,
   "items": [
+    {
+      "id": "kenele-yakyushonen-figure",
+      "name": "野球少年 フィギュアマスコット",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2027-03",
+      "release_label": "2027年3月",
+      "price": null,
+      "kinds": 5,
+      "lineup": [],
+      "description": "野球少年を題材にしたフィギュアマスコット。",
+      "tags": [
+        "野球",
+        "フィギュア"
+      ],
+      "search_keyword": "野球少年 フィギュアマスコット 全5種",
+      "source_url": "https://kenelephant.co.jp/topics210325/"
+    },
+    {
+      "id": "kenele-fukuda-toshiyuki-animals",
+      "name": "福田利之 どうぶつたちのとなり",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2027-03",
+      "release_label": "2027年3月",
+      "price": null,
+      "kinds": 5,
+      "lineup": [],
+      "description": "福田利之の描く動物たちを題材にしたシリーズ。",
+      "tags": [
+        "福田利之",
+        "動物",
+        "作家もの"
+      ],
+      "search_keyword": "福田利之 どうぶつたちのとなり 全5種",
+      "source_url": "https://kenelephant.co.jp/topics210325/",
+      "market": {
+        "yahoo_min_price": 2300,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3903ken6.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3903ken6"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3903ken6"
+    },
+    {
+      "id": "kenele-tsuburaya-kaiju-keychain-1",
+      "name": "円谷プロ怪獣 キーチェーン大全 其ﾉ壱",
+      "maker": "ケンエレファント",
+      "genre": "人気キャラ",
+      "release": "2027-03",
+      "release_label": "2027年3月",
+      "price": null,
+      "kinds": 4,
+      "lineup": [],
+      "description": "円谷プロの怪獣をキーチェーンにしたシリーズの第1弾。",
+      "tags": [
+        "円谷プロ",
+        "怪獣",
+        "キーチェーン"
+      ],
+      "search_keyword": "円谷プロ怪獣 キーチェーン大全 其ﾉ壱 全4種",
+      "source_url": "https://kenelephant.co.jp/topics210325/"
+    },
+    {
+      "id": "kenele-nakajima-midori-strange-girls",
+      "name": "中島ミドリ タイニーストレンジガールズ フィギュリーン",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2027-03",
+      "release_label": "2027年3月",
+      "price": null,
+      "kinds": 5,
+      "lineup": [],
+      "description": "中島ミドリの「タイニーストレンジガールズ」のフィギュリーン。",
+      "tags": [
+        "中島ミドリ",
+        "作家もの",
+        "フィギュア"
+      ],
+      "search_keyword": "中島ミドリ タイニーストレンジガールズ フィギュリーン 全5種",
+      "source_url": "https://kenelephant.co.jp/topics210325/",
+      "market": {
+        "yahoo_min_price": 2400,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyou/g270379s01t.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/yuyou_g270379s01t"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/yuyou_g270379s01t"
+    },
+    {
+      "id": "kenele-hiratsuka-knit-figure",
+      "name": "ヒラツカニット フィギュアマスコット",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2027-03",
+      "release_label": "2027年3月",
+      "price": null,
+      "kinds": 4,
+      "lineup": [],
+      "description": "「ヒラツカニット」のフィギュアマスコット。",
+      "tags": [
+        "ヒラツカニット",
+        "フィギュア"
+      ],
+      "search_keyword": "ヒラツカニット フィギュアマスコット 全4種",
+      "source_url": "https://kenelephant.co.jp/topics210325/"
+    },
+    {
+      "id": "kenele-tezuka-coincase",
+      "name": "タイムトラベルシリーズ 手塚治虫キャラクターズ コインケース",
+      "maker": "ケンエレファント",
+      "genre": "企業・作品コラボ",
+      "release": "2027-03",
+      "release_label": "2027年3月",
+      "price": null,
+      "kinds": 4,
+      "lineup": [],
+      "description": "手塚治虫作品のキャラクターをデザインしたコインケース。",
+      "tags": [
+        "手塚治虫",
+        "コインケース",
+        "レトロ"
+      ],
+      "search_keyword": "タイムトラベルシリーズ 手塚治虫キャラクターズ コインケース 全4種",
+      "source_url": "https://kenelephant.co.jp/topics210325/",
+      "market": {
+        "yahoo_min_price": 1500,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyou/g270376s01t.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/yuyou_g270376s01t"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/yuyou_g270376s01t"
+    },
+    {
+      "id": "kenele-quintet-goods",
+      "name": "クインテット グッズコレクション",
+      "maker": "ケンエレファント",
+      "genre": "企業・作品コラボ",
+      "release": "2027-03",
+      "release_label": "2027年3月",
+      "price": null,
+      "kinds": 5,
+      "lineup": [],
+      "description": "「クインテット」のグッズコレクション。",
+      "tags": [
+        "クインテット",
+        "グッズ"
+      ],
+      "search_keyword": "クインテット グッズコレクション 全5種",
+      "source_url": "https://kenelephant.co.jp/topics210325/",
+      "market": {
+        "yahoo_min_price": 2300,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3903ken2.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3903ken2"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3903ken2"
+    },
+    {
+      "id": "kenele-pokkoshi-goods-2",
+      "name": "ぽっこし グッズコレクション 第2弾",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2027-03",
+      "release_label": "2027年3月",
+      "price": null,
+      "kinds": 5,
+      "lineup": [],
+      "description": "「ぽっこし」のグッズコレクション第2弾。",
+      "tags": [
+        "ぽっこし",
+        "グッズ"
+      ],
+      "search_keyword": "ぽっこし グッズコレクション 第2弾 全5種",
+      "source_url": "https://kenelephant.co.jp/topics210325/"
+    },
     {
       "id": "bandai-shiromofu-neko",
       "name": "木彫り作家しろもふさんの猫の日常",
@@ -28,6 +204,25 @@
       "source_url": "https://www.toy-people.com/jp/?p=116068"
     },
     {
+      "id": "kenele-dehara-jizo",
+      "name": "デハラユキノリ JIZO- マスコットチャーム",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2027-02",
+      "release_label": "2027年2月",
+      "price": null,
+      "kinds": 5,
+      "lineup": [],
+      "description": "造形作家デハラユキノリの「JIZO-」を題材にしたマスコットチャーム。",
+      "tags": [
+        "デハラユキノリ",
+        "地蔵",
+        "作家もの"
+      ],
+      "search_keyword": "デハラユキノリ JIZO- マスコットチャーム 全5種",
+      "source_url": "https://kenelephant.co.jp/topics210325/"
+    },
+    {
       "id": "kenele-sanrio-yoiko-sofubi",
       "name": "サンリオキャラクターズ よいこのソフビマスコット",
       "maker": "ケンエレファント",
@@ -51,6 +246,43 @@
       "search_keyword": "サンリオキャラクターズ よいこのソフビマスコット 全4種",
       "source_url": "https://kenelephant.co.jp/topics210325/",
       "official_url": "https://kenelestore.jp/products/gc0843"
+    },
+    {
+      "id": "kenele-sonepon-goods",
+      "name": "そねぽん グッズコレクション",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2027-02",
+      "release_label": "2027年2月",
+      "price": null,
+      "kinds": 5,
+      "lineup": [],
+      "description": "「そねぽん」のイラストを使ったグッズコレクション。",
+      "tags": [
+        "そねぽん",
+        "作家もの",
+        "グッズ"
+      ],
+      "search_keyword": "そねぽん グッズコレクション 全5種",
+      "source_url": "https://kenelephant.co.jp/topics210325/"
+    },
+    {
+      "id": "kenele-oiroppu-strap",
+      "name": "おいろっぷ フィギュアストラップ",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2027-02",
+      "release_label": "2027年2月",
+      "price": null,
+      "kinds": 4,
+      "lineup": [],
+      "description": "「おいろっぷ」のフィギュアストラップ。",
+      "tags": [
+        "おいろっぷ",
+        "ストラップ"
+      ],
+      "search_keyword": "おいろっぷ フィギュアストラップ 全4種",
+      "source_url": "https://kenelephant.co.jp/topics210325/"
     },
     {
       "id": "kenele-uni-miniature",
@@ -86,6 +318,57 @@
       "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3902kena1"
     },
     {
+      "id": "kenele-mojojojo-todd-pouch-2",
+      "name": "mojojojo Todd Friends pouch Vol.2",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2027-02",
+      "release_label": "2027年2月",
+      "price": null,
+      "kinds": 4,
+      "lineup": [],
+      "description": "mojojojoの「Todd Friends」をデザインしたポーチの第2弾。",
+      "tags": [
+        "mojojojo",
+        "ポーチ",
+        "作家もの"
+      ],
+      "search_keyword": "mojojojo Todd Friends pouch Vol.2 全4種",
+      "source_url": "https://kenelephant.co.jp/topics210325/",
+      "market": {
+        "yahoo_min_price": 1800,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3902kena5.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3902kena5"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3902kena5"
+    },
+    {
+      "id": "kenele-boiboi-nenne",
+      "name": "boiboi プラネット ネンネ フィギュアマスコット",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2027-02",
+      "release_label": "2027年2月",
+      "price": null,
+      "kinds": 5,
+      "lineup": [],
+      "description": "「boiboi プラネット」のねんねする姿のフィギュアマスコット。",
+      "tags": [
+        "boiboi",
+        "フィギュア"
+      ],
+      "search_keyword": "boiboi プラネット ネンネ フィギュアマスコット 全5種",
+      "source_url": "https://kenelephant.co.jp/topics210325/",
+      "market": {
+        "yahoo_min_price": 2300,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3902kena7.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3902kena7"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3902kena7"
+    },
+    {
       "id": "kenele-victor-goods",
       "name": "Victor グッズコレクション",
       "maker": "ケンエレファント",
@@ -112,6 +395,50 @@
       "official_url": "https://kenelestore.jp/products/gc0842"
     },
     {
+      "id": "kenele-pepotaro-figure",
+      "name": "PEPOTARO フィギュアコレクション",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2027-02",
+      "release_label": "2027年2月",
+      "price": null,
+      "kinds": 6,
+      "lineup": [],
+      "description": "「PEPOTARO」のフィギュアコレクション。",
+      "tags": [
+        "PEPOTARO",
+        "フィギュア"
+      ],
+      "search_keyword": "PEPOTARO フィギュアコレクション 全6種",
+      "source_url": "https://kenelephant.co.jp/topics210325/",
+      "market": {
+        "yahoo_min_price": 2800,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3902kena3.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3902kena3"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3902kena3"
+    },
+    {
+      "id": "kenele-monkeycrab-tinyrex",
+      "name": "MONKEY CRAB TINY REX フィギュアコレクション",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2027-02",
+      "release_label": "2027年2月",
+      "price": null,
+      "kinds": 4,
+      "lineup": [],
+      "description": "MONKEY CRABの「TINY REX」のフィギュアコレクション。",
+      "tags": [
+        "MONKEY CRAB",
+        "恐竜",
+        "フィギュア"
+      ],
+      "search_keyword": "MONKEY CRAB TINY REX フィギュアコレクション 全4種",
+      "source_url": "https://kenelephant.co.jp/topics210325/"
+    },
+    {
       "id": "tarts-katazun-dgrayman",
       "name": "肩ズンFig. D.Gray-man",
       "maker": "タカラトミーアーツ",
@@ -133,6 +460,43 @@
       ],
       "search_keyword": "肩ズンFig. D.Gray-man 全3種",
       "source_url": "https://www.toy-people.com/jp/?p=114805"
+    },
+    {
+      "id": "kenele-booska-sofubi",
+      "name": "快獣ブースカ よいこのソフビマスコット",
+      "maker": "ケンエレファント",
+      "genre": "人気キャラ",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": null,
+      "kinds": 6,
+      "lineup": [],
+      "description": "特撮作品『快獣ブースカ』のよいこのソフビマスコット。",
+      "tags": [
+        "快獣ブースカ",
+        "ソフビ",
+        "特撮"
+      ],
+      "search_keyword": "快獣ブースカ よいこのソフビマスコット 全6種",
+      "source_url": "https://kenelephant.co.jp/topics210325/"
+    },
+    {
+      "id": "kenele-daichinoko-nui",
+      "name": "大地の子 ぬいぐるみマスコット",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": null,
+      "kinds": 6,
+      "lineup": [],
+      "description": "「大地の子」のぬいぐるみマスコット。",
+      "tags": [
+        "ぬいぐるみ",
+        "マスコット"
+      ],
+      "search_keyword": "大地の子 ぬいぐるみマスコット 全6種",
+      "source_url": "https://kenelephant.co.jp/topics210325/"
     },
     {
       "id": "kenele-frozen-mammoth",
@@ -187,6 +551,24 @@
         "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz3"
       },
       "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz3"
+    },
+    {
+      "id": "kenele-pachimon-sofubi",
+      "name": "パチもんのトモダチ！ よいこのソフビマスコット",
+      "maker": "ケンエレファント",
+      "genre": "人気キャラ",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": null,
+      "kinds": 4,
+      "lineup": [],
+      "description": "「パチもんのトモダチ！」のキャラクターを、よいこのソフビマスコットシリーズで立体化。",
+      "tags": [
+        "ソフビ",
+        "レトロ"
+      ],
+      "search_keyword": "パチもんのトモダチ！ よいこのソフビマスコット 全4種",
+      "source_url": "https://kenelephant.co.jp/topics210325/"
     },
     {
       "id": "kenele-jurassicnas-nuimirror",
@@ -538,6 +920,25 @@
       "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202608191010"
     },
     {
+      "id": "kenele-yamazaki-wakana-dragon",
+      "name": "山崎若菜 THE DRAGON コンプリートエディション",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": null,
+      "kinds": 6,
+      "lineup": [],
+      "description": "山崎若菜の「THE DRAGON」を立体で集めるシリーズ。",
+      "tags": [
+        "山崎若菜",
+        "ドラゴン",
+        "作家もの"
+      ],
+      "search_keyword": "山崎若菜 THE DRAGON コンプリートエディション 全6種",
+      "source_url": "https://kenelephant.co.jp/topics210325/"
+    },
+    {
       "id": "kitan-komatsuzaki-iruka",
       "name": "小松崎茂 イルカがせめてきたぞっ コレクションアソート",
       "maker": "キタンクラブ",
@@ -622,6 +1023,24 @@
       "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202609041111"
     },
     {
+      "id": "kenele-rurunui-charm",
+      "name": "ルルニュイ マスコットチャーム",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": null,
+      "kinds": 4,
+      "lineup": [],
+      "description": "「ルルニュイ」のマスコットチャーム。",
+      "tags": [
+        "ルルニュイ",
+        "チャーム"
+      ],
+      "search_keyword": "ルルニュイ マスコットチャーム 全4種",
+      "source_url": "https://kenelephant.co.jp/topics210325/"
+    },
+    {
       "id": "bandai-mizuno-glove-2",
       "name": "ミズノ 野球グローブコレクション 第2弾",
       "maker": "バンダイ",
@@ -677,6 +1096,26 @@
       "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612061414"
     },
     {
+      "id": "tarts-pokepeace-pochette",
+      "name": "ポケピース もふもふポーシェット",
+      "maker": "タカラトミーアーツ",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月（12月14日週）",
+      "price": 500,
+      "kinds": 5,
+      "lineup": [],
+      "description": "「ポケピース」のもふもふしたポーシェットのシリーズ。",
+      "tags": [
+        "ポケモン",
+        "ポケピース",
+        "ポーシェット"
+      ],
+      "search_keyword": "ポケピース もふもふポーシェット 全5種",
+      "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912153",
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912153"
+    },
+    {
       "id": "bandai-pokemon-mega-raichu-xy",
       "name": "ポケットモンスター 組立可動！メガライチュウX・メガライチュウY",
       "maker": "バンダイ",
@@ -698,6 +1137,53 @@
       "search_keyword": "ポケモン 組立可動 メガライチュウX Y 全2種",
       "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582770054156000",
       "official_url": "https://gashapon.jp/products/detail.php?jan_code=4582770054156000"
+    },
+    {
+      "id": "tarts-playback-movie-lilo-stitch",
+      "name": "プレイバック・ムービー リロ＆スティッチ",
+      "maker": "タカラトミーアーツ",
+      "genre": "企業・作品コラボ",
+      "release": "2026-12",
+      "release_label": "2026年12月（12月7日週）",
+      "price": 500,
+      "kinds": 3,
+      "lineup": [],
+      "description": "映画『リロ＆スティッチ』の場面を立体で振り返るシリーズ。",
+      "tags": [
+        "スティッチ",
+        "ディズニー",
+        "映画"
+      ],
+      "search_keyword": "プレイバック・ムービー リロ＆スティッチ 全3種",
+      "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906626",
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906626",
+      "market": {
+        "yahoo_min_price": 1480,
+        "yahoo_count": 4,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4904790906626.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4904790906626"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4904790906626"
+    },
+    {
+      "id": "tarts-pandanoana-deliver-zoo-2",
+      "name": "パンダの穴 DELIVER ZOO２",
+      "maker": "タカラトミーアーツ",
+      "genre": "アート・クリエイター",
+      "release": "2026-12",
+      "release_label": "2026年12月（12月14日週）",
+      "price": 400,
+      "kinds": 5,
+      "lineup": [],
+      "description": "「パンダの穴」から登場する、動物と配達を組み合わせたシリーズの第2弾。",
+      "tags": [
+        "パンダの穴",
+        "動物",
+        "フィギュア"
+      ],
+      "search_keyword": "パンダの穴 DELIVER ZOO２ 全5種",
+      "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908156",
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908156"
     },
     {
       "id": "kenele-budweiser-miniature",
@@ -724,6 +1210,33 @@
         "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812kena6"
       },
       "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812kena6"
+    },
+    {
+      "id": "tarts-nontan-yurayura",
+      "name": "ノンタン あかんべゆらゆらつながるマスコット1",
+      "maker": "タカラトミーアーツ",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月（12月14日週）",
+      "price": 400,
+      "kinds": 4,
+      "lineup": [],
+      "description": "絵本『ノンタン』のマスコット。つなげて揺らして楽しめる。",
+      "tags": [
+        "ノンタン",
+        "絵本",
+        "マスコット"
+      ],
+      "search_keyword": "ノンタン あかんべゆらゆらつながるマスコット1 全4種",
+      "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908712",
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908712",
+      "market": {
+        "yahoo_min_price": 1500,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/toyshopside3/4904790908712.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/toyshopside3_4904790908712"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/toyshopside3_4904790908712"
     },
     {
       "id": "bandai-disney-bonbondrop-charm",
@@ -756,6 +1269,33 @@
         "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612023333"
       },
       "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612023333"
+    },
+    {
+      "id": "tarts-tanuki-kitsune-mejirushi",
+      "name": "タヌキとキツネ フロッキーめじるしガチャマスコット",
+      "maker": "タカラトミーアーツ",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月（12月14日週）",
+      "price": 300,
+      "kinds": 5,
+      "lineup": [],
+      "description": "『タヌキとキツネ』のフロッキー仕様のめじるしマスコット。",
+      "tags": [
+        "タヌキとキツネ",
+        "フロッキー",
+        "めじるし"
+      ],
+      "search_keyword": "タヌキとキツネ フロッキーめじるしガチャマスコット 全5種",
+      "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910449",
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910449",
+      "market": {
+        "yahoo_min_price": 5980,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612060808.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612060808"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612060808"
     },
     {
       "id": "kenele-youkai-ningen-bem",
@@ -813,6 +1353,33 @@
         "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612010808"
       },
       "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612010808"
+    },
+    {
+      "id": "tarts-sanrio-otogibanashi",
+      "name": "サンリオキャラクターズ おとぎばなしマスコット",
+      "maker": "タカラトミーアーツ",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月（12月14日週）",
+      "price": 400,
+      "kinds": 5,
+      "lineup": [],
+      "description": "サンリオキャラクターズがおとぎ話の世界を表現したマスコット。",
+      "tags": [
+        "サンリオ",
+        "おとぎ話",
+        "マスコット"
+      ],
+      "search_keyword": "サンリオキャラクターズ おとぎばなしマスコット 全5種",
+      "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905025",
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905025",
+      "market": {
+        "yahoo_min_price": 6980,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612061111.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612061111"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612061111"
     },
     {
       "id": "bandai-keroro-minipackage-new",
@@ -903,6 +1470,33 @@
       ],
       "search_keyword": "カードキャプターさくら サンリオ コラボチャーム 全5種",
       "source_url": "https://www.toy-people.com/jp/?p=113767"
+    },
+    {
+      "id": "tarts-ccsakura-fashion-ring",
+      "name": "カードキャプターさくら ファッションリング",
+      "maker": "タカラトミーアーツ",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月（12月14日週）",
+      "price": 300,
+      "kinds": 4,
+      "lineup": [],
+      "description": "『カードキャプターさくら』をモチーフにした、身に着けて楽しめるリング。",
+      "tags": [
+        "CCさくら",
+        "リング",
+        "アクセサリー"
+      ],
+      "search_keyword": "カードキャプターさくら ファッションリング 全4種",
+      "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907371",
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907371",
+      "market": {
+        "yahoo_min_price": 1100,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyou/g261253s01t.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/yuyou_g261253s01t"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/yuyou_g261253s01t"
     },
     {
       "id": "bandai-capchara-pandorobou-2",
@@ -1055,6 +1649,60 @@
       "image": "https://item-shopping.c.yimg.jp/i/j/yuyou_g26125is01t"
     },
     {
+      "id": "tarts-george-parka-mascot",
+      "name": "おさるのジョージ 推し色パーカーマスコット",
+      "maker": "タカラトミーアーツ",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月（12月7日週）",
+      "price": 400,
+      "kinds": 8,
+      "lineup": [],
+      "description": "おさるのジョージが色違いのパーカーを着たマスコット。推し色で選んで楽しめる。",
+      "tags": [
+        "おさるのジョージ",
+        "推し色",
+        "マスコット"
+      ],
+      "search_keyword": "おさるのジョージ 推し色パーカーマスコット 全8種",
+      "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911293",
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911293",
+      "market": {
+        "yahoo_min_price": 12980,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612061313.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612061313"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612061313"
+    },
+    {
+      "id": "kitan-kinoko-hamster-mc",
+      "name": "いろいろキノコとハムスター マーカーチャーム",
+      "maker": "キタンクラブ",
+      "genre": "動物",
+      "release": "2026-12",
+      "release_label": "2026年12月中旬",
+      "price": 300,
+      "kinds": 6,
+      "lineup": [],
+      "description": "キノコとハムスターを組み合わせたマーカーチャーム。持ち物の目印にできる。",
+      "tags": [
+        "ハムスター",
+        "キノコ",
+        "マーカーチャーム"
+      ],
+      "search_keyword": "いろいろキノコとハムスター マーカーチャーム 全6種",
+      "source_url": "https://kitan.jp/products/kinokohamster_mc/",
+      "official_url": "https://kitan.jp/products/kinokohamster_mc/",
+      "market": {
+        "yahoo_min_price": 1980,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3812kta1.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812kta1"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812kta1"
+    },
+    {
       "id": "kenele-hatchpotch",
       "name": "「ハッチポッチステーション」グッズコレクション",
       "maker": "ケンエレファント",
@@ -1072,6 +1720,71 @@
       ],
       "search_keyword": "ハッチポッチステーション グッズコレクション 全5種",
       "source_url": "https://bestcalendar.jp/press/148674"
+    },
+    {
+      "id": "tarts-beamsboy-licca-mini",
+      "name": "〈BEAMS BOY〉ミニチュアコレクション -リカちゃんコラボレーション-",
+      "maker": "タカラトミーアーツ",
+      "genre": "企業・作品コラボ",
+      "release": "2026-12",
+      "release_label": "2026年12月（12月7日週）",
+      "price": 400,
+      "kinds": null,
+      "lineup": [],
+      "description": "BEAMS BOYとリカちゃんのコラボによるミニチュアコレクション。",
+      "tags": [
+        "BEAMS BOY",
+        "リカちゃん",
+        "ミニチュア"
+      ],
+      "search_keyword": "〈BEAMS BOY〉ミニチュアコレクション -リカちゃんコラボレーション-",
+      "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909436",
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909436"
+    },
+    {
+      "id": "kenele-umao-ghost-bear",
+      "name": "umao MY GHOST BEAR チャームコレクション",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": null,
+      "kinds": 4,
+      "lineup": [],
+      "description": "umaoの「MY GHOST BEAR」を題材にしたチャームコレクション。",
+      "tags": [
+        "umao",
+        "クマ",
+        "作家もの"
+      ],
+      "search_keyword": "umao MY GHOST BEAR チャームコレクション 全4種",
+      "source_url": "https://kenelephant.co.jp/topics210325/",
+      "market": {
+        "yahoo_min_price": 5980,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4582783907388.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783907388"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783907388"
+    },
+    {
+      "id": "kenele-mojojojo-pack-charm",
+      "name": "mojojojo Pack Charm",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": null,
+      "kinds": 8,
+      "lineup": [],
+      "description": "人気作家mojojojoのキャラクターを使ったチャームのシリーズ。",
+      "tags": [
+        "mojojojo",
+        "チャーム",
+        "作家もの"
+      ],
+      "search_keyword": "mojojojo Pack Charm 全8種",
+      "source_url": "https://kenelephant.co.jp/topics210325/"
     },
     {
       "id": "kenele-beco81-2",
@@ -1100,6 +1813,53 @@
       "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612087"
     },
     {
+      "id": "tarts-stranger-things-pouch",
+      "name": "STRANGER THINGS ポーチコレクション",
+      "maker": "タカラトミーアーツ",
+      "genre": "企業・作品コラボ",
+      "release": "2026-12",
+      "release_label": "2026年12月（12月14日週）",
+      "price": 400,
+      "kinds": 7,
+      "lineup": [],
+      "description": "ドラマ『ストレンジャー・シングス』をモチーフにしたポーチのコレクション。",
+      "tags": [
+        "ストレンジャー・シングス",
+        "ポーチ",
+        "海外ドラマ"
+      ],
+      "search_keyword": "STRANGER THINGS ポーチコレクション 全7種",
+      "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910562",
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910562"
+    },
+    {
+      "id": "tarts-peanuts-eto-charm",
+      "name": "PEANUTS 十二支メタルチャームマスコット",
+      "maker": "タカラトミーアーツ",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月（12月7日週）",
+      "price": 300,
+      "kinds": 12,
+      "lineup": [],
+      "description": "PEANUTSのキャラクターと十二支を組み合わせたメタルチャーム。",
+      "tags": [
+        "スヌーピー",
+        "十二支",
+        "チャーム"
+      ],
+      "search_keyword": "PEANUTS 十二支メタルチャームマスコット 全12種",
+      "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912214",
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912214",
+      "market": {
+        "yahoo_min_price": 14980,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612061212.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612061212"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612061212"
+    },
+    {
       "id": "bandai-ms-mechanical-bust-10",
       "name": "MS MECHANICAL BUST 10 デスティニーガンダム",
       "maker": "バンダイ",
@@ -1117,6 +1877,26 @@
       ],
       "search_keyword": "MSメカニカルバスト10 デスティニーガンダム",
       "source_url": "https://www.toy-people.com/jp/?p=112751"
+    },
+    {
+      "id": "tarts-momorei-face-kinchaku",
+      "name": "MOMOREI フェイスきんちゃく",
+      "maker": "タカラトミーアーツ",
+      "genre": "雑貨・実用",
+      "release": "2026-12",
+      "release_label": "2026年12月（12月14日週）",
+      "price": 500,
+      "kinds": 4,
+      "lineup": [],
+      "description": "MOMOREIの顔をデザインしたきんちゃく。小物入れとして使える。",
+      "tags": [
+        "MOMOREI",
+        "きんちゃく",
+        "雑貨"
+      ],
+      "search_keyword": "MOMOREI フェイスきんちゃく 全4種",
+      "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y913327",
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y913327"
     },
     {
       "id": "bandai-m1-big-figure",
@@ -1172,6 +1952,31 @@
         "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612010909"
       },
       "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612010909"
+    },
+    {
+      "id": "kitan-estherbunny-pouch-2",
+      "name": "EstherBunny ぬいぐるみポーチ2",
+      "maker": "キタンクラブ",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月上旬",
+      "price": 500,
+      "kinds": 4,
+      "lineup": [
+        "RIBBON BUNNY",
+        "LAVENDER BUNNY",
+        "CREAM BUNNY",
+        "BLUE BUNNY"
+      ],
+      "description": "キャラクター「EstherBunny」のぬいぐるみ型ポーチ第2弾。",
+      "tags": [
+        "EstherBunny",
+        "ポーチ",
+        "ぬいぐるみ"
+      ],
+      "search_keyword": "EstherBunny ぬいぐるみポーチ2 全4種",
+      "source_url": "https://kitan.jp/products/estherbunny_pouch2/",
+      "official_url": "https://kitan.jp/products/estherbunny_pouch2/"
     },
     {
       "id": "sota-eldenring-magnet",
@@ -1253,6 +2058,32 @@
         "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612110707"
       },
       "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612110707"
+    },
+    {
+      "id": "tarts-brunch-brother-charm-2",
+      "name": "BRUNCH BROTHER つながリングチャーム Part2",
+      "maker": "タカラトミーアーツ",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月（12月14日週）",
+      "price": 300,
+      "kinds": 5,
+      "lineup": [],
+      "description": "BRUNCH BROTHERのキャラクターをつなげて楽しめるリングチャーム第2弾。",
+      "tags": [
+        "BRUNCH BROTHER",
+        "チャーム"
+      ],
+      "search_keyword": "BRUNCH BROTHER つながリングチャーム Part2 全5種",
+      "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908545",
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908545",
+      "market": {
+        "yahoo_min_price": 5980,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612040909.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612040909"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612040909"
     },
     {
       "id": "bandai-chokaguya-machibouke",
