@@ -1,7 +1,309 @@
 {
-  "updated_at": "2026-12-14T10:07:07+09:00",
-  "count": 95,
+  "updated_at": "2026-12-14T10:34:56+09:00",
+  "count": 131,
   "items": [
+    {
+      "id": "kenele-yokoo-tadanori-mymark",
+      "name": "横尾忠則 マイマーク",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2027-05",
+      "release_label": "2027年5月",
+      "price": null,
+      "kinds": 6,
+      "lineup": [],
+      "description": "美術家・横尾忠則の「マイマーク」を題材にしたシリーズ。",
+      "tags": [
+        "横尾忠則",
+        "アート"
+      ],
+      "search_keyword": "横尾忠則 マイマーク 全6種",
+      "source_url": "https://kenelephant.co.jp/topics210325/"
+    },
+    {
+      "id": "kenele-berotan-pouch",
+      "name": "ベロたん マスコットポーチ",
+      "maker": "ケンエレファント",
+      "genre": "人気キャラ",
+      "release": "2027-04",
+      "release_label": "2027年4月",
+      "price": null,
+      "kinds": 4,
+      "lineup": [],
+      "description": "「ベロたん」のマスコットポーチ。",
+      "tags": [
+        "ベロたん",
+        "ポーチ"
+      ],
+      "search_keyword": "ベロたん マスコットポーチ 全4種",
+      "source_url": "https://kenelephant.co.jp/topics210325/"
+    },
+    {
+      "id": "kenele-pandorobou-figure-7",
+      "name": "パンどろぼう フィギュアコレクション 第7弾",
+      "maker": "ケンエレファント",
+      "genre": "人気キャラ",
+      "release": "2027-04",
+      "release_label": "2027年4月",
+      "price": null,
+      "kinds": 4,
+      "lineup": [],
+      "description": "絵本『パンどろぼう』のフィギュアコレクション第7弾。",
+      "tags": [
+        "パンどろぼう",
+        "絵本"
+      ],
+      "search_keyword": "パンどろぼう フィギュアコレクション 第7弾 全4種",
+      "source_url": "https://kenelephant.co.jp/topics210325/"
+    },
+    {
+      "id": "kenele-hellokitty-okao-pouch",
+      "name": "ハローキティ まんまるおかおポーチ",
+      "maker": "ケンエレファント",
+      "genre": "人気キャラ",
+      "release": "2027-04",
+      "release_label": "2027年4月",
+      "price": null,
+      "kinds": 6,
+      "lineup": [],
+      "description": "ハローキティの丸い顔をかたどったポーチ。",
+      "tags": [
+        "ハローキティ",
+        "ポーチ"
+      ],
+      "search_keyword": "ハローキティ まんまるおかおポーチ 全6種",
+      "source_url": "https://kenelephant.co.jp/topics210325/"
+    },
+    {
+      "id": "toho-godzilla-minus-zero-charm",
+      "name": "ゴジラ-0.0メタルチャーム（ゴジだま）",
+      "maker": "東宝",
+      "genre": "企業・作品コラボ",
+      "release": "2027-04",
+      "release_label": "2027年4月",
+      "price": 500,
+      "kinds": 5,
+      "lineup": [],
+      "description": "「ゴジラ-0.0」を題材にしたメタルチャーム。ゴジラの新ブランド「ゴジだま」の第1弾。",
+      "tags": [
+        "ゴジラ",
+        "メタルチャーム",
+        "ゴジだま"
+      ],
+      "search_keyword": "ゴジラ-0.0メタルチャーム（ゴジだま） 全5種",
+      "source_url": "https://hobby.watch.impress.co.jp/docs/news/2158611.html"
+    },
+    {
+      "id": "toho-godzilla-lockerkey",
+      "name": "ゴジラ ロッカーキー風チャーム（ゴジだま）",
+      "maker": "東宝",
+      "genre": "企業・作品コラボ",
+      "release": "2027-04",
+      "release_label": "2027年4月",
+      "price": 400,
+      "kinds": 5,
+      "lineup": [],
+      "description": "ロッカーキーのような見た目にしたゴジラのチャーム。",
+      "tags": [
+        "ゴジラ",
+        "チャーム",
+        "ゴジだま"
+      ],
+      "search_keyword": "ゴジラ ロッカーキー風チャーム（ゴジだま） 全5種",
+      "source_url": "https://hobby.watch.impress.co.jp/docs/news/2158611.html"
+    },
+    {
+      "id": "stasto-ketchupman-2",
+      "name": "ケチャップマン2 フィギュアマスコット +めじるし",
+      "maker": "スタンド・ストーンズ",
+      "genre": "人気キャラ",
+      "release": "2027-04",
+      "release_label": "2027年4月",
+      "price": 400,
+      "kinds": null,
+      "lineup": [],
+      "description": "「ケチャップマン」第2弾のフィギュアマスコット。目印としても使える。",
+      "tags": [
+        "ケチャップマン",
+        "目印",
+        "マスコット"
+      ],
+      "search_keyword": "ケチャップマン2 フィギュアマスコット +めじるし",
+      "source_url": "https://gachanavi.com/releases/2027-04",
+      "market": {
+        "yahoo_min_price": 1800,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4589675718619.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4589675718619"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4589675718619"
+    },
+    {
+      "id": "bandai-yotsuba-machibouke",
+      "name": "よつばと！ まちぼうけ ～よつばの場合～",
+      "maker": "バンダイ",
+      "genre": "人気キャラ",
+      "release": "2027-04",
+      "release_label": "2027年4月",
+      "price": 400,
+      "kinds": 5,
+      "lineup": [],
+      "description": "『よつばと！』のよつばが主役の「まちぼうけ」シリーズ。いろいろな姿を並べて楽しめる。",
+      "tags": [
+        "よつばと！",
+        "まちぼうけ"
+      ],
+      "search_keyword": "よつばと！ まちぼうけ ～よつばの場合～ 全5種",
+      "source_url": "https://www.toy-people.com/?p=116947"
+    },
+    {
+      "id": "kenele-sonepon-figure",
+      "name": "そねぽん フィギュアコレクション",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2027-04",
+      "release_label": "2027年4月",
+      "price": null,
+      "kinds": 4,
+      "lineup": [],
+      "description": "「そねぽん」のフィギュアコレクション。",
+      "tags": [
+        "そねぽん",
+        "フィギュア"
+      ],
+      "search_keyword": "そねぽん フィギュアコレクション 全4種",
+      "source_url": "https://kenelephant.co.jp/topics210325/",
+      "market": {
+        "yahoo_min_price": 1800,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3904ken3.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3904ken3"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3904ken3"
+    },
+    {
+      "id": "kenele-mojojojo-odekake",
+      "name": "mojojojo おでかけマスコット",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2027-04",
+      "release_label": "2027年4月",
+      "price": null,
+      "kinds": 6,
+      "lineup": [],
+      "description": "人気作家mojojojoのキャラクターによる、おでかけがテーマのマスコット。",
+      "tags": [
+        "mojojojo",
+        "作家もの"
+      ],
+      "search_keyword": "mojojojo おでかけマスコット 全6種",
+      "source_url": "https://kenelephant.co.jp/topics210325/"
+    },
+    {
+      "id": "kenele-maitoparta-artpiece",
+      "name": "maitoparta NEO FRIENDS アートピースコレクション",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2027-04",
+      "release_label": "2027年4月",
+      "price": null,
+      "kinds": 5,
+      "lineup": [],
+      "description": "「maitoparta NEO FRIENDS」のアートピースコレクション。",
+      "tags": [
+        "maitoparta",
+        "アート"
+      ],
+      "search_keyword": "maitoparta NEO FRIENDS アートピースコレクション 全5種",
+      "source_url": "https://kenelephant.co.jp/topics210325/",
+      "market": {
+        "yahoo_min_price": 2300,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3904ken5.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3904ken5"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3904ken5"
+    },
+    {
+      "id": "brightlink-phone-pups",
+      "name": "Phone Pups",
+      "maker": "BRIGHT LINK",
+      "genre": "雑貨・実用",
+      "release": "2027-04",
+      "release_label": "2027年4月",
+      "price": null,
+      "kinds": null,
+      "lineup": [],
+      "description": "「Phone Pups」のカプセルトイ。",
+      "tags": [
+        "Phone Pups",
+        "スマホグッズ"
+      ],
+      "search_keyword": "Phone Pups",
+      "source_url": "https://www.toy-people.com/en/release-date/202704"
+    },
+    {
+      "id": "kenele-pez-sanrio",
+      "name": "PEZ×サンリオキャラクターズ マスコット",
+      "maker": "ケンエレファント",
+      "genre": "企業・作品コラボ",
+      "release": "2027-04",
+      "release_label": "2027年4月",
+      "price": null,
+      "kinds": 6,
+      "lineup": [],
+      "description": "PEZとサンリオキャラクターズのコラボマスコット。",
+      "tags": [
+        "PEZ",
+        "サンリオ"
+      ],
+      "search_keyword": "PEZ×サンリオキャラクターズ マスコット 全6種",
+      "source_url": "https://kenelephant.co.jp/topics210325/",
+      "market": {
+        "yahoo_min_price": 2800,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3904ken4.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3904ken4"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3904ken4"
+    },
+    {
+      "id": "kenele-lipslips-figure",
+      "name": "LIP SLIPS -Body POP Friends- フィギュアマスコット",
+      "maker": "ケンエレファント",
+      "genre": "アート・クリエイター",
+      "release": "2027-04",
+      "release_label": "2027年4月",
+      "price": null,
+      "kinds": 6,
+      "lineup": [],
+      "description": "「LIP SLIPS -Body POP Friends-」のフィギュアマスコット。",
+      "tags": [
+        "LIP SLIPS",
+        "フィギュア"
+      ],
+      "search_keyword": "LIP SLIPS -Body POP Friends- フィギュアマスコット 全6種",
+      "source_url": "https://kenelephant.co.jp/topics210325/"
+    },
+    {
+      "id": "toho-godzilla-sanrio-charm",
+      "name": "GODZILLA・SANRIO CHARACTERS マスコットチャーム（ゴジだま）",
+      "maker": "東宝",
+      "genre": "企業・作品コラボ",
+      "release": "2027-04",
+      "release_label": "2027年4月",
+      "price": 500,
+      "kinds": 7,
+      "lineup": [],
+      "description": "ゴジラとサンリオキャラクターズのコラボによるマスコットチャーム。",
+      "tags": [
+        "ゴジラ",
+        "サンリオ",
+        "ゴジだま"
+      ],
+      "search_keyword": "GODZILLA・SANRIO CHARACTERS マスコットチャーム（ゴジだま） 全7種",
+      "source_url": "https://hobby.watch.impress.co.jp/docs/news/2158611.html"
+    },
     {
       "id": "kenele-yakyushonen-figure",
       "name": "野球少年 フィギュアマスコット",
@@ -161,6 +463,29 @@
       "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3903ken2"
     },
     {
+      "id": "bandai-gashanimal",
+      "name": "ガシャニマル",
+      "maker": "バンダイ",
+      "genre": "動物",
+      "release": "2027-03",
+      "release_label": "2027年3月",
+      "price": null,
+      "kinds": 6,
+      "lineup": [
+        "ライオン",
+        "イルカ",
+        "キリン"
+      ],
+      "description": "丸いカプセル形から動物の姿に変形するフィギュア。第1弾は2027年3月、第2弾は4月の予定。",
+      "tags": [
+        "動物",
+        "変形",
+        "ガシャニマル"
+      ],
+      "search_keyword": "ガシャニマル 全6種",
+      "source_url": "https://www.toy-people.com/en/?p=115825"
+    },
+    {
       "id": "kenele-pokkoshi-goods-2",
       "name": "ぽっこし グッズコレクション 第2弾",
       "maker": "ケンエレファント",
@@ -177,6 +502,99 @@
       ],
       "search_keyword": "ぽっこし グッズコレクション 第2弾 全5種",
       "source_url": "https://kenelephant.co.jp/topics210325/"
+    },
+    {
+      "id": "bandai-tama-drum-miniature",
+      "name": "TAMA ミニチュアコレクション",
+      "maker": "バンダイ",
+      "genre": "企業・作品コラボ",
+      "release": "2027-03",
+      "release_label": "2027年3月",
+      "price": null,
+      "kinds": 5,
+      "lineup": [
+        "TAMA STAR Series ドラムキット（オーシャンブルー）の1/12スケール5ピース"
+      ],
+      "description": "TAMAのドラムキットを1/12スケールで再現し、パーツを組み立てて完成させるシリーズ。",
+      "tags": [
+        "TAMA",
+        "ドラム",
+        "楽器",
+        "ミニチュア"
+      ],
+      "search_keyword": "TAMA ミニチュアコレクション 全5種",
+      "source_url": "https://www.toy-people.com/en/?p=117377"
+    },
+    {
+      "id": "bandai-gundam-gunnyam-01",
+      "name": "Gundam Gunnyam 01（ガンダムガンニャム 01）",
+      "maker": "バンダイ",
+      "genre": "メカ・ロボット",
+      "release": "2027-03",
+      "release_label": "2027年3月下旬",
+      "price": null,
+      "kinds": 4,
+      "lineup": [
+        "RX-78-2 ガンダム（猫コス）",
+        "ガンダムF91（猫コス）",
+        "ウイングガンダムゼロEW（猫コス）",
+        "フリーダムガンダム（猫コス）"
+      ],
+      "description": "猫とガンダムのモビルスーツを組み合わせた、フロッキー仕様のフィギュア。",
+      "tags": [
+        "ガンダム",
+        "猫",
+        "フロッキー"
+      ],
+      "search_keyword": "Gundam Gunnyam 01（ガンダムガンニャム 01） 全4種",
+      "source_url": "https://www.toy-people.com/en/?p=117318"
+    },
+    {
+      "id": "bandai-capsuleverse-onepiece-01",
+      "name": "CAPSULEVERSE ONE PIECE 01",
+      "maker": "バンダイ",
+      "genre": "人気キャラ",
+      "release": "2027-03",
+      "release_label": "2027年3月",
+      "price": null,
+      "kinds": 4,
+      "lineup": [
+        "モンキー・D・ルフィ",
+        "モンキー・D・ルフィ（ギア5）",
+        "ロロノア・ゾロ",
+        "サンジ"
+      ],
+      "description": "大きな透明カプセルに、ONE PIECEのキャラクターと背景を収めたシリーズ。",
+      "tags": [
+        "ONE PIECE",
+        "カプセル",
+        "フィギュア"
+      ],
+      "search_keyword": "CAPSULEVERSE ONE PIECE 01 全4種",
+      "source_url": "https://www.toy-people.com/en/?p=115385"
+    },
+    {
+      "id": "bandai-baki-suwarasetai-2",
+      "name": "範馬刃牙 SUWARASETAI!! Vol.2",
+      "maker": "バンダイ",
+      "genre": "人気キャラ",
+      "release": "2027-02",
+      "release_label": "2027年2月",
+      "price": null,
+      "kinds": 4,
+      "lineup": [
+        "範馬勇次郎（足マット付き）",
+        "愚地独歩",
+        "ビスケット・オリバ",
+        "範馬ジャック"
+      ],
+      "description": "『範馬刃牙』のキャラクターを座らせて飾れる、デフォルメフィギュア第2弾。",
+      "tags": [
+        "範馬刃牙",
+        "フィギュア"
+      ],
+      "search_keyword": "範馬刃牙 SUWARASETAI!! Vol.2 全4種",
+      "source_url": "https://www.toy-people.com/en/?p=115008"
     },
     {
       "id": "bandai-shiromofu-neko",
@@ -553,6 +971,31 @@
       "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz3"
     },
     {
+      "id": "stasto-hotdog-vampire-mejirushi",
+      "name": "ホットドッグ・ヴァンパイア 目印マスコット",
+      "maker": "スタンド・ストーンズ",
+      "genre": "アート・クリエイター",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": 300,
+      "kinds": 5,
+      "lineup": [
+        "ロールパン（縦）",
+        "ロールパン（横）",
+        "ホットドッグ頭部（縦）",
+        "ホットドッグ頭部（横）",
+        "シークレット：ケチャップに噛みつく黒いホットドッグ"
+      ],
+      "description": "「ホットドッグ・ヴァンパイア」の小さなフィギュアを、傘などの目印にできるマスコットにしたもの。",
+      "tags": [
+        "ホットドッグ",
+        "目印",
+        "マスコット"
+      ],
+      "search_keyword": "ホットドッグ・ヴァンパイア 目印マスコット 全5種",
+      "source_url": "https://www.toy-people.com/jp/?p=114657"
+    },
+    {
       "id": "kenele-pachimon-sofubi",
       "name": "パチもんのトモダチ！ よいこのソフビマスコット",
       "maker": "ケンエレファント",
@@ -888,6 +1331,30 @@
       }
     },
     {
+      "id": "bandai-gundam-machibouke-5",
+      "name": "機動戦士ガンダム まちぼうけ ガンダムの場合5",
+      "maker": "バンダイ",
+      "genre": "メカ・ロボット",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": 400,
+      "kinds": 4,
+      "lineup": [
+        "ゾック",
+        "ギャン",
+        "ガンダム・バルバトスルプス",
+        "ランドマン・ロディ"
+      ],
+      "description": "座って待つ姿で並べられる「まちぼうけ」のガンダム第5弾。",
+      "tags": [
+        "ガンダム",
+        "まちぼうけ",
+        "フィギュア"
+      ],
+      "search_keyword": "機動戦士ガンダム まちぼうけ ガンダムの場合5 全4種",
+      "source_url": "https://www.toy-people.com/jp/?p=113339"
+    },
+    {
       "id": "bandai-gundam-robot-spirits-mini-2",
       "name": "機動戦士ガンダム ROBOT魂 Miniature Collection 2",
       "maker": "バンダイ",
@@ -918,6 +1385,25 @@
         "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202608191010"
       },
       "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202608191010"
+    },
+    {
+      "id": "furyu-heisei-puri-frame",
+      "name": "平成プリ フレームキーホルダー",
+      "maker": "フリュー",
+      "genre": "雑貨・実用",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": null,
+      "kinds": null,
+      "lineup": [],
+      "description": "平成のプリントシール風フレームをキーホルダーにしたもの。",
+      "tags": [
+        "平成レトロ",
+        "プリ",
+        "キーホルダー"
+      ],
+      "search_keyword": "平成プリ フレームキーホルダー",
+      "source_url": "https://www.gamespark.jp/release/prtimes/20261207/333931.html"
     },
     {
       "id": "kenele-yamazaki-wakana-dragon",
@@ -1023,6 +1509,30 @@
       "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202609041111"
     },
     {
+      "id": "unp-kamenrider-diner-miniature",
+      "name": "仮面ライダー THE DINER ミニチュアコレクション",
+      "maker": "ウルトラニュープランニング",
+      "genre": "食品サンプル",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": 400,
+      "kinds": 5,
+      "lineup": [
+        "Shocker Showa Pudding à la Mode",
+        "Kamen Rider No. 1 Loco Moco",
+        "CycloneJoker Cream Pasta",
+        "Juicy Gavv Soda",
+        "Naomi's Coffee"
+      ],
+      "description": "仮面ライダー作品にちなんだ料理や飲み物を再現したミニチュア。ボールチェーン付き。",
+      "tags": [
+        "仮面ライダー",
+        "食品ミニチュア"
+      ],
+      "search_keyword": "仮面ライダー THE DINER ミニチュアコレクション 全5種",
+      "source_url": "https://www.toy-people.com/en/?p=117304"
+    },
+    {
       "id": "kenele-rurunui-charm",
       "name": "ルルニュイ マスコットチャーム",
       "maker": "ケンエレファント",
@@ -1039,6 +1549,25 @@
       ],
       "search_keyword": "ルルニュイ マスコットチャーム 全4種",
       "source_url": "https://kenelephant.co.jp/topics210325/"
+    },
+    {
+      "id": "furyu-cecilmcbee-tshirt",
+      "name": "ミニチュアTシャツキーホルダー（CECIL McBEE）",
+      "maker": "フリュー",
+      "genre": "企業・作品コラボ",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": null,
+      "kinds": null,
+      "lineup": [],
+      "description": "CECIL McBEEのTシャツを小さなキーホルダーにしたもの。",
+      "tags": [
+        "CECIL McBEE",
+        "ミニチュア",
+        "キーホルダー"
+      ],
+      "search_keyword": "ミニチュアTシャツキーホルダー（CECIL McBEE）",
+      "source_url": "https://www.gamespark.jp/release/prtimes/20261207/333931.html"
     },
     {
       "id": "bandai-mizuno-glove-2",
@@ -1271,6 +1800,30 @@
       "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612023333"
     },
     {
+      "id": "hma-teikou-penguin-mejirushi",
+      "name": "テイコウペンギン めじるしフィギュア",
+      "maker": "エイチエムエー",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月下旬（順次展開）",
+      "price": 400,
+      "kinds": 5,
+      "lineup": [
+        "ペンギン",
+        "パンダ",
+        "シャチ",
+        "モニターボス",
+        "がくぶる（震えるペンギン）"
+      ],
+      "description": "アニメ『テイコウペンギン』のキャラクターを、傘や水筒に付けられるフィギュアにしたもの。",
+      "tags": [
+        "テイコウペンギン",
+        "めじるし"
+      ],
+      "search_keyword": "テイコウペンギン めじるしフィギュア 全5種",
+      "source_url": "https://premium.gamepedia.jp/hobby/?p=309133"
+    },
+    {
       "id": "tarts-tanuki-kitsune-mejirushi",
       "name": "タヌキとキツネ フロッキーめじるしガチャマスコット",
       "maker": "タカラトミーアーツ",
@@ -1321,6 +1874,66 @@
       "source_url": "https://bestcalendar.jp/press/148674"
     },
     {
+      "id": "bandai-sugarbunnies-flocky-clip",
+      "name": "シュガーバニーズ フロッキークリップ",
+      "maker": "バンダイ",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月より順次",
+      "price": 300,
+      "kinds": 6,
+      "lineup": [
+        "ストロベリーうさ",
+        "ももうさ",
+        "しろうさ",
+        "ブルーベリーうさ",
+        "はなうさ",
+        "くろうさ"
+      ],
+      "description": "シュガーバニーズをふんわりしたフロッキー仕様のクリップにしたシリーズ。",
+      "tags": [
+        "シュガーバニーズ",
+        "サンリオ",
+        "クリップ"
+      ],
+      "search_keyword": "シュガーバニーズ フロッキークリップ 全6種",
+      "source_url": "https://premium.gamepedia.jp/hobby/?p=308730"
+    },
+    {
+      "id": "bandai-sanrio-daruma-mejirushi",
+      "name": "サンリオキャラクターズ ～なりきりだるまさん～ めじるしアクセサリー",
+      "maker": "バンダイ",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月より順次",
+      "price": 300,
+      "kinds": 8,
+      "lineup": [
+        "ハローキティ（2種）",
+        "あひるのペックル",
+        "ポチャッコ",
+        "シナモロール",
+        "ポムポムプリン",
+        "マイメロディ",
+        "クロミ"
+      ],
+      "description": "だるまになりきったサンリオキャラクターズの、目印に使えるアクセサリー。",
+      "tags": [
+        "サンリオ",
+        "だるま",
+        "めじるし"
+      ],
+      "search_keyword": "サンリオキャラクターズ ～なりきりだるまさん～ めじるしアクセサリー 全8種",
+      "source_url": "https://premium.gamepedia.jp/hobby/?p=308730",
+      "market": {
+        "yahoo_min_price": 9480,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612010707.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612010707"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612010707"
+    },
+    {
       "id": "bandai-sanrio-miniature-candy-charm",
       "name": "サンリオキャラクターズ ミニチュアキャンディチャーム",
       "maker": "バンダイ",
@@ -1355,6 +1968,69 @@
       "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612010808"
     },
     {
+      "id": "bandai-sanrio-dreamy-donut",
+      "name": "サンリオキャラクターズ ドリーミィドーナツチャーム",
+      "maker": "バンダイ",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月より順次",
+      "price": 300,
+      "kinds": 5,
+      "lineup": [
+        "くろうさ（シュガーバニーズ）",
+        "しろうさ（シュガーバニーズ）",
+        "チャーミーキティ",
+        "シナモロール",
+        "マシュマロみたいなふわふわにゃんこ"
+      ],
+      "description": "サンリオキャラクターズとドーナツを組み合わせたチャーム。",
+      "tags": [
+        "サンリオ",
+        "ドーナツ",
+        "チャーム"
+      ],
+      "search_keyword": "サンリオキャラクターズ ドリーミィドーナツチャーム 全5種",
+      "source_url": "https://premium.gamepedia.jp/hobby/?p=308730",
+      "market": {
+        "yahoo_min_price": 6980,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612012626.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612012626"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612012626"
+    },
+    {
+      "id": "bandai-sanrio-fuwafuwa-loop-rabbit",
+      "name": "サンリオキャラクターズ ふわふわループチャーム ～ラビット～",
+      "maker": "バンダイ",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月より順次",
+      "price": 500,
+      "kinds": 4,
+      "lineup": [
+        "ポチャッコ",
+        "ハローキティ",
+        "クロミ",
+        "ポムポムプリン"
+      ],
+      "description": "サンリオキャラクターズのうさぎ姿を集める、ふわふわしたループチャーム。",
+      "tags": [
+        "サンリオ",
+        "うさぎ",
+        "チャーム"
+      ],
+      "search_keyword": "サンリオキャラクターズ ふわふわループチャーム ～ラビット～ 全4種",
+      "source_url": "https://premium.gamepedia.jp/hobby/?p=308730",
+      "market": {
+        "yahoo_min_price": 6980,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612023535.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612023535"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612023535"
+    },
+    {
       "id": "tarts-sanrio-otogibanashi",
       "name": "サンリオキャラクターズ おとぎばなしマスコット",
       "maker": "タカラトミーアーツ",
@@ -1380,6 +2056,30 @@
         "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612061111"
       },
       "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612061111"
+    },
+    {
+      "id": "bandai-sanrio-emokawa-charm",
+      "name": "サンリオキャラクターズ えもかわカラフルマルチチャーム",
+      "maker": "バンダイ",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月より順次",
+      "price": 300,
+      "kinds": 5,
+      "lineup": [
+        "くろうさ（シュガーバニーズ）",
+        "しろうさ（シュガーバニーズ）",
+        "チャーミーキティ",
+        "コロコロクリリン",
+        "ウサハナ"
+      ],
+      "description": "カラフルな色づかいで仕上げた、サンリオキャラクターズのマルチチャーム。",
+      "tags": [
+        "サンリオ",
+        "チャーム"
+      ],
+      "search_keyword": "サンリオキャラクターズ えもかわカラフルマルチチャーム 全5種",
+      "source_url": "https://premium.gamepedia.jp/hobby/?p=308730"
     },
     {
       "id": "bandai-keroro-minipackage-new",
@@ -1549,6 +2249,44 @@
       "source_url": "https://bestcalendar.jp/press/148674"
     },
     {
+      "id": "furyu-miku-mochipiko",
+      "name": "もちぴこお手玉マスコット（初音ミク）",
+      "maker": "フリュー",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": null,
+      "kinds": null,
+      "lineup": [],
+      "description": "初音ミクをお手玉のようなマスコットにしたもの。",
+      "tags": [
+        "初音ミク",
+        "お手玉",
+        "マスコット"
+      ],
+      "search_keyword": "もちぴこお手玉マスコット（初音ミク）",
+      "source_url": "https://www.gamespark.jp/release/prtimes/20261207/333931.html"
+    },
+    {
+      "id": "furyu-haikyu-mochipiko",
+      "name": "もちぴこお手玉マスコット（ハイキュー!!）",
+      "maker": "フリュー",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": null,
+      "kinds": null,
+      "lineup": [],
+      "description": "『ハイキュー!!』のキャラクターをお手玉のようなマスコットにしたもの。",
+      "tags": [
+        "ハイキュー!!",
+        "お手玉",
+        "マスコット"
+      ],
+      "search_keyword": "もちぴこお手玉マスコット（ハイキュー!!）",
+      "source_url": "https://www.gamespark.jp/release/prtimes/20261207/333931.html"
+    },
+    {
       "id": "kenele-berobero-omamori",
       "name": "べろべろの神様 おまもりマスコット",
       "maker": "ケンエレファント",
@@ -1566,6 +2304,42 @@
       ],
       "search_keyword": "べろべろの神様 おまもりマスコット 全5種",
       "source_url": "https://bestcalendar.jp/press/148674"
+    },
+    {
+      "id": "furyu-maltese-fuwafuwa",
+      "name": "ふわふわマスコット（Maltese）",
+      "maker": "フリュー",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": null,
+      "kinds": null,
+      "lineup": [],
+      "description": "「Maltese」のふわふわしたマスコット。",
+      "tags": [
+        "Maltese",
+        "マスコット"
+      ],
+      "search_keyword": "ふわふわマスコット（Maltese）",
+      "source_url": "https://www.gamespark.jp/release/prtimes/20261207/333931.html"
+    },
+    {
+      "id": "furyu-butterbear-milkyboa",
+      "name": "ちょこっとミルキーボアマスコット（Butterbear）",
+      "maker": "フリュー",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月",
+      "price": null,
+      "kinds": null,
+      "lineup": [],
+      "description": "「Butterbear」のボア素材マスコット。",
+      "tags": [
+        "Butterbear",
+        "マスコット"
+      ],
+      "search_keyword": "ちょこっとミルキーボアマスコット（Butterbear）",
+      "source_url": "https://www.gamespark.jp/release/prtimes/20261207/333931.html"
     },
     {
       "id": "bandai-keion-mejirushi-accessory",
@@ -1952,6 +2726,30 @@
         "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612010909"
       },
       "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612010909"
+    },
+    {
+      "id": "bandai-hg-hunterxhunter-2",
+      "name": "HG HUNTER×HUNTER Vol.2",
+      "maker": "バンダイ",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月下旬",
+      "price": 500,
+      "kinds": 4,
+      "lineup": [
+        "クロロ",
+        "ヒソカ",
+        "フェイタン",
+        "マチ"
+      ],
+      "description": "『HUNTER×HUNTER』の幻影旅団を立体化したHGシリーズ第2弾。",
+      "tags": [
+        "HUNTER×HUNTER",
+        "幻影旅団",
+        "HG"
+      ],
+      "search_keyword": "HG HUNTER×HUNTER Vol.2 全4種",
+      "source_url": "https://www.toy-people.com/jp/?p=113335"
     },
     {
       "id": "kitan-estherbunny-pouch-2",
