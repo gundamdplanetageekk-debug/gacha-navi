@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T07:59:17+09:00",
+  "updated_at": "2026-12-18T06:53:28+09:00",
   "count": 157,
   "items": [
     {
@@ -138,12 +138,12 @@
       "search_keyword": "ケチャップマン2 フィギュアマスコット +めじるし",
       "source_url": "https://gachanavi.com/releases/2027-04",
       "market": {
-        "yahoo_min_price": 1800,
-        "yahoo_count": 2,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4589675718619.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4589675718619"
+        "yahoo_min_price": 2200,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3904stsa5.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3904stsa5"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4589675718619"
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3904stsa5"
     },
     {
       "id": "bandai-yotsuba-machibouke",
@@ -393,12 +393,12 @@
       "search_keyword": "中島ミドリ タイニーストレンジガールズ フィギュリーン 全5種",
       "source_url": "https://kenelephant.co.jp/topics210325/",
       "market": {
-        "yahoo_min_price": 2400,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyou/g270379s01t.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/yuyou_g270379s01t"
+        "yahoo_min_price": 2300,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3903ken1.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3903ken1"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/yuyou_g270379s01t"
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3903ken1"
     },
     {
       "id": "kenele-hiratsuka-knit-figure",
@@ -1559,7 +1559,14 @@
       ],
       "search_keyword": "肩ズンFig. ペルソナ3 リロード vol.1 全5種",
       "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901683",
-      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901683"
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901683",
+      "market": {
+        "yahoo_min_price": 2800,
+        "yahoo_count": 3,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/toysanta/g-5lk0001aky-006-60370.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/toysanta_g-5lk0001aky-006-60370"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/toysanta_g-5lk0001aky-006-60370"
     },
     {
       "id": "takara-haikyu-katazun-chugaku-2",
@@ -1780,7 +1787,14 @@
       ],
       "search_keyword": "小松崎茂 イルカがせめてきたぞっ コレクション 全4種",
       "source_url": "https://kitan.jp/products/komatsuzaki_iruka/",
-      "official_url": "https://kitan.jp/products/komatsuzaki_iruka/"
+      "official_url": "https://kitan.jp/products/komatsuzaki_iruka/",
+      "market": {
+        "yahoo_min_price": 1780,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3812kta7.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812kta7"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812kta7"
     },
     {
       "id": "takara-nyanko-dagashi-mejirushi",
@@ -1801,12 +1815,12 @@
       "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912641",
       "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912641",
       "market": {
-        "yahoo_min_price": 5980,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612040303.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612040303"
+        "yahoo_min_price": 1500,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/toyshopside3/4904790912641.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/toyshopside3_4904790912641"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612040303"
+      "image": "https://item-shopping.c.yimg.jp/i/j/toyshopside3_4904790912641"
     },
     {
       "id": "kenele-kougai-kyojin",
@@ -2070,7 +2084,7 @@
       "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906626",
       "market": {
         "yahoo_min_price": 1480,
-        "yahoo_count": 3,
+        "yahoo_count": 5,
         "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4904790906626.html",
         "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4904790906626"
       },
@@ -2458,12 +2472,12 @@
       "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905025",
       "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905025",
       "market": {
-        "yahoo_min_price": 2000,
-        "yahoo_count": 2,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/amyu-mustore/c2612151.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612151"
+        "yahoo_min_price": 6980,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612061111.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612061111"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612151"
+      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612061111"
     },
     {
       "id": "bandai-sanrio-emokawa-charm",
@@ -2686,14 +2700,7 @@
       ],
       "search_keyword": "アナと雪の女王 Hide&Seek かくれんぼフィギュア 全4種",
       "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904325",
-      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904325",
-      "market": {
-        "yahoo_min_price": 6980,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612141212.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612141212"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612141212"
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904325"
     },
     {
       "id": "takara-ironman-movie-item-dx",
@@ -3038,7 +3045,7 @@
       "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911262",
       "market": {
         "yahoo_min_price": 2200,
-        "yahoo_count": 1,
+        "yahoo_count": 2,
         "yahoo_url": "https://store.shopping.yahoo.co.jp/toysanta/g-5lk0001akd-006-60349.html",
         "image": "https://item-shopping.c.yimg.jp/i/j/toysanta_g-5lk0001akd-006-60349"
       },
