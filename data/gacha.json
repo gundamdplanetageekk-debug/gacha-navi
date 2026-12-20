@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T06:47:07+09:00",
+  "updated_at": "2026-12-21T06:59:25+09:00",
   "count": 157,
   "items": [
     {
@@ -970,14 +970,7 @@
         "作家もの"
       ],
       "search_keyword": "mojojojo Todd Friends pouch Vol.2 全4種",
-      "source_url": "https://kenelephant.co.jp/topics210325/",
-      "market": {
-        "yahoo_min_price": 1800,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3902kena5.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3902kena5"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3902kena5"
+      "source_url": "https://kenelephant.co.jp/topics210325/"
     },
     {
       "id": "kenele-boiboi-nenne",
@@ -1502,12 +1495,12 @@
       "search_keyword": "DOLLSSAN KEBIN コレクション 第2弾 全6種",
       "source_url": "https://kenelestore.jp/products/gc0828z",
       "market": {
-        "yahoo_min_price": 2800,
-        "yahoo_count": 2,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3901kenz4.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz4"
+        "yahoo_min_price": 2900,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyou/g270197s01t.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/yuyou_g270197s01t"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz4"
+      "image": "https://item-shopping.c.yimg.jp/i/j/yuyou_g270197s01t"
     },
     {
       "id": "bandai-kimetsu-machibouke-akaza-02",
@@ -1559,7 +1552,14 @@
       ],
       "search_keyword": "肩ズンFig. ペルソナ3 リロード vol.1 全5種",
       "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901683",
-      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901683"
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901683",
+      "market": {
+        "yahoo_min_price": 3480,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/suns-online-store/kp-suns-0069.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/suns-online-store_kp-suns-0069"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/suns-online-store_kp-suns-0069"
     },
     {
       "id": "takara-haikyu-katazun-chugaku-2",
@@ -1773,7 +1773,14 @@
       ],
       "search_keyword": "小松崎茂 イルカがせめてきたぞっ コレクション 全4種",
       "source_url": "https://kitan.jp/products/komatsuzaki_iruka/",
-      "official_url": "https://kitan.jp/products/komatsuzaki_iruka/"
+      "official_url": "https://kitan.jp/products/komatsuzaki_iruka/",
+      "market": {
+        "yahoo_min_price": 2400,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/zaccama/gacha-202612-037.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/zaccama_gacha-202612-037"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/zaccama_gacha-202612-037"
     },
     {
       "id": "takara-nyanko-dagashi-mejirushi",
@@ -2291,14 +2298,7 @@
         "クリップ"
       ],
       "search_keyword": "シュガーバニーズ フロッキークリップ 全6種",
-      "source_url": "https://premium.gamepedia.jp/hobby/?p=308730",
-      "market": {
-        "yahoo_min_price": 6480,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612021010.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612021010"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612021010"
+      "source_url": "https://premium.gamepedia.jp/hobby/?p=308730"
     },
     {
       "id": "bandai-sanrio-daruma-mejirushi",
@@ -2665,14 +2665,7 @@
       ],
       "search_keyword": "アナと雪の女王 Hide&Seek かくれんぼフィギュア 全4種",
       "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904325",
-      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904325",
-      "market": {
-        "yahoo_min_price": 2200,
-        "yahoo_count": 2,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4904790904325.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4904790904325"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4904790904325"
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904325"
     },
     {
       "id": "takara-ironman-movie-item-dx",
@@ -2868,12 +2861,12 @@
       "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904318",
       "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904318",
       "market": {
-        "yahoo_min_price": 2330,
-        "yahoo_count": 4,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/zaccama/gacha-202612-023.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/zaccama_gacha-202612-023"
+        "yahoo_min_price": 2980,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4904790904318.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4904790904318"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/zaccama_gacha-202612-023"
+      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4904790904318"
     },
     {
       "id": "kitan-kireina-kurage-mc",
@@ -3413,12 +3406,12 @@
       "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y913075",
       "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y913075",
       "market": {
-        "yahoo_min_price": 2380,
-        "yahoo_count": 5,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4904790913075.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4904790913075"
+        "yahoo_min_price": 2600,
+        "yahoo_count": 3,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/amyu-mustore/c2612154.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612154"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4904790913075"
+      "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612154"
     },
     {
       "id": "tarts-carebears-illit",
@@ -3441,12 +3434,12 @@
       "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908521",
       "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908521",
       "market": {
-        "yahoo_min_price": 3580,
-        "yahoo_count": 2,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4904790908521.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4904790908521"
+        "yahoo_min_price": 8980,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612110707.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612110707"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4904790908521"
+      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612110707"
     },
     {
       "id": "tarts-brunch-brother-charm-2",
