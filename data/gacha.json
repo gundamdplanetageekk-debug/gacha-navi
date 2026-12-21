@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T17:54:31+09:00",
+  "updated_at": "2026-12-22T06:55:09+09:00",
   "count": 206,
   "items": [
     {
@@ -2055,12 +2055,12 @@
       "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901683",
       "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901683",
       "market": {
-        "yahoo_min_price": 3480,
-        "yahoo_count": 2,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/suns-online-store/kp-suns-0069.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/suns-online-store_kp-suns-0069"
+        "yahoo_min_price": 7980,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612141010.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612141010"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/suns-online-store_kp-suns-0069"
+      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612141010"
     },
     {
       "id": "takara-haikyu-katazun-chugaku-2",
@@ -2322,7 +2322,7 @@
       "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912641",
       "market": {
         "yahoo_min_price": 1480,
-        "yahoo_count": 4,
+        "yahoo_count": 5,
         "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4904790912641.html",
         "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4904790912641"
       },
@@ -2925,14 +2925,7 @@
       ],
       "search_keyword": "タヌキとキツネ フロッキーめじるしガチャマスコット 全5種",
       "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910449",
-      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910449",
-      "market": {
-        "yahoo_min_price": 1680,
-        "yahoo_count": 3,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3812tta5.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812tta5"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812tta5"
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910449"
     },
     {
       "id": "kenele-youkai-ningen-bem",
@@ -3774,7 +3767,14 @@
         "ガシャポン"
       ],
       "search_keyword": "けいおん! めじるしアクセサリー",
-      "source_url": "https://www.toy-people.com/jp/release-date/202612"
+      "source_url": "https://www.toy-people.com/jp/release-date/202612",
+      "market": {
+        "yahoo_min_price": 2600,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/toysanta/g-5lk2001a9u-006-59970.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/toysanta_g-5lk2001a9u-006-59970"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/toysanta_g-5lk2001a9u-006-59970"
     },
     {
       "id": "takara-pooh-likenui",
@@ -3964,7 +3964,7 @@
       "official_url": "https://kitan.jp/products/kinokohamster_mc/",
       "market": {
         "yahoo_min_price": 1900,
-        "yahoo_count": 2,
+        "yahoo_count": 1,
         "yahoo_url": "https://store.shopping.yahoo.co.jp/toysanta/g-5ljz001al7-007-60379.html",
         "image": "https://item-shopping.c.yimg.jp/i/j/toysanta_g-5ljz001al7-007-60379"
       },
@@ -4384,12 +4384,12 @@
       "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y913075",
       "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y913075",
       "market": {
-        "yahoo_min_price": 2600,
-        "yahoo_count": 3,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/amyu-mustore/c2612154.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612154"
+        "yahoo_min_price": 2380,
+        "yahoo_count": 4,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4904790913075.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4904790913075"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612154"
+      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4904790913075"
     },
     {
       "id": "tarts-carebears-illit",
