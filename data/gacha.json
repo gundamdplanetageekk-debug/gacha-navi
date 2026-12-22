@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:09:49+09:00",
+  "updated_at": "2026-12-23T06:53:54+09:00",
   "count": 490,
   "items": [
     {
@@ -164,12 +164,12 @@
       "search_keyword": "ケチャップマン2 フィギュアマスコット +めじるし",
       "source_url": "https://gachanavi.com/releases/2027-04",
       "market": {
-        "yahoo_min_price": 2200,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3904stsa5.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3904stsa5"
+        "yahoo_min_price": 1800,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4589675718619.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4589675718619"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3904stsa5"
+      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4589675718619"
     },
     {
       "id": "bandai-shinchan-yakiniku-road",
@@ -1522,7 +1522,14 @@
         "Luce"
       ],
       "search_keyword": "Luce めじるしコレクション 全4種",
-      "source_url": "https://gacha-island.jp/58160/"
+      "source_url": "https://gacha-island.jp/58160/",
+      "market": {
+        "yahoo_min_price": 1400,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3903blu3.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3903blu3"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3903blu3"
     },
     {
       "id": "toyscabin-b86cff33",
@@ -3598,14 +3605,7 @@
         "プリキュアオールスターズ"
       ],
       "search_keyword": "プリキュアオールスターズ Q posket ミニチュアコレクション3",
-      "source_url": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_202701/",
-      "market": {
-        "yahoo_min_price": 2100,
-        "yahoo_count": 2,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/suns-online-store/cn-hw48-we3f.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/suns-online-store_cn-hw48-we3f"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/suns-online-store_cn-hw48-we3f"
+      "source_url": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_202701/"
     },
     {
       "id": "bandai-3705974e",
@@ -4993,7 +4993,14 @@
         "NEIGHBORHOOD"
       ],
       "search_keyword": "NEIGHBORHOOD x MEDICOM TOY MINIATURE COLLECTION",
-      "source_url": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_202701/"
+      "source_url": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_202701/",
+      "market": {
+        "yahoo_min_price": 12980,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202609041414.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202609041414"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202609041414"
     },
     {
       "id": "bandai-miniteen-pukkuri-mejirushi",
@@ -5360,12 +5367,12 @@
       "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901683",
       "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901683",
       "market": {
-        "yahoo_min_price": 7980,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612141010.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612141010"
+        "yahoo_min_price": 3480,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/suns-online-store/kp-suns-0069.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/suns-online-store_kp-suns-0069"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612141010"
+      "image": "https://item-shopping.c.yimg.jp/i/j/suns-online-store_kp-suns-0069"
     },
     {
       "id": "takara-haikyu-katazun-chugaku-2",
@@ -6889,7 +6896,14 @@
       ],
       "search_keyword": "ハイキュー!! ぬいっちマスコット キーホルダー 全4種",
       "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905773",
-      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905773"
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905773",
+      "market": {
+        "yahoo_min_price": 1500,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4904790905773.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4904790905773"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4904790905773"
     },
     {
       "id": "tarts-nontan-yurayura",
@@ -7077,14 +7091,7 @@
       ],
       "search_keyword": "ディズニープリンセス ひみつのお茶会 全8種",
       "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901942",
-      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901942",
-      "market": {
-        "yahoo_min_price": 7980,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612100303.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612100303"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612100303"
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901942"
     },
     {
       "id": "bandai-disney-bonbondrop-charm",
@@ -7176,7 +7183,14 @@
       ],
       "search_keyword": "タヌキとキツネ フロッキーめじるしガチャマスコット 全5種",
       "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910449",
-      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910449"
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910449",
+      "market": {
+        "yahoo_min_price": 1680,
+        "yahoo_count": 3,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3812tta5.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812tta5"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812tta5"
     },
     {
       "id": "kenele-youkai-ningen-bem",
@@ -7253,7 +7267,7 @@
       "source_url": "https://toysanta.jp/2026/11/30/cl202612/",
       "market": {
         "yahoo_min_price": 1800,
-        "yahoo_count": 5,
+        "yahoo_count": 4,
         "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4904790906527.html",
         "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4904790906527"
       },
@@ -7980,7 +7994,14 @@
       ],
       "search_keyword": "カプセルプラレール しあわせのドクターイエロー大集合スペシャル編 全15種",
       "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912160",
-      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912160"
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912160",
+      "market": {
+        "yahoo_min_price": 15980,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612222424.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612222424"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612222424"
     },
     {
       "id": "bandai-capchara-pandorobou-2",
@@ -8360,14 +8381,7 @@
         "ぼくわたチャンネル"
       ],
       "search_keyword": "ぼくわたチャンネル めじるしマスコット 全6種",
-      "source_url": "https://gacha-island.jp/release202612/",
-      "market": {
-        "yahoo_min_price": 2266,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/zaccama/gacha-202612-030.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/zaccama_gacha-202612-030"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/zaccama_gacha-202612-030"
+      "source_url": "https://gacha-island.jp/release202612/"
     },
     {
       "id": "kenele-berobero-omamori",
@@ -8506,12 +8520,12 @@
       "search_keyword": "にゃんこキッチン+ はじめてのお料理 全6種",
       "source_url": "https://capsule-navi.com/products/tarlin-2aa19f5e/",
       "market": {
-        "yahoo_min_price": 2380,
+        "yahoo_min_price": 2430,
         "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/modelbase-z/15r012603.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/modelbase-z_15r012603"
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/zaccama/gacha-202612-046.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/zaccama_gacha-202612-046"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/modelbase-z_15r012603"
+      "image": "https://item-shopping.c.yimg.jp/i/j/zaccama_gacha-202612-046"
     },
     {
       "id": "tarts-tsunaaring-jujutsu-kogane",
@@ -8808,14 +8822,7 @@
       ],
       "search_keyword": "くまのプーさん Likeぬいマスコット 全4種",
       "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904318",
-      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904318",
-      "market": {
-        "yahoo_min_price": 2980,
-        "yahoo_count": 3,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4904790904318.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4904790904318"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4904790904318"
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904318"
     },
     {
       "id": "kitan-kireina-kurage-mc",
@@ -9048,7 +9055,7 @@
       "official_url": "https://kitan.jp/products/kinokohamster_mc/",
       "market": {
         "yahoo_min_price": 1900,
-        "yahoo_count": 1,
+        "yahoo_count": 2,
         "yahoo_url": "https://store.shopping.yahoo.co.jp/toysanta/g-5ljz001al7-007-60379.html",
         "image": "https://item-shopping.c.yimg.jp/i/j/toysanta_g-5ljz001al7-007-60379"
       },
@@ -9294,7 +9301,14 @@
       ],
       "search_keyword": "TVアニメ『しゅごキャラ!』集合!マスコット 全4種",
       "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906145",
-      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906145"
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906145",
+      "market": {
+        "yahoo_min_price": 6480,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612040808.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612040808"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612040808"
     },
     {
       "id": "bandai-286d4a71",
@@ -9625,14 +9639,7 @@
         "ICCHI"
       ],
       "search_keyword": "ICCHI 全5種",
-      "source_url": "https://capsule-navi.com/products/icchi/",
-      "market": {
-        "yahoo_min_price": 1800,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3904riq1.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3904riq1"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3904riq1"
+      "source_url": "https://capsule-navi.com/products/icchi/"
     },
     {
       "id": "bandai-ea31bf75",
@@ -9824,12 +9831,12 @@
       "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y913075",
       "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y913075",
       "market": {
-        "yahoo_min_price": 2380,
-        "yahoo_count": 4,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4904790913075.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4904790913075"
+        "yahoo_min_price": 2600,
+        "yahoo_count": 3,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/amyu-mustore/c2612154.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612154"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4904790913075"
+      "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612154"
     },
     {
       "id": "tarts-e610fa6c",
@@ -9958,12 +9965,12 @@
       "search_keyword": "ATC 戦国武将 めじるしマスコット 全5種",
       "source_url": "https://www.toy-people.com/jp/?p=117403",
       "market": {
-        "yahoo_min_price": 2520,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/zaccama/gacha-202612-038.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/zaccama_gacha-202612-038"
+        "yahoo_min_price": 2000,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/amyu-mustore/c2612040.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612040"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/zaccama_gacha-202612-038"
+      "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612040"
     },
     {
       "id": "bandai-c6542730",
