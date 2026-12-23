@@ -52,11 +52,18 @@ jobs:
             echo "変更なし"
           else
             git commit -m "chore(data): 自動更新 $(TZ=Asia/Tokyo date +'%Y-%m-%d')"
-            # 同時刻に別の更新が入っていても失敗しないよう、最新を取り込んでから push（最大3回）
+            # 実行中に別の更新が入っていたら、最新の状態に今回のデータを載せてページを作り直してから push（最大3回）
             for i in 1 2 3; do
-              git pull --rebase origin main && git push && break
-              sleep 5
+              git push && exit 0
+              cp data/gacha.json data/placeholder_images.json "$RUNNER_TEMP/"
+              git fetch origin main && git reset --hard origin/main
+              cp "$RUNNER_TEMP/gacha.json" "$RUNNER_TEMP/placeholder_images.json" data/
+              python scripts/build_pages.py
+              git add -A data items month maker theme guide about.html 404.html index.html sitemap.xml robots.txt
+              git diff --cached --quiet && exit 0
+              git commit -m "chore(data): 自動更新 $(TZ=Asia/Tokyo date +'%Y-%m-%d')"
             done
+            exit 1
           fi
 
       # （任意）Cloudflare Pages / Vercel の Deploy Hook を使う場合だけ Secrets に DEPLOY_HOOK_URL を登録

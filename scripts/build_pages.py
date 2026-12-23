@@ -259,12 +259,16 @@ def item_page(item: dict, items: list[dict], cfg: dict, today: datetime, ctx: di
 def update_index(src: str, nav: dict, today: datetime) -> str:
     """トップページの「まとめページ」リンク集と、今月・来月へのショートカットを最新にする"""
     now = today.strftime("%Y-%m")
+    y0, m0 = today.year, today.month
     y, m = today.year + today.month // 12, today.month % 12 + 1
     have = {h for _, h in nav["month"]}
     quick = [(f"{lab}（{int(k[5:])}月）の新作", f"/month/{k}") for lab, k in (("今月", now), ("来月", f"{y}-{m:02d}")) if f"/month/{k}" in have]
     quick += [("コンプ確率計算", "/guide/complete"), ("ガチャの読み物", "/guide/")]
     blocks = "".join(f"<h3>{t}</h3>{hubs.pills(nav[k])}" for t, k in
                      (("発売月から探す", "month"), ("作品・テーマから探す", "theme"), ("メーカーから探す", "maker")))
+    # タイトルに今の年月を入れる（「今月のガチャガチャ」「新作 予定」で探す人向け）
+    title = f"ガチャガチャ新作カレンダー【{y0}年{m0}月・{m}月の発売予定】｜ガチャ新作カレンダー＆コンプ予約ナビ"
+    src = re.sub(r"<title>.*?</title>", lambda _: f"<title>{title}</title>", src, count=1, flags=re.S)
     for tag, body in (("ITEM_LINKS", blocks), ("QUICK_NAV", "".join(f'<a href="{h}">{esc(t)}</a>' for t, h in quick))):
         src = re.sub(rf"<!--{tag}_START-->.*?<!--{tag}_END-->", lambda _: f"<!--{tag}_START-->{body}<!--{tag}_END-->", src, flags=re.S)
     return src

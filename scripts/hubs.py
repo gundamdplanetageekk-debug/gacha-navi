@@ -147,7 +147,7 @@ def build(items: list[dict], cats: list[dict], cfg: dict, today: datetime) -> tu
     for m in months:
         its = by_month[m]
         mk = Counter(i["maker"] for i in its).most_common(3)
-        lead = (f"{month_label(m)}に発売{'予定' if m >= now else 'された'}のガチャ（カプセルトイ）を{len(its)}件まとめました。"
+        lead = (f"{month_label(m)}に発売{'予定' if m >= now else 'された'}のガチャガチャ（カプセルトイ）を{len(its)}件まとめました。"
                 f"掲載数が多いのは{'、'.join(f'{a}（{b}件）' for a, b in mk)}。{price_facts(its)}")
         i = months.index(m)
         nb = [(f"← {month_label(months[i-1])}", f"/month/{months[i-1]}")] if i else []
@@ -155,10 +155,10 @@ def build(items: list[dict], cats: list[dict], cfg: dict, today: datetime) -> tu
         secs = "".join(f"<h2>{esc(g)}（{len(x)}件）</h2>{tiles(x, show_month=False)}" for g, x in
                        sorted(((g, [i for i in its if i['genre'] == g]) for g in {i['genre'] for i in its}), key=lambda t: (-len(t[1]), t[0])))
         out[f"month/{m}"] = page(
-            cfg, path=f"month/{m}", title=f"{month_label(m)}発売のガチャ新作一覧【{len(its)}件】｜カプセルトイ発売カレンダー",
+            cfg, path=f"month/{m}", title=f"{month_label(m)}のガチャガチャ新作一覧【{len(its)}件】｜発売予定スケジュール",
             desc=f"{month_label(m)}発売のガチャガチャ（カプセルトイ）新作{len(its)}件を価格・種類数・写真つきで一覧に。{mk[0][0]}ほか各メーカーの新作をジャンル別に探せます。",
             crumbs=[(f"{month_label(m)}のガチャ新作", f"/month/{m}")], ld=[item_list_ld(cfg, its)],
-            body=f"<h1>{month_label(m)}発売のガチャ新作一覧</h1><p class=lead>{esc(lead)}</p>{pills(nb)}{secs}{more}")
+            body=f"<h1>{month_label(m)}のガチャガチャ新作・発売スケジュール</h1><p class=lead>{esc(lead)}</p>{pills(nb)}{secs}{more}")
 
     def grouped(its: list[dict], **kw) -> str:
         ms = sorted({i["release"] for i in its})
@@ -171,20 +171,20 @@ def build(items: list[dict], cats: list[dict], cfg: dict, today: datetime) -> tu
         nxt = sum(i["release"] > now for i in its)
         slug = MAKER_SLUGS[m]
         out[f"maker/{slug}"] = page(
-            cfg, path=f"maker/{slug}", title=f"{m}のガチャ新作・発売予定一覧【{n}件】",
+            cfg, path=f"maker/{slug}", title=f"{m}のガチャガチャ新作・発売予定一覧【{n}件】",
             desc=f"{m}のガチャガチャ（カプセルトイ）新作・発売予定{n}件を発売月別に一覧。価格・種類数・ラインナップと、全種コンプセットの探し方もチェックできます。",
             crumbs=[(m, f"/maker/{slug}")], ld=[item_list_ld(cfg, its)],
-            body=f"<h1>{esc(m)}のガチャ新作・発売予定</h1><p class=lead>{esc(m)}のカプセルトイを{n}件掲載中（来月以降の発売予定は{nxt}件）。{price_facts(its)}</p>"
+            body=f"<h1>{esc(m)}のガチャガチャ新作・発売予定</h1><p class=lead>{esc(m)}のカプセルトイを{n}件掲載中（来月以降の発売予定は{nxt}件）。{price_facts(its)}</p>"
                  f"{grouped(its, show_maker=False)}{more}")
 
     for c, its in themes:
         slug, label = theme_slug(c), c["label"]
         mk = Counter(i["maker"] for i in its).most_common(3)
         out[f"theme/{slug}"] = page(
-            cfg, path=f"theme/{slug}", title=f"{label}のガチャ新作・発売予定まとめ【{len(its)}件】",
+            cfg, path=f"theme/{slug}", title=f"{label}のガチャガチャ新作・発売予定まとめ【{len(its)}件】",
             desc=f"{label}のガチャガチャ（カプセルトイ）新作・発売予定{len(its)}件を発売月別にまとめました。価格・全何種か・写真を一覧でチェックできます。",
             crumbs=[(label, f"/theme/{slug}")], ld=[item_list_ld(cfg, its)],
-            body=f"<h1>{esc(label)}のガチャ新作・発売予定</h1><p class=lead>{esc(label)}に関連するカプセルトイを{len(its)}件掲載中。メーカーは{esc('、'.join(f'{a}（{b}件）' for a, b in mk))}など。{price_facts(its)}</p>"
+            body=f"<h1>{esc(label)}のガチャガチャ新作・発売予定</h1><p class=lead>{esc(label)}に関連するカプセルトイを{len(its)}件掲載中。メーカーは{esc('、'.join(f'{a}（{b}件）' for a, b in mk))}など。{price_facts(its)}</p>"
                  f"{grouped(its)}{more}")
 
     out.update(guides(items, cfg, more))
@@ -199,7 +199,7 @@ def guides(items: list[dict], cfg: dict, more: str) -> dict[str, str]:
         f"<td>{round(expected_pulls(n) * 400, -2):,.0f}円</td></tr>" for n in range(3, 13))
     G = [("ガチャの読み物", "/guide/")]
     out["guide/complete"] = page(
-        cfg, path="guide/complete", title="ガチャのコンプ確率計算ツール｜全種そろうまで何回？いくらかかる？",
+        cfg, path="guide/complete", title="ガチャガチャのコンプ確率計算ツール｜全種そろうまで何回？いくらかかる？",
         desc="ガチャガチャを全種コンプするまでの平均回数・費用と、「あと何回でそろう確率」を計算できる無料ツール。全3〜12種の早見表つき。",
         crumbs=G + [("コンプ確率計算ツール", "/guide/complete")],
         body=f"""<h1>ガチャのコンプ確率計算ツール</h1>
@@ -252,7 +252,7 @@ def guides(items: list[dict], cfg: dict, more: str) -> dict[str, str]:
 <p>欲しいのが1〜2種だけなら、単品で買うか、店頭で何回か回すほうが安く済むことがあります。何が出るか分からない楽しさが目的なら、予算を決めて回すのもガチャらしい選び方です。</p>{more}""")
 
     out["guide/where"] = page(
-        cfg, path="guide/where", title="ガチャの新作はどこで回せる？目当ての商品の探し方",
+        cfg, path="guide/where", title="ガチャガチャの新作はどこで回せる？目当ての商品の探し方",
         desc="欲しいガチャガチャがどこの店にあるか調べる方法を、バンダイ公式の取扱店検索、大型専門店、SNSの順に紹介。見つからないときの選択肢もまとめました。",
         crumbs=G + [("お店での探し方", "/guide/where")],
         body=f"""<h1>ガチャの新作はどこで回せる？目当ての商品の探し方</h1>
