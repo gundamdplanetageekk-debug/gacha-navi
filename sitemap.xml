@@ -1,6 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://gacha-navi.pages.dev/</loc><lastmod>2026-12-23</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/month/2026-09</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/month/2026-10</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/month/2026-11</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/month/2026-12</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/month/2027-01</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/month/2027-02</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/month/2027-03</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/month/2027-04</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/month/2027-05</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/maker/bandai</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/maker/takaratomy-arts</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/maker/kenelephant</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/maker/amuse</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/maker/bushiroad-creative</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/maker/yumeya</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/maker/tarlin</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/maker/hotline</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/maker/bright-link</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/maker/rainbow</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/maker/qualia</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/maker/toys-cabin</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/maker/stand-stones</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/maker/benelic</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/maker/kitan-club</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/maker/peanuts-club</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/maker/ip4</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/maker/furyu</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/theme/sanrio</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/theme/mejirushi</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/theme/pokemon</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/theme/jump</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/theme/artist</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/theme/gundam</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/theme/tokusatsu</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/theme/disney</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/theme/retro</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/theme/miniature</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/theme/brand</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/guide/complete</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/guide/comp-set</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/guide/where</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/guide/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gacha-navi.pages.dev/items/kenele-yokoo-tadanori-mymark</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/brightlink-denwanko</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/kenele-berotan-pouch</loc><changefreq>weekly</changefreq></url>
@@ -289,7 +331,6 @@
   <url><loc>https://gacha-navi.pages.dev/items/takara-persona3r-katazun-1</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/takara-haikyu-katazun-chugaku-2</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/tarts-toystory5-katazun2</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://gacha-navi.pages.dev/items/auto-b0d2bdd25c</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/tarts-c3b87eba</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/tarts-3fec9adc</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/tarts-c10bd85e</loc><changefreq>weekly</changefreq></url>

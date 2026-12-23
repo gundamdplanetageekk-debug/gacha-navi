@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ガチャのコンプ確率計算ツール｜全種そろうまで何回？いくらかかる？</title>
+<meta name="description" content="ガチャガチャを全種コンプするまでの平均回数・費用と、「あと何回でそろう確率」を計算できる無料ツール。全3〜12種の早見表つき。">
+<link rel="canonical" href="https://gacha-navi.pages.dev/guide/complete">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ガチャ新作カレンダー＆コンプ予約ナビ">
+<meta property="og:title" content="ガチャのコンプ確率計算ツール｜全種そろうまで何回？いくらかかる？">
+<meta property="og:description" content="ガチャガチャを全種コンプするまでの平均回数・費用と、「あと何回でそろう確率」を計算できる無料ツール。全3〜12種の早見表つき。">
+<meta property="og:url" content="https://gacha-navi.pages.dev/guide/complete">
+<meta property="og:image" content="https://gacha-navi.pages.dev/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ff5a5f">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/page.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://gacha-navi.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "ガチャの読み物", "item": "https://gacha-navi.pages.dev/guide/"}, {"@type": "ListItem", "position": 3, "name": "コンプ確率計算ツール", "item": "https://gacha-navi.pages.dev/guide/complete"}]}</script>
+</head>
+<body>
+<div class="top"><div class="wrap"><a href="/">ガチャ新作カレンダー＆コンプ予約ナビ<small>ガチャ新作をダブる前にチェック</small></a></div></div>
+<main class="wrap">
+  <nav class="crumb"><a href="/">トップ</a> › <a href="/guide/">ガチャの読み物</a> › コンプ確率計算ツール</nav>
+<h1>ガチャのコンプ確率計算ツール</h1>
+<p class=lead>種類数と価格を入れると、全種そろうまでの回数と費用の目安が出ます。すでに持っている種類がある場合も計算できます。</p>
+<section class="calc" id="calc">
+  <div class="fields">
+    <label>全部で何種類？<input id="cn" type="number" inputmode="numeric" min="1" max="40" value="5"></label>
+    <label>1回の価格（円）<input id="cp" type="number" inputmode="numeric" min="0" step="100" value="400"></label>
+    <label>もう持っている種類<input id="ck" type="number" inputmode="numeric" min="0" max="40" value="0"></label>
+    <label>あと何回まわす？<input id="ct" type="number" inputmode="numeric" min="0" max="500" value="10"></label>
+  </div>
+  <output id="cres" aria-live="polite"></output>
+</section>
+<h2>種類数別の早見表</h2>
+<div class="scroll"><table class="grid-t"><tr><th>種類数</th><th>平均</th><th>50%の人がそろう</th><th>90%の人がそろう</th><th>平均の費用<br>（1回400円）</th></tr><tr><th>全3種</th><td>5.5回</td><td>5回</td><td>9回</td><td>2,200円</td></tr><tr><th>全4種</th><td>8.3回</td><td>7回</td><td>13回</td><td>3,300円</td></tr><tr><th>全5種</th><td>11.4回</td><td>10回</td><td>18回</td><td>4,600円</td></tr><tr><th>全6種</th><td>14.7回</td><td>13回</td><td>23回</td><td>5,900円</td></tr><tr><th>全7種</th><td>18.2回</td><td>17回</td><td>28回</td><td>7,300円</td></tr><tr><th>全8種</th><td>21.7回</td><td>20回</td><td>33回</td><td>8,700円</td></tr><tr><th>全9種</th><td>25.5回</td><td>23回</td><td>38回</td><td>10,200円</td></tr><tr><th>全10種</th><td>29.3回</td><td>27回</td><td>44回</td><td>11,700円</td></tr><tr><th>全11種</th><td>33.2回</td><td>31回</td><td>50回</td><td>13,300円</td></tr><tr><th>全12種</th><td>37.2回</td><td>35回</td><td>55回</td><td>14,900円</td></tr></table></div>
+<h2>最後の1種がなかなか出ない理由</h2>
+<p>1個目は何が出ても「持っていない種類」ですが、残りが1種になると、全5種なら当たりは5回に1回だけです。平均でみると、最後の1種を引くだけで5回かかります。そろうほどダブりが増えるので、費用の多くは終盤にかかります。</p>
+<p>そのため「途中まで回して、残りは交換するか単品で買う」「最初から全種セットを買う」という選び方もあります。セットの見方は<a href="/guide/comp-set">コンプセットの選び方</a>にまとめました。</p>
+<h2>計算の前提</h2>
+<ul><li>どの種類も同じ確率で出て、毎回の結果が前の結果に影響されないものとして計算しています。</li>
+<li>実際の機械は中身の数に限りがあり、入り方にも偏りがあるので、結果は前後します。シークレットや封入数の少ない種類がある商品では、この計算より多くかかります。</li></ul>
+<script src="/assets/calc.js"></script><h2>発売月から探す</h2><div class="pills"><a href="/month/2026-12">2026年12月（220）</a><a href="/month/2027-01">2027年1月（130）</a><a href="/month/2027-02">2027年2月（67）</a><a href="/month/2027-03">2027年3月（64）</a><a href="/month/2027-04">2027年4月（17）</a><a href="/month/2027-05">2027年5月（1）</a></div><h2>作品・テーマから探す</h2><div class="pills"><a href="/theme/sanrio">サンリオ（36）</a><a href="/theme/mejirushi">めじるしアクセサリー（73）</a><a href="/theme/pokemon">ポケモン（5）</a><a href="/theme/jump">ジャンプ作品（22）</a><a href="/theme/artist">作家・アート（21）</a><a href="/theme/gundam">ガンダム（8）</a><a href="/theme/tokusatsu">ウルトラマン・特撮（14）</a><a href="/theme/disney">ディズニー・ピクサー（8）</a><a href="/theme/retro">昭和・平成レトロ（13）</a><a href="/theme/miniature">ミニチュア（32）</a><a href="/theme/brand">企業コラボ（5）</a></div><h2>メーカーから探す</h2><div class="pills"><a href="/maker/bandai">バンダイ（136）</a><a href="/maker/takaratomy-arts">タカラトミーアーツ（73）</a><a href="/maker/kenelephant">ケンエレファント（57）</a><a href="/maker/amuse">アミューズ（23）</a><a href="/maker/bushiroad-creative">ブシロードクリエイティブ（20）</a><a href="/maker/yumeya">夢屋（18）</a><a href="/maker/tarlin">ターリン・インターナショナル（17）</a><a href="/maker/hotline">ホットライン（15）</a><a href="/maker/bright-link">ブライトリンク（13）</a><a href="/maker/rainbow">レインボー（11）</a><a href="/maker/qualia">クオリア（11）</a><a href="/maker/toys-cabin">トイズキャビン（11）</a><a href="/maker/stand-stones">スタンド・ストーンズ（10）</a><a href="/maker/benelic">ベネリック（10）</a><a href="/maker/kitan-club">キタンクラブ（10）</a><a href="/maker/peanuts-club">ピーナッツクラブ（6）</a><a href="/maker/ip4">アイピーフォー（6）</a><a href="/maker/furyu">フリュー（6）</a></div>
+  <a class="back" href="/">ガチャ新作カレンダーをすべて見る →</a>
+</main>
+<footer><div class="wrap">
+  <p class="flinks"><a href="/guide/">ガチャの読み物</a><a href="/guide/complete">コンプ確率計算</a><a href="/about">運営・プライバシー</a></p>
+  <p><b>PR</b> 当サイトはアフィリエイト広告（楽天アフィリエイト、Amazonアソシエイト、バリューコマース）を利用しています。Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。</p>
+  <p>発売時期・価格・ラインナップは変更になる場合があります。最新情報は各メーカー公式サイトでご確認ください。コンプセットは販売店が独自に組んだセット商品です。</p>
+  <p><a href="https://developers.rakuten.com/" target="_blank" rel="noopener">Supported by Rakuten Developers</a></p>
+  <p>© ガチャ新作カレンダー＆コンプ予約ナビ</p>
+</div></footer>
+</body>
+</html>

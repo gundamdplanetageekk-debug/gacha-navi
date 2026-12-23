@@ -13,6 +13,9 @@ gacha-navi/
 ├── sitemap.xml / robots.txt      … 検索エンジン向け（自動生成）
 ├── og.png                        … SNSシェア時のサムネイル画像
 ├── scripts/build_pages.py        … 商品ページ・サイトマップを生成
+├── month/ maker/ theme/          … 発売月・メーカー・作品別のまとめページ（自動生成）
+├── guide/ about.html 404.html    … 読み物・コンプ確率計算ツール・運営情報（scripts/hubs.py で生成）
+├── scripts/catalog.py            … メーカー名の統一、箱売り価格の除外などの共通ルール
 ├── scripts/fetch_gacha.py        … 楽天APIからコンプセット情報を取得（標準ライブラリのみ）
 └── .github/workflows/update.yml  … 毎日 cron（06:17 JST）＋手動実行
 ```

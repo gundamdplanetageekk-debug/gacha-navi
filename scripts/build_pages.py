@@ -4,7 +4,8 @@
 
   - items/<id>.html     商品ごとの個別ページ（検索流入用）
   - sitemap.xml / robots.txt
-  - index.html          全商品へのリンク一覧（クローラー用）と予備データを最新化
+  - month/ maker/ theme/ guide/  まとめページと読み物（hubs.py）
+  - index.html          まとめページへのリンクを最新化
 
 アフィリエイトIDやサイトURLは index.html 冒頭の CONFIG から読み取るので、
 設定は今までどおり CONFIG の1か所だけで済みます。標準ライブラリのみで動作します。
@@ -17,6 +18,9 @@ import re
 import urllib.parse
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+import hubs
+from catalog import MAKER_SLUGS, expected_pulls, item_text, norm
 
 JST = timezone(timedelta(hours=9))
 ROOT = Path(__file__).resolve().parent.parent
@@ -103,7 +107,7 @@ def where_section(item: dict, cfg: dict) -> str:
     <p>カプセルトイの設置状況はお店ごとに違い、発売直後は売り切れも多いです。お店で回したい人は、近くのガチャガチャ専門店をGoogleマップでチェックしてみてください（スマホなら現在地のまわりが表示されます）。</p>
     <div class="store-btns">{''.join(btns)}</div>
     <p class="note">見つからない・何度回してもダブる…という場合は、全種コンプセットが確実です。</p>
-    <a class="shop rakuten wide" rel="sponsored noopener" target="_blank" href="{esc(rakuten_url(item, cfg))}">楽天で全種コンプセットを探す →</a>
+    <a class="shop rakuten wide" rel="sponsored noopener" target="_blank" href="{esc(rakuten_url(item, cfg))}">【PR】楽天で全種コンプセットを探す →</a>
   </section>"""
 
 
@@ -114,58 +118,15 @@ def official_link(item: dict) -> tuple[str, str] | None:
     return None
 
 
-def expected_pulls(n: int) -> float:
-    return n * sum(1 / i for i in range(1, n + 1))
-
-
 def month_label(ym: str) -> str:
     y, m = ym.split("-")
     return f"{y}年{int(m)}月"
 
 
 # ------------------------------------------------------------------ 個別ページ
-PAGE_CSS = """
-:root{--bg:#fff8f3;--ink:#2b2420;--sub:#7a6d65;--line:#f0e3da;--brand:#ff5a5f;--brand-d:#e0444a;--accent:#ffb400}
-*{box-sizing:border-box}body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
-a{color:inherit}.wrap{max-width:760px;margin:0 auto;padding:0 14px}
-.top{background:linear-gradient(135deg,#ff5a5f,#ff8a5b);color:#fff;padding:12px 0}
-.top a{text-decoration:none;font-weight:bold}.top small{display:block;font-size:.7rem;opacity:.9}
-.crumb{font-size:.75rem;color:var(--sub);margin:12px 0}.crumb a{color:var(--sub)}
-.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 2px 10px rgba(80,40,20,.07)}
-.thumb{aspect-ratio:16/10;background:#fdeee6;display:flex;align-items:center;justify-content:center}
-.thumb img{width:100%;height:100%;object-fit:contain;background:#fff}
-.capsule{width:120px;height:120px;border-radius:50%;background:var(--accent);position:relative;overflow:hidden}
-.capsule::after{content:"";position:absolute;left:0;right:0;bottom:0;height:50%;background:#fff}
-.body{padding:16px}
-h1{font-size:1.3rem;line-height:1.4;margin:4px 0 10px}
-.badge{display:inline-block;font-size:.72rem;font-weight:bold;border-radius:6px;padding:2px 8px;background:var(--accent);color:#3a2a00;margin-right:4px}
-table{width:100%;border-collapse:collapse;font-size:.88rem;margin:10px 0}
-th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}th{width:7em;color:var(--sub);font-weight:normal}
-.dupe{background:#fff4e0;border-left:4px solid var(--accent);border-radius:8px;padding:10px 12px;font-size:.88rem;margin:12px 0}
-.dupe strong{color:#b56b00}.market{color:#2bb5a0;font-weight:bold;font-size:.88rem}
-.cta-copy{font-weight:bold;color:var(--brand-d);margin:14px 0 8px}
-.shops{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
-.shop{display:flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;color:#fff;border-radius:12px;padding:10px 4px;font-weight:bold;font-size:.85rem;line-height:1.3;min-height:54px;text-align:center}
-.shop small{font-weight:normal;font-size:.7rem;opacity:.9}.rakuten{background:#bf0000}.amazon{background:#232f3e}.amazon small{color:#ff9900;opacity:1}.yahoo{background:#ff0033}
-.official-btn{display:block;text-align:center;margin-top:10px;border:1.5px solid var(--line);border-radius:12px;padding:10px;font-size:.85rem;font-weight:bold;text-decoration:none;background:#fffdfb}
-.share{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}.sns{border-radius:999px;padding:6px 14px;font-size:.8rem;font-weight:bold;text-decoration:none;color:#fff}.x{background:#000}.line{background:#06c755}.threads{background:#101010}.insta{background:linear-gradient(45deg,#f9ce34,#ee2a7b 50%,#6228d7);border:none;cursor:pointer;font-family:inherit}
-.src{font-size:.75rem;color:var(--sub);text-align:right}
-h2{font-size:1.05rem;margin:28px 0 10px}
-.rel{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.rel a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px;text-decoration:none;font-size:.85rem;line-height:1.4}
-.rel a span{display:block;color:var(--sub);font-size:.72rem;margin-top:4px}
-.where{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:18px}
-.where h2{margin:0 0 8px}.where p{font-size:.85rem;margin:0 0 10px}.where .note{color:var(--sub);font-size:.8rem;margin-top:12px}
-.store-btns{display:flex;flex-wrap:wrap;gap:8px}
-.store-btns a{border:1.5px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.8rem;text-decoration:none;background:#fffdfb}
-.store-btns a.main{background:var(--ink);color:#fff;border-color:var(--ink);font-weight:bold}
-.shop.wide{display:block;margin-top:6px;padding:12px}
-.back{display:block;text-align:center;margin:24px 0;background:var(--ink);color:#fff;text-decoration:none;border-radius:999px;padding:12px;font-weight:bold}
-footer{background:#2b2420;color:#d9cdc5;font-size:.72rem;padding:20px 0 34px;margin-top:20px}footer p{margin:0 0 8px}
-"""
 
 
-def item_page(item: dict, items: list[dict], cfg: dict, today: datetime) -> str:
+def item_page(item: dict, items: list[dict], cfg: dict, today: datetime, ctx: dict) -> str:
     site, name = cfg["site_url"], item["name"]
     url = f"{site}/items/{item['id']}"
     rel_label = item.get("release_label") or month_label(item["release"])
@@ -178,7 +139,8 @@ def item_page(item: dict, items: list[dict], cfg: dict, today: datetime) -> str:
     img = item.get("image") or (item.get("market") or {}).get("image")
     og_img = img or f"{site}/og.png"
     now_ym = today.strftime("%Y-%m")
-    badge = "予約受付中" if item["release"] > now_ym else ("今月発売" if item["release"] == now_ym else "発売中")
+    selling = any((item.get("market") or {}).get(f"{s}_min_price") for s in ("rakuten", "yahoo"))
+    badge = ("予約受付中" if selling else "発売予定") if item["release"] > now_ym else ("今月発売" if item["release"] == now_ym else "発売中")
 
     rows = [("メーカー", esc(item["maker"])), ("ジャンル", esc(item["genre"])), ("発売時期", esc(rel_label)),
             ("価格", esc(f"1回{item['price']}円（税込）") if item.get("price") else "未発表"),
@@ -190,9 +152,10 @@ def item_page(item: dict, items: list[dict], cfg: dict, today: datetime) -> str:
     dupe = ""
     if item.get("kinds") and item["kinds"] >= 2:
         p = expected_pulls(item["kinds"])
-        cost = f"（約{round(p) * item['price']:,}円）" if item.get("price") else ""
+        calc = f"/guide/complete?n={item['kinds']}" + (f"&amp;p={item['price']}" if item.get("price") else "")
+        cost = f"（約{round(p * item['price'], -2):,.0f}円）" if item.get("price") else ""
         dupe = (f'<div class="dupe">自力で全{item["kinds"]}種そろえるには<strong>平均約{p:.1f}回</strong>{cost}かかる計算です。'
-                f"ダブりが出る前に、全種コンプセットの価格と比べてみましょう。</div>")
+                f"ダブりが出る前に、全種コンプセットの価格と比べてみましょう。<br><a href='{calc}'>持っている種類を入れて計算する →</a></div>")
     m = item.get("market") or {}
     mk = [f'{label} {m.get(k + "_count", 1)}件・{m[k + "_min_price"]:,}円〜'
           for k, label in (("rakuten", "楽天"), ("yahoo", "Yahoo!")) if m.get(k + "_min_price")]
@@ -204,25 +167,28 @@ def item_page(item: dict, items: list[dict], cfg: dict, today: datetime) -> str:
     line_url = "https://social-plugins.line.me/lineit/share?" + urllib.parse.urlencode({"url": url, "text": share_text})
     threads_url = "https://www.threads.com/intent/post?" + urllib.parse.urlencode({"text": share_text, "url": url})
 
-    related = [i for i in items if i["id"] != item["id"] and (i["maker"] == item["maker"] or i["genre"] == item["genre"])]
-    related.sort(key=lambda i: (i["maker"] != item["maker"], abs(int(i["release"].replace("-", "")) - int(item["release"].replace("-", "")))))
-    rel_html = "".join(
-        f'<a href="/items/{esc(i["id"])}">{esc(i["name"])}<span>{esc(i["maker"])}・{esc(i.get("release_label") or month_label(i["release"]))}</span></a>'
-        for i in related[:6])
+    mine = ctx["themes_of"].get(item["id"], set())
+    ym = lambda i: int(i["release"][:4]) * 12 + int(i["release"][5:])
+    def closeness(i):  # 同じ作品 → 同じメーカー → 同じジャンル の順に近いものを出す
+        return (-len(mine & ctx["themes_of"].get(i["id"], set())), i["maker"] != item["maker"], i["genre"] != item["genre"],
+                not i.get("image"), abs(ym(i) - ym(item)), i["name"])
+    related = sorted((i for i in items if i["id"] != item["id"]), key=closeness)[:6]
+    slug = MAKER_SLUGS.get(item["maker"])
+    maker_href = f"/maker/{slug}" if f"maker/{slug}" in ctx["paths"] else f"/?maker={urllib.parse.quote(item['maker'])}"
+    links = [(f"{month_label(item['release'])}発売のガチャ", f"/month/{item['release']}")]
+    links += [(f"{item['maker']}の新作", maker_href)] if maker_href.startswith("/maker") else []
+    links += [(f"{c['label']}のガチャ", f"/theme/{hubs.theme_slug(c)}") for c, h in ctx["themes"] if c["label"] in mine]
+    rel_html = hubs.tiles(related)
 
     ld = {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "トップ", "item": site + "/"},
-            {"@type": "ListItem", "position": 2, "name": item["maker"], "item": f"{site}/?maker={urllib.parse.quote(item['maker'])}"},
+            {"@type": "ListItem", "position": 2, "name": item["maker"], "item": site + maker_href},
             {"@type": "ListItem", "position": 3, "name": name, "item": url},
         ],
     }
-    ga = ""
-    if cfg["ga4"]:
-        ga = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={esc(cfg["ga4"])}"></script>'
-              f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','{esc(cfg['ga4'])}');</script>")
     rel_attr = 'rel="sponsored noopener" target="_blank"'
     thumb = (f'<img src="{esc(img)}" alt="{esc(name)} 全種コンプセット" loading="lazy" referrerpolicy="no-referrer">'
              if img else '<div class="capsule"></div>')
@@ -246,14 +212,13 @@ def item_page(item: dict, items: list[dict], cfg: dict, today: datetime) -> str:
 <meta name="twitter:card" content="{'summary' if img else 'summary_large_image'}">
 <meta name="theme-color" content="#ff5a5f">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<style>{PAGE_CSS}</style>
-<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
-{ga}
+<link rel="stylesheet" href="/assets/page.css">
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>{cfg['ga_html']}
 </head>
 <body>
-<div class="top"><div class="wrap"><a href="/">{esc(cfg['site_name'])}<small>今月・来月のカプセルトイ新作を、ダブる前にチェック</small></a></div></div>
+<div class="top"><div class="wrap"><a href="/">{esc(cfg['site_name'])}<small>ガチャ新作をダブる前にチェック</small></a></div></div>
 <main class="wrap">
-  <nav class="crumb"><a href="/">トップ</a> › <a href="/?maker={esc(urllib.parse.quote(item['maker']))}">{esc(item['maker'])}</a> › {esc(name)}</nav>
+  <nav class="crumb"><a href="/">トップ</a> › <a href="{esc(maker_href)}">{esc(item['maker'])}</a> › {esc(name)}</nav>
   <article class="card">
     <div class="thumb">{thumb}</div>
     <div class="body">
@@ -263,7 +228,7 @@ def item_page(item: dict, items: list[dict], cfg: dict, today: datetime) -> str:
       <table>{table}</table>
       {dupe}
       {market}
-      <p class="cta-copy">回してダブる前に全種コンプを予約する →</p>
+      <p class="cta-copy"><span class="pr-tag">PR</span>回してダブる前に全種コンプを予約する →</p>
       <div class="shops">
         <a class="shop rakuten" {rel_attr} href="{esc(rakuten_url(item, cfg))}">楽天市場<small>コンプを探す</small></a>
         <a class="shop amazon" {rel_attr} href="{esc(amazon_url(item, cfg))}">Amazon<small>コンプを探す</small></a>
@@ -280,34 +245,28 @@ def item_page(item: dict, items: list[dict], cfg: dict, today: datetime) -> str:
     </div>
   </article>
   {where_section(item, cfg)}
-  {f'<h2>{esc(item["maker"])}・同ジャンルのガチャ</h2><div class="rel">{rel_html}</div>' if rel_html else ''}
+  <h2>あわせて見たいガチャ</h2>{rel_html}
+  {hubs.pills(links)}
   <a class="back" href="/">ガチャ新作カレンダーをすべて見る →</a>
 </main>
-<footer><div class="wrap">
-  <p><b>PR</b> 当サイトはアフィリエイト広告（楽天アフィリエイト、Amazonアソシエイト、バリューコマース）を利用しています。Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。</p>
-  <p>発売時期・価格・ラインナップは変更になる場合があります。最新情報は各メーカー公式サイトでご確認ください。コンプセットは販売店が独自に組んだセット商品です。</p>
-  <p><a href="https://developers.rakuten.com/" target="_blank" rel="noopener">Supported by Rakuten Developers</a></p>
-  <p>© {today.year} {esc(cfg['site_name'])}</p>
-</div></footer>
+{hubs.footer(cfg)}
 </body>
 </html>
 """
 
 
 # ------------------------------------------------------------------ index.html 更新
-def update_index(src: str, items: list[dict], data: dict) -> str:
-    by_month: dict[str, list[dict]] = {}
-    for it in sorted(items, key=lambda i: (i["release"], i["name"]), reverse=True):
-        by_month.setdefault(it["release"], []).append(it)
-    blocks = []
-    for ym, its in by_month.items():
-        links = "".join(f'<li><a href="items/{esc(i["id"])}">{esc(i["name"])}</a>（{esc(i["maker"])}）</li>' for i in its)
-        blocks.append(f"<h3>{month_label(ym)}発売</h3><ul>{links}</ul>")
-    link_html = "<!--ITEM_LINKS_START-->" + "".join(blocks) + "<!--ITEM_LINKS_END-->"
-    src = re.sub(r"<!--ITEM_LINKS_START-->.*?<!--ITEM_LINKS_END-->", lambda _: link_html, src, flags=re.S)
-    fallback = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
-    src = re.sub(r'(<script type="application/json" id="fallback-data">).*?(</script>)',
-                 lambda m: m.group(1) + fallback + m.group(2), src, count=1, flags=re.S)
+def update_index(src: str, nav: dict, today: datetime) -> str:
+    """トップページの「まとめページ」リンク集と、今月・来月へのショートカットを最新にする"""
+    now = today.strftime("%Y-%m")
+    y, m = today.year + today.month // 12, today.month % 12 + 1
+    have = {h for _, h in nav["month"]}
+    quick = [(f"{lab}（{int(k[5:])}月）の新作", f"/month/{k}") for lab, k in (("今月", now), ("来月", f"{y}-{m:02d}")) if f"/month/{k}" in have]
+    quick += [("コンプ確率計算", "/guide/complete"), ("ガチャの読み物", "/guide/")]
+    blocks = "".join(f"<h3>{t}</h3>{hubs.pills(nav[k])}" for t, k in
+                     (("発売月から探す", "month"), ("作品・テーマから探す", "theme"), ("メーカーから探す", "maker")))
+    for tag, body in (("ITEM_LINKS", blocks), ("QUICK_NAV", "".join(f'<a href="{h}">{esc(t)}</a>' for t, h in quick))):
+        src = re.sub(rf"<!--{tag}_START-->.*?<!--{tag}_END-->", lambda _: f"<!--{tag}_START-->{body}<!--{tag}_END-->", src, flags=re.S)
     return src
 
 
@@ -326,13 +285,31 @@ def main() -> int:
     data = json.loads(DATA.read_text(encoding="utf-8"))
     items = [i for i in data.get("items", []) if i.get("id") and re.fullmatch(r"\d{4}-\d{2}", i.get("release", ""))]
 
+    cfg["ga_html"] = "" if not cfg["ga4"] else (
+        f'<script async src="https://www.googletagmanager.com/gtag/js?id={esc(cfg["ga4"])}"></script>'
+        f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','{esc(cfg['ga4'])}');</script>")
+    cats = json.loads((ROOT / "data" / "categories.json").read_text(encoding="utf-8")).get("categories", [])
+    pages, nav = hubs.build(items, cats, cfg, today)
+    themes_of: dict[str, set] = {}
+    for c, hit in nav["themes"]:
+        for i in hit:
+            themes_of.setdefault(i["id"], set()).add(c["label"])
+    ctx = {"themes": nav["themes"], "themes_of": themes_of, "paths": set(pages)}
+
     changed = 0
+    for path, text in pages.items():
+        changed += write_if_changed(ROOT / f"{path}.html", text)
+    for d in ("month", "maker", "theme"):  # 対象がなくなったまとめページは削除
+        for p in (ROOT / d).glob("*.html"):
+            if f"{d}/{p.stem}" not in pages:
+                p.unlink()
+                changed += 1
     keep = set()
     for it in items:
         p = ITEMS_DIR / f"{it['id']}.html"
         keep.add(p.name)
         # 日付（年）だけの差分で毎日書き換わらないよう、本文が変わったときだけ書く
-        changed += write_if_changed(p, item_page(it, items, cfg, today))
+        changed += write_if_changed(p, item_page(it, items, cfg, today, ctx))
     if ITEMS_DIR.exists():  # カタログから消えた商品のページは削除
         for p in ITEMS_DIR.glob("*.html"):
             if p.name not in keep:
@@ -342,13 +319,15 @@ def main() -> int:
     site = cfg["site_url"]
     lastmod = (data.get("updated_at") or today.isoformat())[:10]
     urls = [f"  <url><loc>{site}/</loc><lastmod>{lastmod}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>"]
+    hub_paths = [p for p in pages if p not in ("404", "about")]
+    urls += [f"  <url><loc>{site}/{'guide/' if p == 'guide/index' else p}</loc><changefreq>{'monthly' if p.startswith('guide') else 'daily'}</changefreq><priority>0.8</priority></url>" for p in hub_paths]
     urls += [f"  <url><loc>{site}/items/{esc(i['id'])}</loc><changefreq>weekly</changefreq></url>" for i in items]
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls) + "\n</urlset>\n"
     changed += write_if_changed(ROOT / "sitemap.xml", sitemap)
     changed += write_if_changed(ROOT / "robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {site}/sitemap.xml\n")
-    changed += write_if_changed(INDEX, update_index(src, items, data))
+    changed += write_if_changed(INDEX, update_index(src, nav, today))
 
-    print(f"[build_pages] 商品ページ {len(items)}件 / 変更ファイル {changed}件")
+    print(f"[build_pages] 商品ページ {len(items)}件 / まとめ・読み物 {len(pages)}件 / 変更ファイル {changed}件")
     return 0
 
 

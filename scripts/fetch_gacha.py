@@ -39,6 +39,8 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from catalog import name_key, normalize_maker, plausible_set_price
+
 JST = timezone(timedelta(hours=9))
 ROOT = Path(__file__).resolve().parent.parent
 SEED_PATH = ROOT / "data" / "seed.json"
@@ -316,10 +318,11 @@ def relevant(o: dict, token: str) -> bool:
     return is_comp_set(o["name"]) and (not token or token in title)
 
 
-def market_of(found: list[dict]) -> dict:
+def market_of(found: list[dict], item: dict) -> dict:
+    """価格・件数は全種セットとして妥当な出品だけで集計（箱売りを除く）。写真は箱売りの出品のものも使う"""
     m: dict = {}
     for shop in ("rakuten", "yahoo"):
-        xs = [o for o in found if o["shop"] == shop]
+        xs = [o for o in found if o["shop"] == shop and plausible_set_price(item, o["price"], o["name"])]
         if xs:
             c = min(xs, key=lambda o: o["price"])
             m[f"{shop}_min_price"], m[f"{shop}_count"], m[f"{shop}_url"] = c["price"], len(xs), c["url"]
@@ -337,7 +340,7 @@ def enrich_seed(seed: list[dict]) -> None:
         if not found:
             item.pop("market", None)
             continue
-        item["market"] = market_of(found)
+        item["market"] = market_of(found, item)
         if not item.get("image_fixed") and item["market"].get("image"):
             item["image"] = item["market"]["image"]
         log(f"✔ {item['name']}: " + " / ".join(
@@ -347,13 +350,15 @@ def enrich_seed(seed: list[dict]) -> None:
 
 def discover(existing: list[dict], previous_auto: list[dict], today: datetime) -> list[dict]:
     auto: list[dict] = []
+    seed_keys = {name_key(e["name"]) for e in existing}
     # 前回までに見つけた自動アイテムを引き継ぐ（期限切れは除外）
     for it in previous_auto:
         try:
             rel = datetime.strptime(it["release"] + "-01", "%Y-%m-%d").replace(tzinfo=JST)
         except (KeyError, ValueError):
             continue
-        if (today - rel).days <= AUTO_EXPIRE_DAYS:
+        # 手動登録(seed)に同じ商品が入ったら、自動追加側は外す
+        if (today - rel).days <= AUTO_EXPIRE_DAYS and name_key(it["name"]) not in seed_keys:
             auto.append(it)
 
     names = [e["name"] for e in existing] + [a["name"] for a in auto]
@@ -401,7 +406,7 @@ def discover(existing: list[dict], previous_auto: list[dict], today: datetime) -
             log(f"＋ 新着: {name}")
     for a in auto:  # 今日見つかった出品で価格・画像を更新
         if seen_today.get(a["id"]):
-            a["market"] = market_of(seen_today[a["id"]])
+            a["market"] = market_of(seen_today[a["id"]], a)
             if a["market"].get("image") and not a.get("image"):
                 a["image"] = a["market"]["image"]
     auto.sort(key=lambda a: (a.get("first_seen", ""), a["release"]), reverse=True)
@@ -433,6 +438,12 @@ def main() -> int:
         auto = discover(seed, previous_auto, today)
         items = seed + auto
         log(f"seed {len(seed)}件 + 自動 {len(auto)}件")
+
+    prev_added = {i["id"]: i.get("added_at") for i in previous_items}
+    for it in items:
+        it["maker"] = normalize_maker(it.get("maker", ""))
+        # 掲載日（「新しく載った順」とNEW表示に使う）
+        it["added_at"] = prev_added.get(it["id"]) or it.get("first_seen") or today.strftime("%Y-%m-%d")
 
     items.sort(key=lambda x: (x.get("release", ""), x.get("name", "")), reverse=True)
 
