@@ -83,7 +83,7 @@ def page(cfg: dict, *, path: str, title: str, desc: str, body: str, crumbs: list
 
 def footer(cfg: dict) -> str:
     return f"""<footer><div class="wrap">
-  <p class="flinks"><a href="/guide/">ガチャの読み物</a><a href="/guide/complete">コンプ確率計算</a><a href="/about">運営・プライバシー</a></p>
+  <p class="flinks"><a href="/guide/">ガチャの読み物</a><a href="/guide/complete">コンプ確率計算</a><a href="/about">運営・プライバシー</a><a href="/about#contact">お問い合わせ</a></p>
   <p><b>PR</b> 当サイトはアフィリエイト広告（楽天アフィリエイト、Amazonアソシエイト、バリューコマース）を利用しています。Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。</p>
   <p>発売時期・価格・ラインナップは変更になる場合があります。最新情報は各メーカー公式サイトでご確認ください。コンプセットは販売店が独自に組んだセット商品です。</p>
   <p><a href="https://developers.rakuten.com/" target="_blank" rel="noopener">Supported by Rakuten Developers</a></p>
@@ -294,7 +294,10 @@ def guides(items: list[dict], cfg: dict, more: str) -> dict[str, str]:
 <ul><li>「お気に入り」は、お使いのブラウザの中だけに保存されます。当サイトには送信されません。</li>
 <li>通販サイトへのリンクを開くと、リンク先や広告配信事業者が、成果を計測するためにCookieなどを使うことがあります。Cookieはブラウザの設定で無効にできます。</li>
 <li>商品写真は通販サイトのサーバーから直接読み込むため、表示する際にIPアドレスなどの接続情報が送られます。</li>
-<li>サイトの配信にはCloudflareを使っています。配信・安全対策・アクセス数の把握のため、接続情報が処理されることがあります。</li></ul>""")
+<li>サイトの配信にはCloudflareを使っています。配信・安全対策・アクセス数の把握のため、接続情報が処理されることがあります。</li>
+<li>お問い合わせにはGoogleフォームを使っています。送っていただいた内容は、お問い合わせへの対応だけに使います。</li></ul>
+<h2 id="contact">お問い合わせ</h2>
+<p>掲載内容の誤り、画像や権利に関するご連絡などは、<a href="https://docs.google.com/forms/d/e/1FAIpQLSddAYVCr4TuU74S0BGtOX9zdLJe8iRvfyeT_Y-63JjhSPq4xQ/viewform" target="_blank" rel="noopener">お問い合わせフォーム</a>からお送りください。商品の在庫や購入については、各販売店にお問い合わせください。</p>""")
     out["404"] = page(cfg, path="404", title="ページが見つかりません", desc="お探しのページは見つかりませんでした。", noindex=True,
                       crumbs=[("ページが見つかりません", "/")],
                       body=f"<h1>ページが見つかりません</h1><p class=lead>掲載期間が終わった商品か、URLが変わった可能性があります。下の一覧から探してみてください。</p>{more}")
