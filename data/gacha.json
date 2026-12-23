@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T06:53:54+09:00",
-  "count": 490,
+  "updated_at": "2026-12-23T11:48:25+09:00",
+  "count": 510,
   "items": [
     {
       "id": "kenele-yokoo-tadanori-mymark",
@@ -230,14 +230,7 @@
         "フィギュア"
       ],
       "search_keyword": "そねぽん フィギュアコレクション 全4種",
-      "source_url": "https://kenelephant.co.jp/topics210325/",
-      "market": {
-        "yahoo_min_price": 1800,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3904ken3.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3904ken3"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3904ken3"
+      "source_url": "https://kenelephant.co.jp/topics210325/"
     },
     {
       "id": "tarts-thomas-norimitemita",
@@ -260,7 +253,14 @@
         "フィギュア"
       ],
       "search_keyword": "きかんしゃトーマス トーマス号に乗ってみた。 全4種",
-      "source_url": "https://www.toy-people.com/jp/?p=117168"
+      "source_url": "https://www.toy-people.com/jp/?p=117168",
+      "market": {
+        "yahoo_min_price": 1500,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/toyshopside3/4904790911439.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/toyshopside3_4904790911439"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/toyshopside3_4904790911439"
     },
     {
       "id": "kenele-mojojojo-odekake",
@@ -495,14 +495,7 @@
         "機動戦士ガンにゃむ"
       ],
       "search_keyword": "機動戦士ガンにゃむ 01 全4種",
-      "source_url": "https://gacha-island.jp/60088/",
-      "market": {
-        "yahoo_min_price": 6980,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612054747.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612054747"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612054747"
+      "source_url": "https://gacha-island.jp/60088/"
     },
     {
       "id": "bandai-7c081ede",
@@ -1713,14 +1706,7 @@
         "鬼滅の刃"
       ],
       "search_keyword": "鬼滅の刃 モチーフマスコットコレクション弐 全8種",
-      "source_url": "https://gachanavi.com/item/kimetsu-no-yaiba-motif-mascot-collection-2",
-      "market": {
-        "yahoo_min_price": 1900,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/amyu-mustore/c2701068.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2701068"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2701068"
+      "source_url": "https://gachanavi.com/item/kimetsu-no-yaiba-motif-mascot-collection-2"
     },
     {
       "id": "rainbow-2d0508f4",
@@ -2077,6 +2063,22 @@
       "source_url": "https://gacha-island.jp/55124/"
     },
     {
+      "id": "tarts-ff2eeba0",
+      "name": "トップハム・ハット卿 めじるしガチャマスコット -金のハット卿がやってきた-",
+      "maker": "タカラトミーアーツ",
+      "genre": "人気キャラ",
+      "release": "2027-02",
+      "release_label": "2027年2月",
+      "price": 400,
+      "kinds": 4,
+      "description": "タカラトミーアーツが2027年2月に発売するカプセルトイ（全4種）。",
+      "tags": [
+        "トップハム・ハット卿"
+      ],
+      "search_keyword": "トップハム・ハット卿 めじるしガチャマスコット -金のハット卿がやってきた- 全4種",
+      "source_url": "https://gachanavi.com/item/toppu-hamu-hatto-kyo-mejirushi-gacha-masukotto-kin-no-hatto-kyo-ga-yatte-kita"
+    },
+    {
       "id": "amuse-5b731479",
       "name": "トイプーのモコフィー ミニチュアトート",
       "maker": "アミューズ",
@@ -2110,6 +2112,62 @@
       ],
       "search_keyword": "デハラユキノリ JIZO- マスコットチャーム 全5種",
       "source_url": "https://kenelephant.co.jp/topics210325/"
+    },
+    {
+      "id": "bushiroad-ee1a05e3",
+      "name": "ダンガンロンパ１・２ Reload カプセルラバーキーホルダー vol.2",
+      "maker": "ブシロードクリエイティブ",
+      "genre": "雑貨・実用",
+      "release": "2027-02",
+      "release_label": "2027年2月（週未定）",
+      "price": 300,
+      "kinds": 6,
+      "description": "ブシロードクリエイティブが2027年2月（週未定）に発売するカプセルトイ（全6種）。",
+      "tags": [
+        "ダンガンロンパ１・２"
+      ],
+      "search_keyword": "ダンガンロンパ１・２ Reload カプセルラバーキーホルダー vol.2 全6種",
+      "source_url": "https://gachapla.com/item/bushicap-10264",
+      "official_url": "https://capsule.bushiroad-creative.com/product/10264/"
+    },
+    {
+      "id": "toyscabin-92fecd56",
+      "name": "ダライアス ミニフィギュアコレクション2 グレートシング級戦艦",
+      "maker": "トイズキャビン",
+      "genre": "メカ・ロボット",
+      "release": "2027-02",
+      "release_label": "2027年2月",
+      "price": 500,
+      "kinds": 4,
+      "description": "トイズキャビンが2027年2月に発売するカプセルトイ（全4種）。",
+      "tags": [
+        "ダライアス"
+      ],
+      "search_keyword": "ダライアス ミニフィギュアコレクション2 グレートシング級戦艦 全4種",
+      "source_url": "https://gachanavi.com/item/darius-mini-figure-collection-2-great-shingyu-senkan",
+      "market": {
+        "yahoo_min_price": 1900,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/toyshopside3/4589415444303.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/toyshopside3_4589415444303"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/toyshopside3_4589415444303"
+    },
+    {
+      "id": "bandai-4f794391",
+      "name": "スーパー戦隊シリーズ めじるしアクセサリー",
+      "maker": "バンダイ",
+      "genre": "メカ・ロボット",
+      "release": "2027-02",
+      "release_label": "2027年2月第4週",
+      "price": 300,
+      "kinds": 9,
+      "description": "バンダイが2027年2月第4週に発売するカプセルトイ（全9種）。",
+      "tags": [
+        "スーパー戦隊シリーズ"
+      ],
+      "search_keyword": "スーパー戦隊シリーズ めじるしアクセサリー 全9種",
+      "source_url": "https://gachapla.com/item/bandai-4582769968280"
     },
     {
       "id": "jdream-da4473dd",
@@ -2417,6 +2475,22 @@
       "source_url": "https://gacha-island.jp/55034/"
     },
     {
+      "id": "bandai-ad3b485e",
+      "name": "たまごっち ネイルシールコレクション",
+      "maker": "バンダイ",
+      "genre": "雑貨・実用",
+      "release": "2027-02",
+      "release_label": "2027年2月第2週",
+      "price": 300,
+      "kinds": 5,
+      "description": "バンダイが2027年2月第2週に発売するカプセルトイ（全5種）。",
+      "tags": [
+        "たまごっち"
+      ],
+      "search_keyword": "たまごっち ネイルシールコレクション 全5種",
+      "source_url": "https://gachapla.com/item/bandai-4582769840708"
+    },
+    {
       "id": "kenele-sonepon-goods",
       "name": "そねぽん グッズコレクション",
       "maker": "ケンエレファント",
@@ -2718,7 +2792,14 @@
         "作家もの"
       ],
       "search_keyword": "mojojojo Todd Friends pouch Vol.2 全4種",
-      "source_url": "https://kenelephant.co.jp/topics210325/"
+      "source_url": "https://kenelephant.co.jp/topics210325/",
+      "market": {
+        "yahoo_min_price": 1800,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3902kena5.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3902kena5"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3902kena5"
     },
     {
       "id": "kenele-boiboi-nenne",
@@ -2997,6 +3078,22 @@
       "source_url": "https://gachanavi.com/item/jimetsu"
     },
     {
+      "id": "tarts-6497a530",
+      "name": "肩ズンFig. ペルソナ3 リロード vol.2",
+      "maker": "タカラトミーアーツ",
+      "genre": "人気キャラ",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": 500,
+      "kinds": 5,
+      "description": "タカラトミーアーツが2027年1月に発売するカプセルトイ（全5種）。",
+      "tags": [
+        "肩ズンFig."
+      ],
+      "search_keyword": "肩ズンFig. ペルソナ3 リロード vol.2 全5種",
+      "source_url": "https://gachanavi.com/item/katazun-fig-persona-3-reload-vol-2"
+    },
+    {
       "id": "tarts-e040082f",
       "name": "肩ズンFig. アオのハコ",
       "maker": "タカラトミーアーツ",
@@ -3216,7 +3313,14 @@
         "新テニスの王子様"
       ],
       "search_keyword": "新テニスの王子様 ラブいコ めじるしガチャマスコット 全5種",
-      "source_url": "https://gachanavi.com/item/shin-tennis-no-oujisama-rabuiko-mejirushi-gacha-masukotto"
+      "source_url": "https://gachanavi.com/item/shin-tennis-no-oujisama-rabuiko-mejirushi-gacha-masukotto",
+      "market": {
+        "yahoo_min_price": 6980,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612040101.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612040101"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612040101"
     },
     {
       "id": "ysn-ae0e9a56",
@@ -3307,14 +3411,7 @@
         "アクセサリー"
       ],
       "search_keyword": "妖怪ウォッチ めじるしアクセサリー 全6種",
-      "source_url": "https://gachapla.com/calendar",
-      "market": {
-        "yahoo_min_price": 9580,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/bii-dama/52990554.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/bii-dama_52990554"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/bii-dama_52990554"
+      "source_url": "https://gachapla.com/calendar"
     },
     {
       "id": "kenele-daichinoko-nui",
@@ -3422,6 +3519,22 @@
       "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz3"
     },
     {
+      "id": "hotline-9d38d3d9",
+      "name": "九尾の狐虹色 ぷちマークチャーム",
+      "maker": "HOTLINE",
+      "genre": "動物",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": 300,
+      "kinds": 6,
+      "description": "HOTLINEが2027年1月に発売するカプセルトイ（全6種）。",
+      "tags": [
+        "九尾の狐虹色"
+      ],
+      "search_keyword": "九尾の狐虹色 ぷちマークチャーム 全6種",
+      "source_url": "https://gachanavi.com/item/kyubi-no-kitsune-nijiiro-puchi-maaku-cha-mu"
+    },
+    {
       "id": "bandai-robot-parta-mejirushi",
       "name": "ロボット パルタ めじるしアクセサリー",
       "maker": "バンダイ",
@@ -3453,6 +3566,22 @@
       ],
       "search_keyword": "リラックマ コリラックマのこあくま気分 カラビナ付きマスコットチャーム",
       "source_url": "https://gachanavi.com/item/rilakkuma-korirakkuma-no-koakuma-kibun-karabina-tsuki-masusotto-cha-mu"
+    },
+    {
+      "id": "hotline-7b811652",
+      "name": "ヤドカリのなかまたち ぷちマークチャーム",
+      "maker": "HOTLINE",
+      "genre": "動物",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": 200,
+      "kinds": 5,
+      "description": "HOTLINEが2027年1月に発売するカプセルトイ（全5種）。",
+      "tags": [
+        "ヤドカリのなかまたち"
+      ],
+      "search_keyword": "ヤドカリのなかまたち ぷちマークチャーム 全5種",
+      "source_url": "https://gachanavi.com/item/yadokari-no-nakamatachi-puchi-maaku-cha-mu"
     },
     {
       "id": "bandai-monchhichi-monotone",
@@ -3509,6 +3638,22 @@
         "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901yumea7"
       },
       "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901yumea7"
+    },
+    {
+      "id": "hotline-54fd8925",
+      "name": "ミニうきわ クリスタルぷちマークチャーム",
+      "maker": "HOTLINE",
+      "genre": "動物",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": 200,
+      "kinds": 6,
+      "description": "HOTLINEが2027年1月に発売するカプセルトイ（全6種）。",
+      "tags": [
+        "ミニうきわ"
+      ],
+      "search_keyword": "ミニうきわ クリスタルぷちマークチャーム 全6種",
+      "source_url": "https://gachanavi.com/item/mini-ukiwa-crystal-puchi-mark-charm"
     },
     {
       "id": "tarts-ba48db54",
@@ -3582,14 +3727,7 @@
         "ベビチッチ"
       ],
       "search_keyword": "ベビチッチ トートバッグ 全4種",
-      "source_url": "https://gacha-island.jp/60619/",
-      "market": {
-        "yahoo_min_price": 1900,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyou/g270188s01t.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/yuyou_g270188s01t"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/yuyou_g270188s01t"
+      "source_url": "https://gacha-island.jp/60619/"
     },
     {
       "id": "bandai-9f5aa339",
@@ -3783,6 +3921,29 @@
       ],
       "search_keyword": "トイ・ストーリー シドが来た！ 全4種",
       "source_url": "https://www.toy-people.com/jp/?p=114847"
+    },
+    {
+      "id": "nic-7cfc0039",
+      "name": "チェゴシム クリアめじるしフィギュア",
+      "maker": "NIC",
+      "genre": "人気キャラ",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": 500,
+      "kinds": null,
+      "description": "NICが2027年1月に発売するカプセルトイ。",
+      "tags": [
+        "チェゴシム"
+      ],
+      "search_keyword": "チェゴシム クリアめじるしフィギュア",
+      "source_url": "https://gachanavi.com/item/chegosimu-kuria-mejirushi-figyua",
+      "market": {
+        "yahoo_min_price": 2300,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3901nic8.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901nic8"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901nic8"
     },
     {
       "id": "benelic-61e94719",
@@ -4238,6 +4399,22 @@
       "source_url": "https://gacha-island.jp/release202701/"
     },
     {
+      "id": "hotline-2d024478",
+      "name": "キラっとごりらーず ぷちマークチャーム",
+      "maker": "HOTLINE",
+      "genre": "人気キャラ",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": 200,
+      "kinds": 6,
+      "description": "HOTLINEが2027年1月に発売するカプセルトイ（全6種）。",
+      "tags": [
+        "キラっとごりらーず"
+      ],
+      "search_keyword": "キラっとごりらーず ぷちマークチャーム 全6種",
+      "source_url": "https://gachanavi.com/item/kiratto-gorira-zu-puchi-ma-ku-cha-mu"
+    },
+    {
       "id": "bandai-65afb7fe",
       "name": "カードキャプターさくら SLEEPマスコットチャーム",
       "maker": "バンダイ",
@@ -4337,6 +4514,29 @@
       ],
       "search_keyword": "ウルトラマン ブルマァクソフビ風 ミニチュアフィギュア",
       "source_url": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_202701/"
+    },
+    {
+      "id": "hotline-e3f5ab4e",
+      "name": "ウミウシ ぷちマークチャーム",
+      "maker": "HOTLINE",
+      "genre": "動物",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": 200,
+      "kinds": null,
+      "description": "HOTLINEが2027年1月に発売するカプセルトイ。",
+      "tags": [
+        "ウミウシ"
+      ],
+      "search_keyword": "ウミウシ ぷちマークチャーム",
+      "source_url": "https://gachanavi.com/item/umiushi-puchi-ma-ku-cha-mu",
+      "market": {
+        "yahoo_min_price": 1080,
+        "yahoo_count": 3,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3901hot7.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901hot7"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901hot7"
     },
     {
       "id": "bandai-inazuma-victoryroad-machibouke",
@@ -4455,6 +4655,45 @@
         "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2701016"
       },
       "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2701016"
+    },
+    {
+      "id": "hotline-0b82c346",
+      "name": "ほっぺたぷっくリス クリスタルぷちマークチャーム",
+      "maker": "HOTLINE",
+      "genre": "動物",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": 200,
+      "kinds": 6,
+      "description": "HOTLINEが2027年1月に発売するカプセルトイ（全6種）。",
+      "tags": [
+        "ほっぺたぷっくリス"
+      ],
+      "search_keyword": "ほっぺたぷっくリス クリスタルぷちマークチャーム 全6種",
+      "source_url": "https://gachanavi.com/item/hoppeta-pukkuri-su-kurisutaru-puchi-maaku-cha-mu"
+    },
+    {
+      "id": "rainbow-dd158ed4",
+      "name": "ぺったん肉球傘キャップ Vol.3",
+      "maker": "RAINBOW",
+      "genre": "雑貨・実用",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": 400,
+      "kinds": 4,
+      "description": "RAINBOWが2027年1月に発売するカプセルトイ（全4種）。",
+      "tags": [
+        "ぺったん肉球傘キャップ"
+      ],
+      "search_keyword": "ぺったん肉球傘キャップ Vol.3 全4種",
+      "source_url": "https://gachanavi.com/item/pettan-nikukyu-kasa-kyappu-vol-3",
+      "market": {
+        "yahoo_min_price": 1100,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/amyu-mustore/c2701057.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2701057"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2701057"
     },
     {
       "id": "brightlink-2b287d37",
@@ -4600,6 +4839,61 @@
       "source_url": "https://gacha-island.jp/60610/"
     },
     {
+      "id": "yell-d59d4fd2",
+      "name": "つながるmineチャーム ライティングキートップ2",
+      "maker": "YELL",
+      "genre": "人気キャラ",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": 200,
+      "kinds": 6,
+      "description": "YELLが2027年1月に発売するカプセルトイ（全6種）。",
+      "tags": [
+        "つながるmineチャーム"
+      ],
+      "search_keyword": "つながるmineチャーム ライティングキートップ2 全6種",
+      "source_url": "https://gachanavi.com/item/tsunagaru-mine-charm-lighting-keytop-2"
+    },
+    {
+      "id": "hotline-98871aae",
+      "name": "ちまっとしろわんこ ぷちマークチャーム",
+      "maker": "HOTLINE",
+      "genre": "動物",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": 200,
+      "kinds": 5,
+      "description": "HOTLINEが2027年1月に発売するカプセルトイ（全5種）。",
+      "tags": [
+        "ちまっとしろわんこ"
+      ],
+      "search_keyword": "ちまっとしろわんこ ぷちマークチャーム 全5種",
+      "source_url": "https://gachanavi.com/item/chimatto-shirowanko-puchi-maaku-chaamu",
+      "market": {
+        "yahoo_min_price": 900,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3901hot8.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901hot8"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901hot8"
+    },
+    {
+      "id": "unp-0189d8c6",
+      "name": "ちびまる子ちゃん おじいさんぬいぐるみマスコット vol.1.5",
+      "maker": "ULTRA NEW PLANNING",
+      "genre": "人気キャラ",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": 500,
+      "kinds": 5,
+      "description": "ULTRA NEW PLANNINGが2027年1月に発売するカプセルトイ（全5種）。",
+      "tags": [
+        "ちびまる子ちゃん"
+      ],
+      "search_keyword": "ちびまる子ちゃん おじいさんぬいぐるみマスコット vol.1.5 全5種",
+      "source_url": "https://gachanavi.com/item/chibi-maruko-chan-ojiisan-nuigurumi-masukotto-vol-1-5"
+    },
+    {
       "id": "yell-851efe3a",
       "name": "だまることを知らないチキンやろう マインチャーム",
       "maker": "エール",
@@ -4699,6 +4993,45 @@
         "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901yume8"
       },
       "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901yume8"
+    },
+    {
+      "id": "yell-c412e0e6",
+      "name": "こんにち歯のmineチャーム",
+      "maker": "YELL",
+      "genre": "人気キャラ",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": 300,
+      "kinds": 5,
+      "description": "YELLが2027年1月に発売するカプセルトイ（全5種）。",
+      "tags": [
+        "こんにち歯のmineチャーム"
+      ],
+      "search_keyword": "こんにち歯のmineチャーム 全5種",
+      "source_url": "https://gachanavi.com/item/konnichiba-no-mine-charm"
+    },
+    {
+      "id": "hotline-6b564f64",
+      "name": "ころんとダイナソー クリアぷちマークチャーム",
+      "maker": "HOTLINE",
+      "genre": "動物",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": 200,
+      "kinds": null,
+      "description": "HOTLINEが2027年1月に発売するカプセルトイ。",
+      "tags": [
+        "ころんとダイナソー"
+      ],
+      "search_keyword": "ころんとダイナソー クリアぷちマークチャーム",
+      "source_url": "https://gachanavi.com/item/koronto-dainasoo-kuria-puchi-maaku-chaamu",
+      "market": {
+        "yahoo_min_price": 1080,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3901hot2.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901hot2"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901hot2"
     },
     {
       "id": "qualia-185eda74",
@@ -4945,6 +5278,29 @@
       "source_url": "https://gachapla.com/calendar"
     },
     {
+      "id": "bandai-f1fe1b81",
+      "name": "SKZOO ミニチュアパッケージチャーム",
+      "maker": "バンダイ",
+      "genre": "人気キャラ",
+      "release": "2027-01",
+      "release_label": "2027年1月",
+      "price": 400,
+      "kinds": 8,
+      "description": "バンダイが2027年1月に発売するカプセルトイ（全8種）。",
+      "tags": [
+        "SKZOO"
+      ],
+      "search_keyword": "SKZOO ミニチュアパッケージチャーム 全8種",
+      "source_url": "https://gachanavi.com/item/skzoo-miniature-package-charm",
+      "market": {
+        "yahoo_min_price": 11980,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612100707.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612100707"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612100707"
+    },
+    {
       "id": "kitan-sanrio-suizokukan2",
       "name": "PUTITTO サンリオキャラクターズ 水族館２",
       "maker": "キタンクラブ",
@@ -5142,12 +5498,12 @@
       "search_keyword": "DOLLSSAN KEBIN コレクション 第2弾 全6種",
       "source_url": "https://kenelestore.jp/products/gc0828z",
       "market": {
-        "yahoo_min_price": 2900,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyou/g270197s01t.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/yuyou_g270197s01t"
+        "yahoo_min_price": 2800,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3901kenz4.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz4"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/yuyou_g270197s01t"
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3901kenz4"
     },
     {
       "id": "bandai-96b56c3b",
@@ -6276,7 +6632,14 @@
         "モンチッチ"
       ],
       "search_keyword": "モンチッチ 手作りおやつチャーム しぼりクッキー",
-      "source_url": "https://capsule-navi.com/products/bandai-a983b931/"
+      "source_url": "https://capsule-navi.com/products/bandai-a983b931/",
+      "market": {
+        "yahoo_min_price": 6780,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612080202.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612080202"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612080202"
     },
     {
       "id": "sota-da332608",
@@ -6292,14 +6655,7 @@
         "モンチッチ"
       ],
       "search_keyword": "モンチッチ マスコットキーチェーン5",
-      "source_url": "https://toysanta.jp/2026/11/30/cl202612/",
-      "market": {
-        "yahoo_min_price": 2200,
-        "yahoo_count": 2,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4582779498043.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582779498043"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582779498043"
+      "source_url": "https://toysanta.jp/2026/11/30/cl202612/"
     },
     {
       "id": "ip4-moomin-knit-pouch",
@@ -8304,12 +8660,12 @@
       "search_keyword": "まちぼうけ 仮面ライダーの場合 その5 全4種",
       "source_url": "https://www.toy-people.com/jp/?p=117212",
       "market": {
-        "yahoo_min_price": 5980,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612025657.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612025657"
+        "yahoo_min_price": 2980,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4582769860508.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582769860508"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612025657"
+      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582769860508"
     },
     {
       "id": "bandai-machiboke-ultraman-3",
@@ -9639,7 +9995,14 @@
         "ICCHI"
       ],
       "search_keyword": "ICCHI 全5種",
-      "source_url": "https://capsule-navi.com/products/icchi/"
+      "source_url": "https://capsule-navi.com/products/icchi/",
+      "market": {
+        "yahoo_min_price": 1800,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3905bc1.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3905bc1"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3905bc1"
     },
     {
       "id": "bandai-ea31bf75",
@@ -9986,14 +10349,7 @@
         "ART"
       ],
       "search_keyword": "ART IN GASHAPON カエルの坂本竜馬像と西郷隆盛像",
-      "source_url": "https://capsule-navi.com/products/bandai-72278b67/",
-      "market": {
-        "yahoo_min_price": 8980,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/tsd-store/202612180303.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612180303"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612180303"
+      "source_url": "https://capsule-navi.com/products/bandai-72278b67/"
     },
     {
       "id": "toyscabin-b252bf73",
@@ -10217,12 +10573,12 @@
       "source_url": "https://www.inside-games.jp/release/prtimes/20260624/293080.html",
       "official_url": "https://kenelestore.jp/products/gc0785c",
       "market": {
-        "yahoo_min_price": 2000,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/kidsroom/g73913.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/kidsroom_g73913"
+        "yahoo_min_price": 1980,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4582783902581.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783902581"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/kidsroom_g73913"
+      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783902581"
     },
     {
       "id": "kitan-fukura-fukuro-flocky",
