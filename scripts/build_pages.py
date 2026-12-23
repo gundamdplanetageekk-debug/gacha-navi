@@ -325,7 +325,7 @@ def main() -> int:
     urls = [f"  <url><loc>{site}/</loc><lastmod>{lastmod}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>"]
     hub_paths = [p for p in pages if p not in ("404", "about")]
     urls += [f"  <url><loc>{site}/{'guide/' if p == 'guide/index' else p}</loc><changefreq>{'monthly' if p.startswith('guide') else 'daily'}</changefreq><priority>0.8</priority></url>" for p in hub_paths]
-    urls += [f"  <url><loc>{site}/items/{esc(i['id'])}</loc><changefreq>weekly</changefreq></url>" for i in items]
+    urls += [f"  <url><loc>{site}/items/{esc(i['id'])}</loc>{'<lastmod>' + i['added_at'] + '</lastmod>' if i.get('added_at') else ''}<changefreq>weekly</changefreq></url>" for i in items]
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls) + "\n</urlset>\n"
     changed += write_if_changed(ROOT / "sitemap.xml", sitemap)
     changed += write_if_changed(ROOT / "robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {site}/sitemap.xml\n")

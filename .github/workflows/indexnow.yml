@@ -1,0 +1,24 @@
+name: Notify search engines (IndexNow)
+
+on:
+  workflow_run:                       # 毎日のデータ更新が終わったら、変わったページを通知
+    workflows: ["Update gacha data (daily)"]
+    types: [completed]
+  workflow_dispatch: {}               # 手動実行のときは全ページを通知
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 2
+      - name: Wait for deploy
+        run: sleep 120
+      - run: python3 scripts/indexnow.py ${{ github.event_name == 'workflow_dispatch' && '--all' || '' }}
