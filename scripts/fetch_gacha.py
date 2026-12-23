@@ -318,6 +318,57 @@ def relevant(o: dict, token: str) -> bool:
     return is_comp_set(o["name"]) and (not token or token in title)
 
 
+# ------------------------------------------------------------------ 仮画像（予約受付中・NO IMAGE など）の除外
+IMAGE_CANDIDATES: dict[str, list[str]] = {}
+PLACEHOLDER_PATH = ROOT / "data" / "placeholder_images.json"
+SAME_IMAGE_LIMIT = 3   # 中身が同じ画像がこの数以上の商品に付いていたら仮画像とみなす
+
+
+def image_hash(url: str, cache: dict) -> str | None:
+    if url not in cache:
+        cache[url] = None
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "gacha-navi-bot/1.0"})
+            with urllib.request.urlopen(req, timeout=15) as res:
+                cache[url] = hashlib.sha1(res.read()).hexdigest()
+        except (urllib.error.URLError, TimeoutError, OSError):
+            pass
+        time.sleep(0.1)
+    return cache[url]
+
+
+def drop_placeholders(items: list[dict]) -> None:
+    known = load_json(PLACEHOLDER_PATH, {"urls": [], "hashes": []})
+    cache: dict = {}
+    bad_urls = set(known["urls"])
+    bad = set(known["hashes"]) | {h for u in known["urls"] if (h := image_hash(u, cache))}
+    owners: dict[str, set] = {}
+    for it in items:
+        if it.get("image") and (h := image_hash(it["image"], cache)):
+            owners.setdefault(h, set()).add(it["id"])
+    bad |= {h for h, ids in owners.items() if len(ids) >= SAME_IMAGE_LIMIT}
+    is_bad = lambda u: u in bad_urls or image_hash(u, cache) in bad
+
+    dropped = swapped = 0
+    for it in items:
+        if not it.get("image") or it.get("image_fixed") or not is_bad(it["image"]):
+            continue
+        new = next((u for u in IMAGE_CANDIDATES.get(it["id"], []) if not is_bad(u)), None)
+        m = it.get("market") or {}
+        for box in (it, m):
+            box.pop("image", None)
+            if new and (box is it or m):
+                box["image"] = new
+        if not m:
+            it.pop("market", None)
+        swapped += bool(new)
+        dropped += not new
+    log(f"仮画像: 別の写真に差し替え {swapped}件 / 写真なしに変更 {dropped}件 / 指紋 {len(bad)}種")
+    if bad != set(known["hashes"]):
+        known["hashes"] = sorted(bad)
+        PLACEHOLDER_PATH.write_text(json.dumps(known, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
 def market_of(found: list[dict], item: dict) -> dict:
     """価格・件数は全種セットとして妥当な出品だけで集計（箱売りを除く）。写真は箱売りの出品のものも使う"""
     m: dict = {}
@@ -326,7 +377,7 @@ def market_of(found: list[dict], item: dict) -> dict:
         if xs:
             c = min(xs, key=lambda o: o["price"])
             m[f"{shop}_min_price"], m[f"{shop}_count"], m[f"{shop}_url"] = c["price"], len(xs), c["url"]
-    imgs = [o["image"] for o in sorted(found, key=lambda o: (o["shop"] != "rakuten", o["price"])) if o["image"]]
+    IMAGE_CANDIDATES[item["id"]] = imgs = [o["image"] for o in sorted(found, key=lambda o: (o["shop"] != "rakuten", o["price"])) if o["image"]]
     if imgs:
         m["image"] = imgs[0]
     return m
@@ -437,6 +488,7 @@ def main() -> int:
         enrich_seed(seed)
         auto = discover(seed, previous_auto, today)
         items = seed + auto
+        drop_placeholders(items)
         log(f"seed {len(seed)}件 + 自動 {len(auto)}件")
 
     prev_added = {i["id"]: i.get("added_at") for i in previous_items}

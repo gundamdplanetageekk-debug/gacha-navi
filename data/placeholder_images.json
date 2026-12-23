@@ -1,0 +1,31 @@
+{
+  "note": "店が登録した仮画像（予約受付中・NO IMAGE など）。urls は目視で確認したもの、hashes は画像の中身の指紋（自動で増える）。中身が一致する画像は商品写真として使わない。",
+  "urls": [
+    "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612086",
+    "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612096",
+    "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612203",
+    "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2701056",
+    "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2701057",
+    "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2701063",
+    "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2701092",
+    "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2701102",
+    "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2702029",
+    "https://item-shopping.c.yimg.jp/i/j/fs4869_3901koto2",
+    "https://item-shopping.c.yimg.jp/i/j/fs4869_3901urb3",
+    "https://item-shopping.c.yimg.jp/i/j/fs4869_3901yume8",
+    "https://item-shopping.c.yimg.jp/i/j/fs4869_3901yumea8",
+    "https://item-shopping.c.yimg.jp/i/j/fs4869_3903tcv6",
+    "https://item-shopping.c.yimg.jp/i/j/toyshopside3_4589415444174",
+    "https://item-shopping.c.yimg.jp/i/j/toyshopside3_4904790911439",
+    "https://item-shopping.c.yimg.jp/i/j/yuyou_g270103s01t",
+    "https://item-shopping.c.yimg.jp/i/j/yuyou_g27010ns01t",
+    "https://item-shopping.c.yimg.jp/i/j/yuyou_g27013ts01t",
+    "https://item-shopping.c.yimg.jp/i/j/yuyou_g27021ds01",
+    "https://item-shopping.c.yimg.jp/i/j/yuyou_g27021ns01t",
+    "https://item-shopping.c.yimg.jp/i/j/yuyou_g27021os01t",
+    "https://item-shopping.c.yimg.jp/i/j/yuyou_g270376s01t",
+    "https://item-shopping.c.yimg.jp/i/j/yuyou_g270379s01t",
+    "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4582783907388"
+  ],
+  "hashes": []
+}
