@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T06:49:32+09:00",
+  "updated_at": "2026-12-28T06:49:58+09:00",
   "count": 509,
   "items": [
     {
@@ -84,13 +84,6 @@
       ],
       "search_keyword": "パンどろぼう フィギュアコレクション 第7弾 全4種",
       "source_url": "https://kenelephant.co.jp/topics210325/",
-      "market": {
-        "yahoo_min_price": 1600,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/amyu-mustore/c2704022.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2704022"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2704022",
       "added_at": "2026-12-14"
     },
     {
@@ -171,12 +164,12 @@
       "search_keyword": "ケチャップマン2 フィギュアマスコット +めじるし",
       "source_url": "https://gachanavi.com/releases/2027-04",
       "market": {
-        "yahoo_min_price": 2200,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3904stsa5.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3904stsa5"
+        "yahoo_min_price": 1800,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyuspi/4589675718619.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4589675718619"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3904stsa5",
+      "image": "https://item-shopping.c.yimg.jp/i/j/yuyuspi_4589675718619",
       "added_at": "2026-12-14"
     },
     {
@@ -1049,13 +1042,6 @@
       ],
       "search_keyword": "ウーパーのるるんぱ くりあーずリング 全5種",
       "source_url": "https://gacha-island.jp/59737/",
-      "market": {
-        "yahoo_min_price": 1300,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3902amz5.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3902amz5"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3902amz5",
       "added_at": "2026-12-22"
     },
     {
@@ -1436,13 +1422,6 @@
       ],
       "search_keyword": "mojojojo サガラ刺繍キーホルダー 全5種",
       "source_url": "https://gacha-island.jp/56003/",
-      "market": {
-        "yahoo_min_price": 1800,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3903riq1.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3903riq1"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3903riq1",
       "added_at": "2026-12-22"
     },
     {
@@ -1749,6 +1728,11 @@
       ],
       "search_keyword": "鬼滅の刃 モチーフマスコットコレクション弐 全8種",
       "source_url": "https://gachanavi.com/item/kimetsu-no-yaiba-motif-mascot-collection-2",
+      "market": {
+        "yahoo_min_price": 1900,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/amyu-mustore/c2701068.html"
+      },
       "added_at": "2026-12-22"
     },
     {
@@ -3106,10 +3090,6 @@
       ],
       "search_keyword": "魔法使いの夜 めじるしアクセサリー 全5種",
       "source_url": "https://gachanavi.com/releases/2027-01",
-      "market": {
-        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612020101"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612020101",
       "added_at": "2026-12-21"
     },
     {
@@ -3397,10 +3377,6 @@
       ],
       "search_keyword": "新テニスの王子様 ラブいコ めじるしガチャマスコット 全5種",
       "source_url": "https://gachanavi.com/item/shin-tennis-no-oujisama-rabuiko-mejirushi-gacha-masukotto",
-      "market": {
-        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612040101"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612040101",
       "added_at": "2026-12-22"
     },
     {
@@ -3497,10 +3473,6 @@
       ],
       "search_keyword": "妖怪ウォッチ めじるしアクセサリー 全6種",
       "source_url": "https://gachapla.com/calendar",
-      "market": {
-        "image": "https://item-shopping.c.yimg.jp/i/j/bii-dama_52990554"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/bii-dama_52990554",
       "added_at": "2026-12-21"
     },
     {
@@ -3839,6 +3811,11 @@
       ],
       "search_keyword": "ベビチッチ トートバッグ 全4種",
       "source_url": "https://gacha-island.jp/60619/",
+      "market": {
+        "yahoo_min_price": 1900,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyou/g270188s01t.html"
+      },
       "added_at": "2026-12-22"
     },
     {
@@ -3856,6 +3833,13 @@
       ],
       "search_keyword": "プリキュアオールスターズ Q posket ミニチュアコレクション3",
       "source_url": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_202701/",
+      "market": {
+        "yahoo_min_price": 2100,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/suns-online-store/cn-hw48-we3f.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/suns-online-store_cn-hw48-we3f"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/suns-online-store_cn-hw48-we3f",
       "added_at": "2026-12-22"
     },
     {
@@ -5509,10 +5493,6 @@
       ],
       "search_keyword": "NEIGHBORHOOD x MEDICOM TOY MINIATURE COLLECTION",
       "source_url": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_202701/",
-      "market": {
-        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202609041414"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202609041414",
       "added_at": "2026-12-22"
     },
     {
@@ -5748,10 +5728,6 @@
       ],
       "search_keyword": "鬼滅の刃 まちぼうけ 無限城編 02 全5種",
       "source_url": "https://www.inside-games.jp/article/2026/09/02/187159.html",
-      "market": {
-        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202609040909"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202609040909",
       "added_at": "2026-12-02"
     },
     {
@@ -6061,7 +6037,7 @@
       "source_url": "https://capsule-navi.com/products/qualia-8af123dc/",
       "market": {
         "yahoo_min_price": 2380,
-        "yahoo_count": 2,
+        "yahoo_count": 3,
         "yahoo_url": "https://store.shopping.yahoo.co.jp/heartifull/3994-005433.html",
         "image": "https://item-shopping.c.yimg.jp/i/j/heartifull_3994-005433"
       },
@@ -6258,13 +6234,6 @@
       ],
       "search_keyword": "星の王子さま 全5種",
       "source_url": "https://capsule-navi.com/products/benelic-4b35512d/",
-      "market": {
-        "yahoo_min_price": 1680,
-        "yahoo_count": 8,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/suruga-ya/561785689001.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/suruga-ya_561785689001"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/suruga-ya_561785689001",
       "added_at": "2026-12-22"
     },
     {
@@ -6458,13 +6427,6 @@
       ],
       "search_keyword": "季節の野菜袋 冬 全5種",
       "source_url": "https://capsule-navi.com/products/tarlin-e8d7c251/",
-      "market": {
-        "yahoo_min_price": 2400,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/toysanta/g-5lk8001aln-006-60395.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/toysanta_g-5lk8001aln-006-60395"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/toysanta_g-5lk8001aln-006-60395",
       "added_at": "2026-12-22"
     },
     {
@@ -6652,12 +6614,12 @@
       "search_keyword": "ルルニュイ マスコットチャーム 全4種",
       "source_url": "https://kenelephant.co.jp/topics210325/",
       "market": {
-        "yahoo_min_price": 2000,
-        "yahoo_count": 3,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/toysanta/g-5lka001aik-005-60284.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/toysanta_g-5lka001aik-005-60284"
+        "yahoo_min_price": 2900,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/hrco/lulunyui.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/hrco_lulunyui"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/toysanta_g-5lka001aik-005-60284",
+      "image": "https://item-shopping.c.yimg.jp/i/j/hrco_lulunyui",
       "added_at": "2026-12-14"
     },
     {
@@ -6743,13 +6705,6 @@
       ],
       "search_keyword": "ラーメン赤猫 わっかチャーム",
       "source_url": "https://charagoo.jp/gacha/release/2026-12/",
-      "market": {
-        "yahoo_min_price": 2100,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/toysanta/g-5lka001ae9-006-60129.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/toysanta_g-5lka001ae9-006-60129"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/toysanta_g-5lka001ae9-006-60129",
       "added_at": "2026-12-22"
     },
     {
@@ -6767,10 +6722,6 @@
       ],
       "search_keyword": "ラブライブレード!ミニチュアコレクション",
       "source_url": "https://capsule-navi.com/products/bandai-4031c545/",
-      "market": {
-        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612013030"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612013030",
       "added_at": "2026-12-22"
     },
     {
@@ -6973,6 +6924,13 @@
       ],
       "search_keyword": "ミニチュア 歯の模型",
       "source_url": "https://x.com/SOTA170317/status/2091842971054584085",
+      "market": {
+        "yahoo_min_price": 1800,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3812sotab4.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812sotab4"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812sotab4",
       "added_at": "2026-12-22"
     },
     {
@@ -7350,10 +7308,6 @@
       ],
       "search_keyword": "パワーパフ ガールズ マスコットキャップチャーム2",
       "source_url": "https://capsule-navi.com/products/bandai-b52f237e/",
-      "market": {
-        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612020606"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612020606",
       "added_at": "2026-12-22"
     },
     {
@@ -7569,13 +7523,6 @@
       ],
       "search_keyword": "トムとジェリー タフィーいっぱいコレクション2",
       "source_url": "https://capsule-navi.com/products/takaratomy-arts-bd820495/",
-      "market": {
-        "yahoo_min_price": 1980,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/suns-online-store/kp-suns-0062.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/suns-online-store_kp-suns-0062"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/suns-online-store_kp-suns-0062",
       "added_at": "2026-12-22"
     },
     {
@@ -7619,10 +7566,6 @@
       ],
       "search_keyword": "デジモン ドットフィギュアチャーム２ 全6種",
       "source_url": "https://www.toy-people.com/jp/?p=117218",
-      "market": {
-        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612021313"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612021313",
       "added_at": "2026-12-21"
     },
     {
@@ -7642,10 +7585,6 @@
       "search_keyword": "ディズニープリンセス ひみつのお茶会 全8種",
       "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901942",
       "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901942",
-      "market": {
-        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612100303"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612100303",
       "added_at": "2026-12-21"
     },
     {
@@ -7739,6 +7678,13 @@
       "search_keyword": "タヌキとキツネ フロッキーめじるしガチャマスコット 全5種",
       "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910449",
       "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910449",
+      "market": {
+        "yahoo_min_price": 1680,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3812tta5.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812tta5"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812tta5",
       "added_at": "2026-12-14"
     },
     {
@@ -7859,12 +7805,12 @@
       "search_keyword": "ジョジョの奇妙な冒険 ダイヤモンドは砕けない 全5種",
       "source_url": "https://capsule-navi.com/products/bushiroad-creative-d2c507f6/",
       "market": {
-        "yahoo_min_price": 2500,
-        "yahoo_count": 3,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyou/g26123ds01t.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/yuyou_g26123ds01t"
+        "yahoo_min_price": 2770,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyou/g26123ds02t.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/yuyou_g26123ds02t"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/yuyou_g26123ds01t",
+      "image": "https://item-shopping.c.yimg.jp/i/j/yuyou_g26123ds02t",
       "added_at": "2026-12-22"
     },
     {
@@ -8042,10 +7988,6 @@
       ],
       "search_keyword": "サンリオキャラクターズ ドリーミィドーナツチャーム 全5種",
       "source_url": "https://premium.gamepedia.jp/hobby/?p=308730",
-      "market": {
-        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612012626"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612012626",
       "added_at": "2026-12-14"
     },
     {
@@ -8826,7 +8768,7 @@
       "source_url": "https://capsule-navi.com/products/takaratomy-arts-d8c0cf6f/",
       "market": {
         "yahoo_min_price": 2000,
-        "yahoo_count": 2,
+        "yahoo_count": 1,
         "yahoo_url": "https://store.shopping.yahoo.co.jp/yuyou/g261255s01t.html",
         "image": "https://item-shopping.c.yimg.jp/i/j/yuyou_g261255s01t"
       },
@@ -9097,13 +9039,6 @@
       ],
       "search_keyword": "にゃんこキッチン+ はじめてのお料理 全6種",
       "source_url": "https://capsule-navi.com/products/tarlin-2aa19f5e/",
-      "market": {
-        "yahoo_min_price": 2580,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/modelbase-z/15r012603.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/modelbase-z_15r012603"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/modelbase-z_15r012603",
       "added_at": "2026-12-22"
     },
     {
@@ -9683,13 +9618,6 @@
       ],
       "search_keyword": "いきもん 雪の結晶 めじるしマスコット 全8種",
       "source_url": "https://hobby.watch.impress.co.jp/docs/news/2165777.html",
-      "market": {
-        "yahoo_min_price": 2400,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/suns-online-store/kp-suns-0092.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/suns-online-store_kp-suns-0092"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/suns-online-store_kp-suns-0092",
       "added_at": "2026-12-22"
     },
     {
@@ -9823,10 +9751,6 @@
       ],
       "search_keyword": "mofusand ぬいぐるみクリップ2",
       "source_url": "https://capsule-navi.com/products/bandai-15354c0a/",
-      "market": {
-        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612020505"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612020505",
       "added_at": "2026-12-22"
     },
     {
@@ -9908,6 +9832,10 @@
       "search_keyword": "TVアニメ『しゅごキャラ!』集合!マスコット 全4種",
       "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906145",
       "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906145",
+      "market": {
+        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612040808"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612040808",
       "added_at": "2026-12-21"
     },
     {
@@ -10062,9 +9990,12 @@
       "search_keyword": "NANA めじるしアクセサリー 全7種",
       "source_url": "https://gacha-island.jp/release202612/",
       "market": {
-        "image": "https://item-shopping.c.yimg.jp/i/j/yukidaruma-store_00059"
+        "yahoo_min_price": 3780,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3812bd19a1.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812bd19a1"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/yukidaruma-store_00059",
+      "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812bd19a1",
       "added_at": "2026-12-22"
     },
     {
@@ -10304,10 +10235,6 @@
       ],
       "search_keyword": "GUNDAM × hololive production",
       "source_url": "https://capsule-navi.com/products/gundam-hololive-production/",
-      "market": {
-        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612160202"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612160202",
       "added_at": "2026-12-22"
     },
     {
