@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://gacha-navi.pages.dev/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/</loc><lastmod>2026-12-29</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://gacha-navi.pages.dev/month/2026-09</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://gacha-navi.pages.dev/month/2026-10</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://gacha-navi.pages.dev/month/2026-11</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -22,9 +22,9 @@
   <url><loc>https://gacha-navi.pages.dev/maker/rainbow</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://gacha-navi.pages.dev/maker/qualia</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://gacha-navi.pages.dev/maker/toys-cabin</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gacha-navi.pages.dev/maker/kitan-club</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://gacha-navi.pages.dev/maker/stand-stones</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://gacha-navi.pages.dev/maker/benelic</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gacha-navi.pages.dev/maker/kitan-club</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://gacha-navi.pages.dev/maker/peanuts-club</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://gacha-navi.pages.dev/maker/ip4</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://gacha-navi.pages.dev/maker/furyu</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -287,6 +287,7 @@
   <url><loc>https://gacha-navi.pages.dev/items/yumeya-dbbff13e</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/yell-d59d4fd2</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/hotline-98871aae</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://gacha-navi.pages.dev/items/kitan-chibimaruko-yunomi2</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/unp-0189d8c6</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/yell-851efe3a</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/bandai-4345eb0b</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
@@ -328,6 +329,7 @@
   <url><loc>https://gacha-navi.pages.dev/items/bushiroad-3f540daf</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/stasto-44fe4c3c</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/tarts-chainsawman-reze-katazun2</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://gacha-navi.pages.dev/items/tarts-katazun-mha-villain</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/takara-persona3r-katazun-1</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/takara-haikyu-katazun-chugaku-2</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/tarts-toystory5-katazun2</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq></url>
@@ -349,6 +351,7 @@
   <url><loc>https://gacha-navi.pages.dev/items/bandai-265bc12e</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/bushiroad-9d446ed5</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/rainbow-88ef4500</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://gacha-navi.pages.dev/items/tarts-kaibutsuen-mejirushi</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/furyu-heisei-puri-frame</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/bushiroad-26c460c0</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/qualia-db636fd3</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
@@ -433,6 +436,7 @@
   <url><loc>https://gacha-navi.pages.dev/items/benelic-f72c24d4</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/beneric-godzilla-sebire</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/benelic-c1bc05ef</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://gacha-navi.pages.dev/items/tarts-coleman-lantern</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/tarts-a5c253ad</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/bandai-4f59f754</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/bandai-keroro-minipackage-new</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq></url>
@@ -442,6 +446,7 @@
   <url><loc>https://gacha-navi.pages.dev/items/bandai-e1bcfc4d</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/kenele-cookiedog</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/bandai-34e41e0e</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://gacha-navi.pages.dev/items/tarts-kurohige-minna</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/bandai-04bd3186</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/bandai-ccsakura-sanrio-charm</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/tarts-ccsakura-fashion-ring</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq></url>
@@ -462,6 +467,7 @@
   <url><loc>https://gacha-navi.pages.dev/items/furyu-haikyu-mochipiko</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/tarts-962471f9</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/brightlink-2e52d87a</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://gacha-navi.pages.dev/items/tarts-mugyutto-kusuriya</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/bandai-machiboke-kamenrider-5</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/bandai-machiboke-ultraman-3</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/tokagedo-579af0b9</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
@@ -519,11 +525,14 @@
   <url><loc>https://gacha-navi.pages.dev/items/bandai-479e5fa6</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/bushiroad-f7459eaf</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/bandai-ms-mechanical-bust-10</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://gacha-navi.pages.dev/items/tarts-moomin-lamp-4</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/tarts-momorei-face-kinchaku</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/tarts-a74b9016</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/bandai-m1-big-figure</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/bandai-lotte-chocolate-mejirushi</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/bandai-7763e5e9</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://gacha-navi.pages.dev/items/tarts-lesserafim-mymelody</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://gacha-navi.pages.dev/items/tarts-lesserafim-kuromi</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/bushiroad-9927884c</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/bandai-ea31bf75</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gacha-navi.pages.dev/items/bandai-hg-hunterxhunter-2</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq></url>
