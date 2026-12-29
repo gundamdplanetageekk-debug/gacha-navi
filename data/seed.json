@@ -9400,5 +9400,43 @@
     "search_keyword": "ちびまる子ちゃん ミニゆのみ2 全6種",
     "source_url": "https://kitan.jp/products/chibimaruko_yunomi2/",
     "official_url": "https://kitan.jp/products/chibimaruko_yunomi2/"
+  },
+  {
+    "id": "tarts-potatohead-mejirushi",
+    "name": "ミスター＆ミセス・ポテトヘッド ぷっくりドロップ めじるしガチャマスコット",
+    "maker": "タカラトミーアーツ",
+    "genre": "人気キャラ",
+    "release": "2026-12",
+    "release_label": "2026年12月（28日週）",
+    "price": 300,
+    "kinds": 6,
+    "description": "ミスター・ポテトヘッドたちをぷっくりした質感のマスコットにした、めじるしシリーズの1つ。",
+    "tags": [
+      "ポテトヘッド",
+      "マスコット",
+      "めじるし"
+    ],
+    "search_keyword": "ポテトヘッド ぷっくりドロップ めじるしガチャマスコット 全6種",
+    "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912467",
+    "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912467"
+  },
+  {
+    "id": "tarts-nyanchuu-mejirushi2",
+    "name": "ニャンちゅう めじるしガチャマスコット2",
+    "maker": "タカラトミーアーツ",
+    "genre": "人気キャラ",
+    "release": "2026-12",
+    "release_label": "2026年12月（28日週）",
+    "price": 300,
+    "kinds": 5,
+    "description": "ニャンちゅうのマスコットを集める、めじるしシリーズ第2弾。レアを含む全5種。",
+    "tags": [
+      "ニャンちゅう",
+      "マスコット",
+      "めじるし"
+    ],
+    "search_keyword": "ニャンちゅう めじるしガチャマスコット2 全5種",
+    "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906909",
+    "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906909"
   }
 ]
