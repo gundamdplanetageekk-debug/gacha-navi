@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T00:58:01+09:00",
-  "count": 518,
+  "updated_at": "2026-12-29T12:20:28+09:00",
+  "count": 520,
   "items": [
     {
       "id": "kenele-yokoo-tadanori-mymark",
@@ -84,6 +84,13 @@
       ],
       "search_keyword": "パンどろぼう フィギュアコレクション 第7弾 全4種",
       "source_url": "https://kenelephant.co.jp/topics210325/",
+      "market": {
+        "yahoo_min_price": 1600,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/amyu-mustore/c2704022.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2704022"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2704022",
       "added_at": "2026-12-14"
     },
     {
@@ -3733,11 +3740,6 @@
       ],
       "search_keyword": "ミルモでポン！フィンガーパペット 全4種",
       "source_url": "https://gacha-island.jp/60625/",
-      "market": {
-        "yahoo_min_price": 1800,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3901yumea7.html"
-      },
       "added_at": "2026-12-22"
     },
     {
@@ -3850,6 +3852,13 @@
       ],
       "search_keyword": "プリキュアオールスターズ Q posket ミニチュアコレクション3",
       "source_url": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_202701/",
+      "market": {
+        "yahoo_min_price": 2100,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/suns-online-store/cn-hw48-we3f.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/suns-online-store_cn-hw48-we3f"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/suns-online-store_cn-hw48-we3f",
       "added_at": "2026-12-22"
     },
     {
@@ -6415,10 +6424,6 @@
       "search_keyword": "怪物園 めじるしガチャマスコット 全5種",
       "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904752",
       "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904752",
-      "market": {
-        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612250303"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612250303",
       "added_at": "2026-12-29"
     },
     {
@@ -6650,9 +6655,9 @@
       "search_keyword": "公害巨人 フィギュアコレクション 全5種",
       "source_url": "https://bestcalendar.jp/press/148674",
       "market": {
-        "yahoo_min_price": 2100,
-        "yahoo_count": 2,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/amyu-mustore/c2612086.html",
+        "yahoo_min_price": 2300,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3812kena9.html",
         "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812kena9"
       },
       "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3812kena9",
@@ -7080,12 +7085,12 @@
       "search_keyword": "ミニオンズ もぐもぐFig.3 全4種",
       "source_url": "https://capsule-navi.com/products/takaratomy-arts-a5a08619/",
       "market": {
-        "yahoo_min_price": 1980,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/suns-online-store/kp-suns-0081.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/suns-online-store_kp-suns-0081"
+        "yahoo_min_price": 1700,
+        "yahoo_count": 2,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/toysanta/g-5lk3001ak8-005-60344.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/toysanta_g-5lk3001ak8-005-60344"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/suns-online-store_kp-suns-0081",
+      "image": "https://item-shopping.c.yimg.jp/i/j/toysanta_g-5lk3001ak8-005-60344",
       "added_at": "2026-12-22"
     },
     {
@@ -7133,6 +7138,26 @@
       "source_url": "https://gashapon.jp/schedule/",
       "official_url": "https://gashapon.jp/products/detail.php?jan_code=4570118197351000",
       "added_at": "2026-12-07"
+    },
+    {
+      "id": "tarts-potatohead-mejirushi",
+      "name": "ミスター＆ミセス・ポテトヘッド ぷっくりドロップ めじるしガチャマスコット",
+      "maker": "タカラトミーアーツ",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月（28日週）",
+      "price": 300,
+      "kinds": 6,
+      "description": "ミスター・ポテトヘッドたちをぷっくりした質感のマスコットにした、めじるしシリーズの1つ。",
+      "tags": [
+        "ポテトヘッド",
+        "マスコット",
+        "めじるし"
+      ],
+      "search_keyword": "ポテトヘッド ぷっくりドロップ めじるしガチャマスコット 全6種",
+      "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912467",
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912467",
+      "added_at": "2026-12-29"
     },
     {
       "id": "tarts-15772f9a",
@@ -7606,6 +7631,26 @@
       },
       "image": "https://item-shopping.c.yimg.jp/i/j/senkai-belle-de-nuit_221216-ke-4573567408917",
       "added_at": "2026-12-22"
+    },
+    {
+      "id": "tarts-nyanchuu-mejirushi2",
+      "name": "ニャンちゅう めじるしガチャマスコット2",
+      "maker": "タカラトミーアーツ",
+      "genre": "人気キャラ",
+      "release": "2026-12",
+      "release_label": "2026年12月（28日週）",
+      "price": 300,
+      "kinds": 5,
+      "description": "ニャンちゅうのマスコットを集める、めじるしシリーズ第2弾。レアを含む全5種。",
+      "tags": [
+        "ニャンちゅう",
+        "マスコット",
+        "めじるし"
+      ],
+      "search_keyword": "ニャンちゅう めじるしガチャマスコット2 全5種",
+      "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906909",
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906909",
+      "added_at": "2026-12-29"
     },
     {
       "id": "bushiroad-59fc16a0",
@@ -8917,13 +8962,6 @@
       ],
       "search_keyword": "よなよなエール グッズコレクション ガチャ",
       "source_url": "https://bestcalendar.jp/press/148674",
-      "market": {
-        "yahoo_min_price": 2000,
-        "yahoo_count": 1,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/kidsroom/g74057.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/kidsroom_g74057"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/kidsroom_g74057",
       "added_at": "2026-11-28"
     },
     {
@@ -9048,10 +9086,6 @@
       "search_keyword": "むぎゅっと 薬屋のひとりごと 全4種",
       "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y093142",
       "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y093142",
-      "market": {
-        "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612222121"
-      },
-      "image": "https://item-shopping.c.yimg.jp/i/j/tsd-store_202612222121",
       "added_at": "2026-12-29"
     },
     {
@@ -9423,6 +9457,13 @@
       ],
       "search_keyword": "それいけ!アンパンマン ブロックラボスイング16",
       "source_url": "https://capsule-navi.com/products/bandai-64308e0d/",
+      "market": {
+        "yahoo_min_price": 2400,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/amyu-mustore/c2612304.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612304"
+      },
+      "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612304",
       "added_at": "2026-12-22"
     },
     {
@@ -10503,7 +10544,7 @@
       "source_url": "https://capsule-navi.com/products/icchi/",
       "market": {
         "yahoo_min_price": 1800,
-        "yahoo_count": 2,
+        "yahoo_count": 1,
         "yahoo_url": "https://store.shopping.yahoo.co.jp/fs4869/3905bc1.html",
         "image": "https://item-shopping.c.yimg.jp/i/j/fs4869_3905bc1"
       },
@@ -10848,12 +10889,12 @@
       "search_keyword": "ATC 戦国武将 めじるしマスコット 全5種",
       "source_url": "https://www.toy-people.com/jp/?p=117403",
       "market": {
-        "yahoo_min_price": 2000,
-        "yahoo_count": 2,
-        "yahoo_url": "https://store.shopping.yahoo.co.jp/amyu-mustore/c2612040.html",
-        "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612040"
+        "yahoo_min_price": 2520,
+        "yahoo_count": 1,
+        "yahoo_url": "https://store.shopping.yahoo.co.jp/zaccama/gacha-202612-038.html",
+        "image": "https://item-shopping.c.yimg.jp/i/j/zaccama_gacha-202612-038"
       },
-      "image": "https://item-shopping.c.yimg.jp/i/j/amyu-mustore_c2612040",
+      "image": "https://item-shopping.c.yimg.jp/i/j/zaccama_gacha-202612-038",
       "added_at": "2026-12-21"
     },
     {
