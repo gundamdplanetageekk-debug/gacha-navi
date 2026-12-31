@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03",
+  "updated_at": "2027-01-01",
   "note": "人気カテゴリ。週1回の定期タスクがネットの動向を見て追加・並べ替え・非表示（active:false）を更新します。上にあるほど人気。",
   "categories": [
     {
@@ -76,6 +76,18 @@
       "added_at": "2026-12-01",
       "note": "初期設定",
       "slug": "jump"
+    },
+    {
+      "label": "たまごっち",
+      "words": [
+        "たまごっち",
+        "Tamagotchi",
+        "TAMAGOTCHI"
+      ],
+      "active": true,
+      "added_at": "2027-01-01",
+      "note": "たまごっち30thがSNS流行語大賞2026候補（イー・ガーディアン11/19）、gachaplaランキング6位。掲載商品4件",
+      "slug": "tamagotchi"
     },
     {
       "label": "作家・アート",
