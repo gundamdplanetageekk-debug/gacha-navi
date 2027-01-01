@@ -90,6 +90,20 @@
       "slug": "tamagotchi"
     },
     {
+      "label": "MARVEL",
+      "words": [
+        "MARVEL",
+        "マーベル",
+        "スパイダーマン",
+        "アイアンマン",
+        "アベンジャーズ"
+      ],
+      "active": true,
+      "added_at": "2027-01-01",
+      "note": "gachaplaランキングでスパイダーマン/コレキャラ！めじるしが2・3位、charagoo 4位（11月第3週発売）。掲載2件、新作が続く見込み",
+      "slug": "marvel"
+    },
+    {
       "label": "作家・アート",
       "words": [
         "作家コラボ",
